@@ -1277,6 +1277,98 @@
         "source_name": "Crusoe Newsroom",
         "found": "2026-11-28"
       }
+    ],
+    "decagon-ai-2026": [
+      {
+        "date": "2026-10-01",
+        "kind": "product",
+        "title_ko": "보이스3, 에이전트 모듈 등 4종 출시",
+        "title_en": "Voice 3, Agent Modules, and more launched",
+        "detail_ko": "데카곤 다이얼로그 행사에서 보이스3(Voice 3), 개인 에이전트 게이트웨이(Personal Agent Gateway), 에이전트 모듈(Agent Modules), 듀엣 어프렌티스(Duet Apprentice)를 발표.",
+        "detail_en": "At Decagon Dialogues, introduced Voice 3 (with Chord speech model), Personal Agent Gateway, Agent Modules, and Duet Apprentice.",
+        "source_url": "https://decagon.ai/blog/dialogues-2026",
+        "source_name": "Decagon",
+        "found": "2026-11-29"
+      },
+      {
+        "date": "2026-09-02",
+        "kind": "product",
+        "title_ko": "캠페인 컴포저 출시",
+        "title_en": "Campaign Composer launched",
+        "detail_ko": "아웃바운드 캠페인 관리 도구 캠페인 컴포저(Campaign Composer)를 출시하여 규정 준수 및 다단계 캠페인 지원.",
+        "detail_en": "Launched Campaign Composer, a tool for building and running compliant outbound campaigns across multiple touchpoints.",
+        "source_url": "https://decagon.ai/blog/campaign-composer",
+        "source_name": "Decagon",
+        "found": "2026-11-29"
+      },
+      {
+        "date": "2026-08-19",
+        "kind": "product",
+        "title_ko": "데카곤 어시스트 출시",
+        "title_en": "Decagon Assist launched",
+        "detail_ko": "AI 카피럿 데카곤 어시스트(Decagon Assist)를 출시해 상담원의 요약, 제안, CRM 통합을 지원.",
+        "detail_en": "Launched Decagon Assist, an AI copilot for human representatives providing summaries, suggestions, and CRM integration.",
+        "source_url": "https://decagon.ai/blog/decagon-assist",
+        "source_name": "Decagon",
+        "found": "2026-11-29"
+      }
+    ],
+    "furiosa-ai-2026": [
+      {
+        "date": "2026-10-28",
+        "kind": "funding",
+        "title_ko": "시리즈 D 6억 2000만 달러 유치",
+        "title_en": "Series D raises $620 million",
+        "detail_ko": "퓨리오사AI가 6억 2000만 달러 규모의 시리즈 D 투자를 유치했습니다. 기업가치는 29억 달러로 평가되었으며, 한국 성장금융이 2억 8000만 달러(3700억 원)를 투자했습니다.",
+        "detail_en": "FuriosaAI closed a $620 million Series D at a post-money valuation of $2.9 billion. Korea’s National Growth Fund committed $280 million (KRW 370 billion).",
+        "source_url": "https://furiosa.ai/blog/furiosaai-620-million-series-d",
+        "source_name": "FuriosaAI",
+        "found": "2026-11-29"
+      },
+      {
+        "date": "2026-09-10",
+        "kind": "product",
+        "title_ko": "싱가포르 법인 설립, APAC 확장",
+        "title_en": "Singapore subsidiary established for APAC expansion",
+        "detail_ko": "퓨리오사AI가 싱가포르에 자회사를 설립하고 아태지역 비즈니스 개발, 영업, 기술 지원을 시작했습니다.",
+        "detail_en": "FuriosaAI established its Singapore subsidiary to drive business development, sales and technical support across the Asia-Pacific region.",
+        "source_url": "https://furiosa.ai/blog/furiosaai-establishes-singapore-hub-apac-expansion",
+        "source_name": "FuriosaAI",
+        "found": "2026-11-29"
+      },
+      {
+        "date": "2026-07-31",
+        "kind": "product",
+        "title_ko": "Daum 검색 AI에 RNGD 칩 탑재",
+        "title_en": "RNGD powers AI-generated overviews on Daum",
+        "detail_ko": "다음 포털의 AI 검색 기능 'Daum Overview'에 퓨리오사 RNGD가 도입되어 하루 약 5억 개의 토큰을 생성 중입니다.",
+        "detail_en": "FuriosaAI's RNGD accelerator is now powering Daum Overview, the AI search feature on Daum portal, generating approximately 500 million tokens per day.",
+        "source_url": "https://furiosa.ai/blog/furiosa-rngd-powers-ai-generated-overviews-for-millions-of-users-on-daum",
+        "source_name": "FuriosaAI",
+        "found": "2026-11-29"
+      },
+      {
+        "date": "2026-07-20",
+        "kind": "product",
+        "title_ko": "Samsung SDS와 국내 최초 NPUaaS 론칭",
+        "title_en": "First domestic NPUaaS launched with Samsung SDS",
+        "detail_ko": "삼성SDS가 퓨리오사 RNGD 가속기를 기반으로 국내 최초의 NPU-as-a-Service를 삼성클라우드플랫폼에 출시했습니다.",
+        "detail_en": "Samsung SDS launched the first NPU-as-a-Service powered by Furiosa's RNGD accelerator on Samsung Cloud Platform.",
+        "source_url": "https://furiosa.ai/blog/furiosaai-and-samsung-sds",
+        "source_name": "FuriosaAI",
+        "found": "2026-11-29"
+      },
+      {
+        "date": "2026-05-28",
+        "kind": "funding",
+        "title_ko": "IPO 전 8500억 원 규모 펀딩 시작",
+        "title_en": "Pre-IPO funding of up to 850 billion won begins",
+        "detail_ko": "2026년 5월, 퓨리오사AI가 IPO 전 펀딩을 시작하여 첫 830억 원을 수령했습니다. 최대 8500억 원(8억 5000만 달러)까지 확대될 수 있습니다.",
+        "detail_en": "In May 2026, FuriosaAI began pre-IPO fundraising, receiving an initial 83 billion won. The round could reach up to 850 billion won ($850M).",
+        "source_url": "https://www.thelec.net/news/articleView.html?idxno=10795",
+        "source_name": "The Elec",
+        "found": "2026-11-29"
+      }
     ]
   },
   "checked": {
@@ -1339,6 +1431,8 @@
     "sword-health-2026": "2026-11-27",
     "tractian-2026": "2026-11-27",
     "cartesia-2026": "2026-11-28",
-    "crusoe-energy-2026": "2026-11-28"
+    "crusoe-energy-2026": "2026-11-28",
+    "decagon-ai-2026": "2026-11-29",
+    "furiosa-ai-2026": "2026-11-29"
   }
 }
