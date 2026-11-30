@@ -1369,6 +1369,65 @@
         "source_name": "The Elec",
         "found": "2026-11-29"
       }
+    ],
+    "innospace-2026": [
+      {
+        "date": "2026-11-30",
+        "kind": "product",
+        "title_ko": "준궤도 로켓 '세빛' 시험비행 성공",
+        "title_en": "Suborbital rocket 'Sebit' test flight successful",
+        "detail_ko": "이노스페이스가 브라질 알칸타라 발사센터에서 다목적 준궤도 로켓 '세빛'의 후속 시험비행에 성공했다. 최대 고도 28.6km, 비행시간 66초, 발사지점에서 90.7km 떨어진 해상에 낙하했다.",
+        "detail_en": "Innospace successfully completed the follow-up test flight of its multipurpose suborbital rocket Sebit at the Alcantara Launch Center in Brazil. The rocket reached a maximum altitude of 28.6 km, flew for 66 seconds, and landed 90.7 km from the launch site.",
+        "source_url": "https://www.etnews.com/20261130000075",
+        "source_name": "전자신문",
+        "found": "2026-11-30"
+      },
+      {
+        "date": "2026-04-28",
+        "kind": "funding",
+        "title_ko": "807억원 규모 주주배정 유상증자",
+        "title_en": "80.7 billion won rights offering",
+        "detail_ko": "이노스페이스가 주당 1만1540원에 700만주 규모의 구주주 배정 후 일반공모 유상증자의 1차 발행가를 확정했다. 총 공모금액은 807억원이다.",
+        "detail_en": "Innospace set the first issue price for a rights offering of 7 million shares at 11,540 won per share, with the total offering amounting to 80.7 billion won, allocated to existing shareholders and then through a general public offering.",
+        "source_url": "https://www.mt.co.kr/stock/2026/04/28/2026042815005074881",
+        "source_name": "머니투데이",
+        "found": "2026-11-30"
+      }
+    ],
+    "mercury-banking-2026": [
+      {
+        "date": "2026-10-20",
+        "kind": "product",
+        "title_ko": "머큐리 페이롤 출시",
+        "title_en": "Mercury Payroll launched",
+        "detail_ko": "인공지능 기반 급여 및 복리후생 서비스 '머큐리 페이롤'을 출시했다. W-2와 1099 계약자 급여, 건강보험, 401(k)를 지원하며 50개 주에서 세금 신고 및 규정 준수를 자동 처리한다.",
+        "detail_en": "Launched Mercury Payroll, an AI-native payroll and benefits platform supporting W-2 and 1099 contractor payroll, health benefits, and 401(k) with automated tax filings and compliance across all 50 states.",
+        "source_url": "https://mercury.com/blog/introducing-mercury-payroll",
+        "source_name": "Mercury Blog",
+        "found": "2026-11-30"
+      },
+      {
+        "date": "2026-05-20",
+        "kind": "funding",
+        "title_ko": "시리즈 D 2억 달러 유치",
+        "title_en": "Series D $200M raised",
+        "detail_ko": "TCV 주도로 2억 달러(약 2600억 원)를 조달하며 평가액 52억 달러를 인정받았다. 기존 투자자로는 Andreessen Horowitz, Coatue, CRV, Sapphire Ventures, Sequoia Capital, Spark Capital이 참여했다.",
+        "detail_en": "Raised $200M at a $5.2B valuation, led by TCV, with participation from existing investors Andreessen Horowitz, Coatue, CRV, Sapphire Ventures, Sequoia Capital, and Spark Capital.",
+        "source_url": "https://mercury.com/blog/series-d-announcement",
+        "source_name": "Mercury Blog",
+        "found": "2026-11-30"
+      },
+      {
+        "date": "2026-04-30",
+        "kind": "product",
+        "title_ko": "OCC 조건부 승인 획득",
+        "title_en": "OCC conditional approval granted",
+        "detail_ko": "머큐리는 미국 통화감독청(OCC)으로부터 국립은행 설립을 위한 조건부 승인을 받았다. 이는 머큐리 뱅크(Mercury Bank) 설립의 첫 단계로, 향후 FDIC 및 연준의 추가 승인이 필요하다.",
+        "detail_en": "Mercury received conditional approval from the OCC to establish Mercury Bank, N.A., a major step toward becoming a fully regulated national bank. Additional approvals from the FDIC and Federal Reserve are pending.",
+        "source_url": "https://www.digitaltoday.co.kr/en/view/52200/mercury-clears-occ-hurdle-steps-up-push-to-launch-own-bank",
+        "source_name": "Digital Today",
+        "found": "2026-11-30"
+      }
     ]
   },
   "checked": {
@@ -1433,6 +1492,8 @@
     "cartesia-2026": "2026-11-28",
     "crusoe-energy-2026": "2026-11-28",
     "decagon-ai-2026": "2026-11-29",
-    "furiosa-ai-2026": "2026-11-29"
+    "furiosa-ai-2026": "2026-11-29",
+    "innospace-2026": "2026-11-30",
+    "mercury-banking-2026": "2026-11-30"
   }
 }
