@@ -1428,6 +1428,98 @@
         "source_name": "Digital Today",
         "found": "2026-11-30"
       }
+    ],
+    "olive-union-2026": [
+      {
+        "date": "2026-11-17",
+        "kind": "funding",
+        "title_ko": "파트론, 올리브유니온에 25억 대여",
+        "title_en": "Partron lends 2.5 billion won to Olive Union",
+        "detail_ko": "코스닥 상장사 파트론이 올리브유니온에 25억원(약 2,500만 달러)을 대여했다. 파트론은 지난해 말 올리브유니온 채권 26억7082만원 전액에 대손충당금을 쌓은 후 다시 자금을 빌려줬다.",
+        "detail_en": "Kosdaq-listed Partron lent 2.5 billion won (~$2.5M) to Olive Union. Partron had set aside full allowance for 2.67 billion won in Olive Union receivables at end of prior year before extending new funds.",
+        "source_url": "https://www.bloter.net/news/articleView.html?idxno=678821",
+        "source_name": "블로터",
+        "found": "2026-12-01"
+      },
+      {
+        "date": "2026-10-26",
+        "kind": "shutdown",
+        "title_ko": "일본법인 제7기 순손실 5.7억엔 확대",
+        "title_en": "Japan entity posts ¥570M net loss for FY2025",
+        "detail_ko": "일본 법인 올리브유니온의 제7기(2025년 12월기) 결산 공시에서 순손실이 5.7억엔(약 57억원)으로 전년 2.1억엔에서 확대됐다.",
+        "detail_en": "In its official filing for the 7th fiscal year (ending Dec 2025), Olive Union Japan reported a net loss of ¥570 million, widening from ¥210 million the prior year.",
+        "source_url": "https://kaijiwire.jp/companies/8011001128367",
+        "source_name": "개시와이어",
+        "found": "2026-12-01"
+      },
+      {
+        "date": "2026-09-01",
+        "kind": "product",
+        "title_ko": "올리브 에어 TV 광고 개시",
+        "title_en": "Olive Air TV commercial launch",
+        "detail_ko": "스마트 집음기 '올리브 에어'의 TV 광고를 간토 1도6현에서 시작했다. TBS '고고스마' 프로그램 내에서 방영.",
+        "detail_en": "Began broadcasting a TV commercial for the smart sound amplifier 'Olive Air' across the Greater Tokyo Area on TBS' 'Gogosuma' program.",
+        "source_url": "https://www.oliveunion.com/jp/blog/press-release/20260901/",
+        "source_name": "Olive Union 공식 사이트",
+        "found": "2026-12-01"
+      }
+    ],
+    "sakana-ai-2026": [
+      {
+        "date": "2026-11-25",
+        "kind": "product",
+        "title_ko": "사카나 나마즈 스몰 출시",
+        "title_en": "Sakana Namazu Small Launch",
+        "detail_ko": "300억 파라미터 LLM인 Sakana Namazu Small을 발표했습니다. NVIDIA Nemotron 3 Nano 기반으로 자체 지속 사전학습 및 사후학습을 적용했습니다.",
+        "detail_en": "Announced Sakana Namazu Small, a 30-billion-parameter LLM built on NVIDIA Nemotron 3 Nano with in-house continued pretraining and post-training.",
+        "source_url": "https://sakana.ai/namazu-small/",
+        "source_name": "Sakana AI",
+        "found": "2026-12-01"
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "ipo",
+        "title_ko": "IPO 추진 보도 및 부인",
+        "title_en": "IPO Reports & Denial",
+        "detail_ko": "니혼게이자이 신문이 2027년 가을 상장을 보도했으나, Sakana AI는 공식 X를 통해 가까운 시일 내 IPO 계획이 없다고 밝혔습니다.",
+        "detail_en": "Nikkei reported a possible 2027 IPO; Sakana AI denied near-term plans via its official X account.",
+        "source_url": "https://www.japantimes.co.jp/business/2026/11/10/companies/sakana-ai-ipo/",
+        "source_name": "The Japan Times",
+        "found": "2026-12-01"
+      },
+      {
+        "date": "2026-09-11",
+        "kind": "product",
+        "title_ko": "푸구 맥스 & 푸구 울트라 v2 출시",
+        "title_en": "Fugu Max & Fugu Ultra v2 Launch",
+        "detail_ko": "비용 효율에 최적화된 Fugu Max와 최고 성능의 Fugu Ultra v2를 동시에 출시했습니다. 오픈 모델 풀을 확장하고 파레토 최적을 추구합니다.",
+        "detail_en": "Released Fugu Max (cost-performance optimized) and Fugu Ultra v2 (peak capability), expanding the open model pool and pushing the Pareto frontier.",
+        "source_url": "https://sakana.ai/fugu-max-release/",
+        "source_name": "Sakana AI",
+        "found": "2026-12-01"
+      },
+      {
+        "date": "2026-06-22",
+        "kind": "product",
+        "title_ko": "푸구(Fugu) 출시",
+        "title_en": "Sakana Fugu Launch",
+        "detail_ko": "멀티 에이전트 오케스트레이션 시스템인 Sakana Fugu를 일반 공개했습니다. 하나의 모델 API로 여러 LLM을 동적으로 조율합니다.",
+        "detail_en": "Launched Sakana Fugu, a multi-agent orchestration system accessible via a single API that dynamically coordinates multiple LLMs.",
+        "source_url": "https://sakana.ai/fugu-release/",
+        "source_name": "Sakana AI",
+        "found": "2026-12-01"
+      },
+      {
+        "date": "2026-06-15",
+        "kind": "product",
+        "title_ko": "사카나 말린 출시",
+        "title_en": "Sakana Marlin Launch",
+        "detail_ko": "첫 상용 제품인 자율 리서치 어시스턴트 Sakana Marlin을 출시했습니다.",
+        "detail_en": "Launched Sakana Marlin, an autonomous research assistant and the first commercial product.",
+        "source_url": "https://sakana.ai/blog/",
+        "source_name": "Sakana AI",
+        "found": "2026-12-01"
+      }
     ]
   },
   "checked": {
@@ -1494,6 +1586,8 @@
     "decagon-ai-2026": "2026-11-29",
     "furiosa-ai-2026": "2026-11-29",
     "innospace-2026": "2026-11-30",
-    "mercury-banking-2026": "2026-11-30"
+    "mercury-banking-2026": "2026-11-30",
+    "olive-union-2026": "2026-12-01",
+    "sakana-ai-2026": "2026-12-01"
   }
 }
