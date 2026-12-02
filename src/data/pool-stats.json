@@ -1,6 +1,125 @@
 {
   "days": [
     {
+      "date": "2026-12-03",
+      "cost_usd": 0.9515,
+      "budget_stops": 0,
+      "pool": 21,
+      "featured": [
+        "medintech-2026",
+        "partly-2026",
+        "ziina-2026",
+        "majestic-labs-2026",
+        "mombak-2026"
+      ],
+      "pool_merges": {
+        "ai": "infra",
+        "consumer": "enterprise"
+      },
+      "sectors": {
+        "health": {
+          "leads": 6,
+          "rejected": {},
+          "researched": 4,
+          "research_failed": 0,
+          "links_dropped": 0,
+          "links_kept": 52,
+          "adopted": 3
+        },
+        "robotics": {
+          "leads": 6,
+          "rejected": {
+            "incomplete": 6
+          },
+          "researched": 0,
+          "research_failed": 0,
+          "links_dropped": 0,
+          "links_kept": 0,
+          "adopted": 0
+        },
+        "mobility": {
+          "leads": 6,
+          "rejected": {
+            "country": 2
+          },
+          "researched": 4,
+          "research_failed": 0,
+          "links_dropped": 1,
+          "links_kept": 31,
+          "adopted": 3
+        },
+        "climate": {
+          "leads": 6,
+          "rejected": {},
+          "researched": 4,
+          "research_failed": 0,
+          "links_dropped": 0,
+          "links_kept": 30,
+          "adopted": 3
+        },
+        "fintech": {
+          "leads": 6,
+          "rejected": {
+            "duplicate": 1
+          },
+          "researched": 4,
+          "research_failed": 0,
+          "links_dropped": 0,
+          "links_kept": 20,
+          "adopted": 3
+        },
+        "infra": {
+          "leads": 6,
+          "rejected": {},
+          "researched": 4,
+          "research_failed": 1,
+          "links_dropped": 0,
+          "links_kept": 22,
+          "adopted": 3
+        },
+        "enterprise": {
+          "leads": 6,
+          "rejected": {},
+          "researched": 4,
+          "research_failed": 0,
+          "links_dropped": 0,
+          "links_kept": 48,
+          "adopted": 4
+        },
+        "consumer": {
+          "leads": 6,
+          "rejected": {
+            "duplicate": 1
+          },
+          "researched": 4,
+          "research_failed": 0,
+          "links_dropped": 1,
+          "links_kept": 32,
+          "adopted": 2
+        },
+        "ai": {
+          "leads": 6,
+          "rejected": {
+            "duplicate": 4
+          },
+          "researched": 2,
+          "research_failed": 0,
+          "links_dropped": 0,
+          "links_kept": 0,
+          "adopted": 0
+        }
+      },
+      "yc": {
+        "leads": 10,
+        "accepted": 9,
+        "researched": 9,
+        "research_failed": 0,
+        "links_dropped": 2,
+        "links_kept": 74,
+        "adopted": 9
+      }
+    },
+    {
       "date": "2026-12-01",
       "cost_usd": 1.03,
       "budget_stops": 0,

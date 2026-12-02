@@ -1520,6 +1520,65 @@
         "source_name": "Sakana AI",
         "found": "2026-12-01"
       }
+    ],
+    "twelve-labs-2026": [
+      {
+        "date": "2026-10-16",
+        "kind": "product",
+        "title_ko": "영상 AI 에이전트 자키 출시",
+        "title_en": "Jockey video AI agent launched",
+        "detail_ko": "영상 이해 AI 에이전트 '자키 바이 트웰브랩스'를 정식 출시했습니다. 자연어로 영상 검색, 클립 선별, 가편집 등을 수행합니다.",
+        "detail_en": "Launched Jockey by TwelveLabs, a video AI agent that searches, curates, and edits videos using natural language, usable via ChatGPT and Claude.",
+        "source_url": "https://www.etnews.com/20261016000287",
+        "source_name": "전자신문",
+        "found": "2026-12-03"
+      },
+      {
+        "date": "2026-10-06",
+        "kind": "product",
+        "title_ko": "페가수스 1.6 출시",
+        "title_en": "Pegasus 1.6 launched",
+        "detail_ko": "1인칭 영상 이해, 개체 인식 개선, 이미지 분석 기능을 추가한 페가수스 1.6을 출시했습니다.",
+        "detail_en": "Pegasus 1.6 adds first-person video understanding, stronger entity recognition, and native image analysis.",
+        "source_url": "https://www.twelvelabs.io/blog/whats-new-pegasus-1.6",
+        "source_name": "Twelve Labs Blog",
+        "found": "2026-12-03"
+      },
+      {
+        "date": "2026-07-01",
+        "kind": "funding",
+        "title_ko": "시리즈 B 1억 달러 유치",
+        "title_en": "Series B $100M raised",
+        "detail_ko": "NEA와 네이버벤처스가 공동 리드하고 아마존 등이 참여해 1억 달러(약 1500억 원)를 유치했습니다.",
+        "detail_en": "Co-led by NEA and NAVER Ventures, with participation from Amazon, raising $100 million.",
+        "source_url": "https://www.twelvelabs.io/blog/twelvelabs-series-b-100m",
+        "source_name": "Twelve Labs Blog",
+        "found": "2026-12-03"
+      }
+    ],
+    "upstage-2026": [
+      {
+        "date": "2026-08-20",
+        "kind": "product",
+        "title_ko": "솔라 프로 4 출시",
+        "title_en": "Solar Pro 4 launched",
+        "detail_ko": "업스테이지가 차세대 LLM '솔라 프로 4'를 출시, 인공지능 분석 지수에서 42점을 기록하며 글로벌 프론티어 모델에 올랐다.",
+        "detail_en": "Upstage released Solar Pro 4, scoring 42 on the Artificial Analysis Index to rank among global frontier models.",
+        "source_url": "https://www.upstage.ai/news",
+        "source_name": "Upstage Newsroom",
+        "found": "2026-12-03"
+      },
+      {
+        "date": "2026-05-03",
+        "kind": "funding",
+        "title_ko": "5600억원 정책펀드 투자 유치",
+        "title_en": "Government Growth Fund invests 560 billion won",
+        "detail_ko": "금융당국이 한국성장금융을 통해 업스테이지에 5600억원(약 3억8060만 달러)을 투자 승인했다.",
+        "detail_en": "The Financial Services Commission approved a 560 billion won (US$380.6 million) investment in Upstage via the Korea National Growth Fund.",
+        "source_url": "https://en.yna.co.kr/view/AEN20260503002000320",
+        "source_name": "Yonhap News Agency",
+        "found": "2026-12-03"
+      }
     ]
   },
   "checked": {
@@ -1588,6 +1647,8 @@
     "innospace-2026": "2026-11-30",
     "mercury-banking-2026": "2026-11-30",
     "olive-union-2026": "2026-12-01",
-    "sakana-ai-2026": "2026-12-01"
+    "sakana-ai-2026": "2026-12-01",
+    "twelve-labs-2026": "2026-12-03",
+    "upstage-2026": "2026-12-03"
   }
 }
