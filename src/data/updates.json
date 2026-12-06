@@ -1579,6 +1579,63 @@
         "source_name": "Yonhap News Agency",
         "found": "2026-12-03"
       }
+    ],
+    "asleep-2026": [
+      {
+        "date": "2026-12-04",
+        "kind": "product",
+        "title_ko": "현대백화점에 수면테크 셀렉숍 오픈",
+        "title_en": "Opens Sleep Tech Select Shop at Hyundai Department Store",
+        "detail_ko": "에이슬립은 현대백화점 무역센터점 4층에서 12월 4일부터 27일까지 수면테크 셀렉숍 'TECH WELLNESS FOR BETTER SLEEP'을 운영한다. 방문 전 AI 수면 측정 후 전문가 상담을 제공하고 8개 브랜드 제품을 전시한다.",
+        "detail_en": "Asleep operates a sleep tech select shop 'TECH WELLNESS FOR BETTER SLEEP' at Hyundai Department Store's Trade Center branch from Dec 4 to 27. It offers AI sleep measurement before visit, expert consultation, and products from 8 brands.",
+        "source_url": "https://www.venturesquare.net/en/1133733/",
+        "source_name": "벤처스퀘어",
+        "found": "2026-12-06"
+      },
+      {
+        "date": "2026-10-06",
+        "kind": "product",
+        "title_ko": "앱노트랙 누적 처방 1600건 돌파, 상급종합병원 도입",
+        "title_en": "ApnoTrack Surpasses 1,600 Prescriptions, Adopted by Top General Hospitals",
+        "detail_ko": "앱노트랙이 2026년 9월 기준 의료기관 415곳 이상에서 도입되었고, 누적 처방 건수 1600건을 넘겼다. 상급종합병원 12곳에서 처방 중이며, 민감도 87%, 특이도 92%를 기록했다.",
+        "detail_en": "As of September 2026, ApnoTrack has been adopted in over 415 medical institutions, with cumulative prescriptions exceeding 1,600. It is prescribed in 12 tertiary hospitals and achieves 87% sensitivity, 92% specificity.",
+        "source_url": "https://www.pharmnews.com/news/articleView.html?idxno=306664",
+        "source_name": "팜뉴스",
+        "found": "2026-12-06"
+      },
+      {
+        "date": "2026-09-20",
+        "kind": "product",
+        "title_ko": "앱노트랙 국내 출시 및 글로벌 진출 계획 발표",
+        "title_en": "ApnoTrack Launch in Korea and Global Expansion Plan Announced",
+        "detail_ko": "에이슬립은 스마트폰 마이크로 수면무호흡을 선별하는 앱노트랙을 국내 출시하고, 2027년 1분기 미국 FDA 승인을 목표로 한다고 밝혔다. 유럽 CE-MDR 인증(2026년 5월)을 획득했으며, 인도네시아·일본 진출도 계획 중이다.",
+        "detail_en": "Asleep launched ApnoTrack, a smartphone mic-based sleep apnea screening app, and announced plans to seek FDA approval in Q1 2027. It obtained CE-MDR certification in May 2026 and is targeting Indonesia and Japan.",
+        "source_url": "https://www.hankyung.com/article/2026092062501",
+        "source_name": "한국경제",
+        "found": "2026-12-06"
+      },
+      {
+        "date": "2026-09-09",
+        "kind": "product",
+        "title_ko": "앱노트랙, 유럽 CE MDR 인증 획득",
+        "title_en": "ApnoTrack Obtains CE MDR Certification",
+        "detail_ko": "에이슬립의 앱노트랙이 2026년 5월 유럽 의료기기 규정 CE MDR 인증을 획득, EU 27개국 및 EEA 30개국 공급 기반을 마련했다.",
+        "detail_en": "Asleep's ApnoTrack obtained CE MDR certification in May 2026, enabling supply across 27 EU member states and 30 EEA countries.",
+        "source_url": "https://www.mk.co.kr/news/special-edition/12148373",
+        "source_name": "매일경제",
+        "found": "2026-12-06"
+      },
+      {
+        "date": "2026-08-21",
+        "kind": "product",
+        "title_ko": "한독과 수면리듬 기록 의료기기 공급 계약",
+        "title_en": "Exclusive Distribution Deal with Handok for Sleep Rhythm Recording Device",
+        "detail_ko": "에이슬립은 한독과 수면리듬 기록 디지털의료기기 '크로노트랙'의 국내 유통 및 판매 계약을 체결했다. 스마트폰으로 14일간 호흡·움직임을 자동 추적해 수면 정보를 제공한다.",
+        "detail_en": "Asleep signed an exclusive distribution agreement with Handok for ChronoTrack, a digital medical device that automatically records 14 days of sleep data via smartphone breathing and movement analysis.",
+        "source_url": "https://biz.heraldcorp.com/article/10847578",
+        "source_name": "헤럴드경제",
+        "found": "2026-12-06"
+      }
     ]
   },
   "checked": {
@@ -1649,6 +1706,8 @@
     "olive-union-2026": "2026-12-01",
     "sakana-ai-2026": "2026-12-01",
     "twelve-labs-2026": "2026-12-03",
-    "upstage-2026": "2026-12-03"
+    "upstage-2026": "2026-12-03",
+    "asleep-2026": "2026-12-06",
+    "distyl-ai-2026": "2026-12-06"
   }
 }
