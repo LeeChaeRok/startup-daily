@@ -1636,6 +1636,87 @@
         "source_name": "헤럴드경제",
         "found": "2026-12-06"
       }
+    ],
+    "hebbia-2026": [
+      {
+        "date": "2026-10-01",
+        "kind": "product",
+        "title_ko": "Headless Hebbia(API/MCP 서버) 출시",
+        "title_en": "Launched Headless Hebbia (API and MCP server)",
+        "detail_ko": "Hebbia가 기업이 자체 애플리케이션이나 AI 어시스턴트에서 Hebbia의 검색, 오케스트레이션, 분석을 사용할 수 있도록 API와 MCP 서버를 출시했습니다.",
+        "detail_en": "Hebbia launched Headless Hebbia, an API and MCP server that brings Hebbia's retrieval, orchestration, and analysis into custom applications and AI assistants.",
+        "source_url": "https://www.hebbia.com/blog/introducing-headless-hebbia",
+        "source_name": "Hebbia Blog",
+        "found": "2026-12-07"
+      },
+      {
+        "date": "2026-07-30",
+        "kind": "product",
+        "title_ko": "AI 팀원 Max 출시",
+        "title_en": "Launched Max, the first AI team member",
+        "detail_ko": "Hebbia가 월스트리트 애널리스트의 작업을 지원하는 AI 팀원 Max를 출시했습니다. 질문에 데이터 분석, 에이전트, 스킬을 활용하여 슬라이드, 보고서, 금융 모델을 완성합니다. 이메일로도 작업 가능합니다.",
+        "detail_en": "Hebbia launched Max, the first AI team member built for financial institutions. It processes data, uses agents and skills, and outputs slides, reports, and financial models. Max also works over email.",
+        "source_url": "https://www.hebbia.com/blog/introducing-max",
+        "source_name": "Hebbia Blog",
+        "found": "2026-12-07"
+      }
+    ],
+    "makinarocks-2026": [
+      {
+        "date": "2026-12-03",
+        "kind": "product",
+        "title_ko": "충남TP 노코드 AIOps 사업 수주",
+        "title_en": "Wins Chungnam TP no-code AIOps project",
+        "detail_ko": "마키나락스, 충남테크노파크로부터 총 27.5억원 규모의 노코드 기반 제조 AIOps 서비스 인프라 사업 수주.",
+        "detail_en": "MakinaRocks won a 2.75 billion won project from Chungnam Techno Park to provide a no-code AIOps infrastructure for manufacturing.",
+        "source_url": "https://www.makinarocks.ai/news/ctp-aiops/",
+        "source_name": "MakinaRocks",
+        "found": "2026-12-07"
+      },
+      {
+        "date": "2026-10-06",
+        "kind": "product",
+        "title_ko": "해군 포항함 장비운용 AI 참모",
+        "title_en": "Navy frigate equipment operation AI staff",
+        "detail_ko": "마키나락스, 해군 제1함대 포항함에 장비운용 AI 참모 탑재 및 실증 운용 돌입.",
+        "detail_en": "MakinaRocks installed an 'Equipment Operation AI Staff' on the Navy's Pohang-class frigate and began field demonstration.",
+        "source_url": "https://www.makinarocks.ai/news/navy-ai-staff/",
+        "source_name": "MakinaRocks",
+        "found": "2026-12-07"
+      },
+      {
+        "date": "2026-08-04",
+        "kind": "product",
+        "title_ko": "HD한중 용접로봇 이상탐지 AI",
+        "title_en": "AI anomaly detection for HD Hyundai welding robots",
+        "detail_ko": "마키나락스, HD한국조선해양과 용접 로봇에 피지컬 AI 기반 이상탐지 모델 개발 완료 및 시험 적용.",
+        "detail_en": "MakinaRocks completed development and pilot application of a physical AI-based anomaly detection model for HD Hyundai Heavy Industries' welding robots.",
+        "source_url": "https://www.makinarocks.ai/news/makinarocks-hd-hyundai-heavy-industries-welding-robot-anomaly-detection/",
+        "source_name": "MakinaRocks",
+        "found": "2026-12-07"
+      },
+      {
+        "date": "2026-06-16",
+        "kind": "product",
+        "title_ko": "덴소코리아 전장 부품 시험 AI 적용",
+        "title_en": "AI applied to Denso Korea automotive electronics testing",
+        "detail_ko": "마키나락스, 덴소코리아 차량용 전장 부품 시험 공정에 AI 비전 기반 이상 감지 기술을 적용하여 자동 기록 및 추적 체계 구축.",
+        "detail_en": "MakinaRocks applied AI vision-based anomaly detection to Denso Korea's automotive electronics testing, enabling automated recording and tracking.",
+        "source_url": "https://www.makinarocks.ai/news/%eb%a7%88%ed%82%a4%eb%82%98%eb%9d%bd%ec%8a%a4-%eb%8d%b4%ec%86%8c%ec%bd%94%eb%a6%ac%ec%95%84-%ec%9e%90%eb%8f%99%ec%b0%a8-%ec%a0%84%ec%9e%a5-%eb%b6%80%ed%92%88-%ec%8b%9c%ed%97%98-%ea%b3%b5%ec%a0%95/",
+        "source_name": "MakinaRocks",
+        "found": "2026-12-07"
+      },
+      {
+        "date": "2026-05-20",
+        "kind": "ipo",
+        "title_ko": "코스닥 상장",
+        "title_en": "KOSDAQ listing",
+        "detail_ko": "2026년 5월 20일 코스닥 상장, 공모가 15,000원, 384억원 조달.",
+        "detail_en": "Listed on KOSDAQ on May 20, 2026, with offering price 15,000 won, raising 38.4 billion won.",
+        "source_url": "https://m.stock.naver.com/ipo/A477850",
+        "source_name": "Naver Stock",
+        "found": "2026-12-07"
+      }
     ]
   },
   "checked": {
@@ -1708,6 +1789,8 @@
     "twelve-labs-2026": "2026-12-03",
     "upstage-2026": "2026-12-03",
     "asleep-2026": "2026-12-06",
-    "distyl-ai-2026": "2026-12-06"
+    "distyl-ai-2026": "2026-12-06",
+    "hebbia-2026": "2026-12-07",
+    "makinarocks-2026": "2026-12-07"
   }
 }

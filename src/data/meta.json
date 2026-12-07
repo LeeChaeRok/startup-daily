@@ -1,9 +1,10 @@
 {
-  "last_issue_date": "2026-12-06",
-  "issue_count": 55,
-  "generated_at": "2026-12-06T01:45:24.030Z",
+  "last_issue_date": "2026-12-07",
+  "issue_count": 56,
+  "generated_at": "2026-12-07T02:05:55.269Z",
   "models": [
-    "deepseek/deepseek-v4-flash"
+    "deepseek/deepseek-v4-flash",
+    "anthropic/claude-haiku-5.5"
   ],
-  "pool_size": 36
+  "pool_size": 33
 }
