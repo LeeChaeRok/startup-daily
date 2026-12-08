@@ -1717,6 +1717,54 @@
         "source_name": "Naver Stock",
         "found": "2026-12-07"
       }
+    ],
+    "nota-ai-2026": [
+      {
+        "date": "2026-12-01",
+        "kind": "funding",
+        "title_ko": "SBVA·SK네트웍스 등서 334억원 투자 유치",
+        "title_en": "Raised 33.4 billion won from SBVA, SK Networks, and others",
+        "detail_ko": "SBVA, SK네트웍스, 인터레이스자산운용으로부터 334억원 규모의 전략적 투자를 사모 전환사채 방식으로 유치했다.",
+        "detail_en": "Raised 33.4 billion won in strategic investment from SBVA, SK Networks, and Interlaced Asset Management via private convertible bonds.",
+        "source_url": "https://www.yna.co.kr/view/AKR20261201168900017?section=industry%2Fall",
+        "source_name": "연합뉴스",
+        "found": "2026-12-08"
+      },
+      {
+        "date": "2026-09-08",
+        "kind": "product",
+        "title_ko": "휴머노이드 AI 최적화 핵심 과제 주관",
+        "title_en": "Leads core humanoid AI optimization project",
+        "detail_ko": "노타가 LG전자, 모빌린트와 함께 국산 NPU 기반 휴머노이드 개발을 위한 AI 모델 최적화를 주관한다.",
+        "detail_en": "Nota leads AI model optimization for humanoid robots with LG Electronics and Mobilint using domestic NPU.",
+        "source_url": "https://blog.nota.ai/kr/newsroom/on-device-ai-humanoid-robots",
+        "source_name": "Nota AI Blog",
+        "found": "2026-12-08"
+      },
+      {
+        "date": "2026-05-06",
+        "kind": "product",
+        "title_ko": "모빌린트와 AI 최적화 기술 공급 계약",
+        "title_en": "AI optimization technology supply agreement with Mobilint",
+        "detail_ko": "노타가 모빌린트에 자사 AI 모델 최적화 플랫폼 '넷츠프레소'를 라이선스 공급하기로 했다.",
+        "detail_en": "Nota licenses its AI optimization platform 'NetsPresso' to Mobilint for edge AI solutions.",
+        "source_url": "https://blog.nota.ai/kr/newsroom/ko-newsroom-001",
+        "source_name": "Nota AI Blog",
+        "found": "2026-12-08"
+      }
+    ],
+    "reflection-ai-2026": [
+      {
+        "date": "2026-12-08",
+        "kind": "product",
+        "title_ko": "Beam 2 사전 학습 완료",
+        "title_en": "Completes pretraining of Beam 2",
+        "detail_ko": "Reflection AI가 8,390억 파라미터의 Beam 2 Base 사전 학습을 완료했다. 총 30.7조 토큰으로 학습했으며, 중간 학습 및 후속 학습은 진행 중이다.",
+        "detail_en": "Reflection AI completed pretraining of Beam 2 Base, an 839B-parameter sparse MoE model with 39B active parameters, trained on 30.7T tokens.",
+        "source_url": "https://www.unite.ai/ko/reflection-ai-completes-pretraining-for-839b-parameter-beam-2/",
+        "source_name": "Unite.AI",
+        "found": "2026-12-08"
+      }
     ]
   },
   "checked": {
@@ -1791,6 +1839,8 @@
     "asleep-2026": "2026-12-06",
     "distyl-ai-2026": "2026-12-06",
     "hebbia-2026": "2026-12-07",
-    "makinarocks-2026": "2026-12-07"
+    "makinarocks-2026": "2026-12-07",
+    "nota-ai-2026": "2026-12-08",
+    "reflection-ai-2026": "2026-12-08"
   }
 }
