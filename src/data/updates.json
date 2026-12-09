@@ -1765,6 +1765,54 @@
         "source_name": "Unite.AI",
         "found": "2026-12-08"
       }
+    ],
+    "skild-ai-2026": [
+      {
+        "date": "2026-12-01",
+        "kind": "product",
+        "title_ko": "OpenShell 안전 샌드박스 출시",
+        "title_en": "Launch of OpenShell Safety Sandbox",
+        "detail_ko": "스킬드 AI가 에이전트가 작성한 로봇 코드를 안전하게 실행하기 위한 OpenShell 샌드박스를 출시했다. Dexmate 모바일 로봇을 사무실 컨시어지로 활용하는 테스트를 진행 중이다.",
+        "detail_en": "Skild AI launched OpenShell, a safety sandbox for executing agent-written robot code, currently being tested on a Dexmate mobile robot as an office concierge.",
+        "source_url": "https://www.unite.ai/skild-ai-sandboxes-agent-written-robot-code-in-concierge-test/",
+        "source_name": "Unite.AI",
+        "found": "2026-12-09"
+      },
+      {
+        "date": "2026-11",
+        "kind": "product",
+        "title_ko": "Steel 시뮬레이션 솔버 출시",
+        "title_en": "Release of Steel Simulation Solver",
+        "detail_ko": "스킬드 AI가 엔비디아와 협력하여 오픈소스 Newton 물리 엔진용 GPU 가속 강체 동역학 솔버 Steel을 출시했다. PhysX보다 3.8배 빠른 시뮬레이션 성능을 제공한다.",
+        "detail_en": "Skild AI, together with NVIDIA, introduced Steel, a GPU-accelerated rigid-body dynamics solver for the open-source Newton physics engine, delivering 3.8x PhysX's simulation performance.",
+        "source_url": "https://www.skild.ai/blogs",
+        "source_name": "Skild AI Blog",
+        "found": "2026-12-09"
+      },
+      {
+        "date": "2026-08-31",
+        "kind": "product",
+        "title_ko": "S1 로봇 파운데이션 모델 출시",
+        "title_en": "Launch of S1 Robot Foundation Model",
+        "detail_ko": "스킬드 AI가 동영상 하나로 새로운 작업을 학습하는 플래그십 로봇 파운데이션 모델 S1을 출시했다. 로봇은 단일 비디오 데모를 통해 최대 10분 길이의 복잡한 작업을 수행할 수 있다.",
+        "detail_en": "Skild AI launched its flagship robot foundation model S1, which can learn new tasks from a single video demonstration, enabling robots to perform complex, long-horizon tasks up to 10 minutes.",
+        "source_url": "https://www.therobotreport.com/skild-ai-unveils-s1-flagship-robot-foundation-model/",
+        "source_name": "The Robot Report",
+        "found": "2026-12-09"
+      }
+    ],
+    "tessl-2026": [
+      {
+        "date": "2026-11-02",
+        "kind": "product",
+        "title_ko": "소프트웨어 팩토리 플랫폼 출시",
+        "title_en": "Launches Software Factory Platform",
+        "detail_ko": "AI 네이티브 소프트웨어 개발 플랫폼인 Tessl이 반복 가능한 스킬과 루프를 기반으로 에이전트가 소프트웨어 개발 작업을 수행할 수 있는 '소프트웨어 팩토리' 플랫폼을 출시했다. 티켓 구현, 코드 리뷰, 취약점 수정 등의 워크플로우를 자동화하며, 검증 및 피드백 메커니즘을 포함한다.",
+        "detail_en": "Tessl launched an open standards platform for building software factories, enabling teams to define reusable skills and loops for automating tasks such as ticket-to-PR, code review, and vulnerability remediation, with verification and feedback for trust and quality.",
+        "source_url": "https://sdtimes.com/ai-native-software-development/tessl-launches-software-factory-platform-to-support-ai-codings-transition-from-assistance-to-execution/",
+        "source_name": "SD Times",
+        "found": "2026-12-09"
+      }
     ]
   },
   "checked": {
@@ -1841,6 +1889,8 @@
     "hebbia-2026": "2026-12-07",
     "makinarocks-2026": "2026-12-07",
     "nota-ai-2026": "2026-12-08",
-    "reflection-ai-2026": "2026-12-08"
+    "reflection-ai-2026": "2026-12-08",
+    "skild-ai-2026": "2026-12-09",
+    "tessl-2026": "2026-12-09"
   }
 }
