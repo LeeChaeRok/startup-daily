@@ -1813,6 +1813,54 @@
         "source_name": "SD Times",
         "found": "2026-12-09"
       }
+    ],
+    "twinny-2026": [
+      {
+        "date": "2026-11-16",
+        "kind": "product",
+        "title_ko": "나르고 오더피킹 차세대 세계일류상품 선정",
+        "title_en": "NarGo Order Picking selected as Next-Generation World-Class Product",
+        "detail_ko": "트위니의 자율주행 물류 솔루션 '나르고 오더피킹'이 산업통상자원부와 KOTRA 주관 차세대 세계일류상품에 선정되었다.",
+        "detail_en": "Twinny's autonomous logistics solution 'NarGo Order Picking' was selected as a Next-Generation World-Class Product by the Ministry of Trade, Industry and Energy and KOTRA.",
+        "source_url": "https://www.hankyung.com/article/202611169760i",
+        "source_name": "한국경제",
+        "found": "2026-12-10"
+      },
+      {
+        "date": "2026-09-14",
+        "kind": "funding",
+        "title_ko": "신주 138만 주 발행",
+        "title_en": "Issued 1.38 million new shares",
+        "detail_ko": "트위니가 주당 14,355원에 138만 주의 신주를 제3자 배정으로 발행하여 약 198억 원을 조달했다.",
+        "detail_en": "Twinny issued 1.38 million new shares at KRW 14,355 each via third-party allotments, raising about KRW 19.8 billion.",
+        "source_url": "https://mekawire.com/news/twinny-pre-ipo-krw-14355-per-share-third-party-allotments-kosdaq-2027-20260914",
+        "source_name": "MEKAWIRE",
+        "found": "2026-12-10"
+      },
+      {
+        "date": "2026-09-01",
+        "kind": "funding",
+        "title_ko": "프리IPO 144억 원 유치",
+        "title_en": "Pre-IPO of KRW 14.4 billion",
+        "detail_ko": "트위니가 아토인베스트먼트, DS자산운용, 아토매니지먼트 등으로부터 144억 원(약 144억 원)의 프리IPO 투자를 유치했다.",
+        "detail_en": "Twinny raised KRW 14.4 billion in a pre-IPO round from Ato Investment, DS Asset Management, and Ato Management.",
+        "source_url": "https://www.investnews.co.kr/news/articleView.html?idxno=3002763",
+        "source_name": "인베스트",
+        "found": "2026-12-10"
+      }
+    ],
+    "vessl-ai-2026": [
+      {
+        "date": "2026-09-14",
+        "kind": "product",
+        "title_ko": "Provisioned Throughput 출시",
+        "title_en": "Provisioned Throughput launched",
+        "detail_ko": "VESSL Cloud에 PTU 단위로 모델 서빙 용량을 예약하고 처리량을 보장받는 인퍼런스 서비스를 출시했다.",
+        "detail_en": "Launched Provisioned Throughput, an inference service on VESSL Cloud that reserves model serving capacity and guarantees throughput in PTU units.",
+        "source_url": "https://docs.cloud.vessl.ai/ko/changelog/overview/updates",
+        "source_name": "VESSL AI",
+        "found": "2026-12-10"
+      }
     ]
   },
   "checked": {
@@ -1891,6 +1939,8 @@
     "nota-ai-2026": "2026-12-08",
     "reflection-ai-2026": "2026-12-08",
     "skild-ai-2026": "2026-12-09",
-    "tessl-2026": "2026-12-09"
+    "tessl-2026": "2026-12-09",
+    "twinny-2026": "2026-12-10",
+    "vessl-ai-2026": "2026-12-10"
   }
 }
