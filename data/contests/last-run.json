@@ -1,40 +1,40 @@
 {
  "checked": {
-  "링커리어": "2026-12-15",
-  "씽굿": "2026-12-15",
-  "올콘": "2026-12-15",
-  "위비티": "2026-12-15",
-  "콘테스트코리아": "2026-12-15"
+  "링커리어": "2026-12-16",
+  "씽굿": "2026-12-16",
+  "올콘": "2026-12-16",
+  "위비티": "2026-12-16",
+  "콘테스트코리아": "2026-12-16"
  },
- "date": "2026-12-15",
- "exported": 368,
+ "date": "2026-12-16",
+ "exported": 381,
  "sites": {
   "allcon": {
-   "calls": 9,
-   "changed": 1,
+   "calls": 8,
+   "changed": 0,
    "error": null,
    "extended": 0,
    "failed": 0,
    "failed_days": 0,
    "listed": 80,
    "missing": 0,
-   "new": 3,
+   "new": 2,
    "rechecked": 0,
-   "tries": 10,
+   "tries": 9,
    "unparsed": 0
   },
   "contestkorea": {
-   "calls": 44,
+   "calls": 60,
    "changed": 0,
    "error": null,
    "extended": 0,
    "failed": 0,
    "failed_days": 0,
-   "listed": 48,
+   "listed": 84,
    "missing": 0,
-   "new": 6,
+   "new": 19,
    "rechecked": 34,
-   "tries": 45,
+   "tries": 61,
    "unparsed": 0
   },
   "linkareer": {
@@ -44,26 +44,26 @@
    "extended": 0,
    "failed": 0,
    "failed_days": 0,
-   "listed": 319,
-   "missing": 1,
-   "new": 21,
+   "listed": 324,
+   "missing": 0,
+   "new": 14,
    "rechecked": 0,
    "tries": 8,
    "unparsed": 0
   },
   "thinkcontest": {
-   "calls": 55,
+   "calls": 53,
    "changed": 0,
    "error": null,
    "extended": 0,
    "failed": 0,
    "failed_days": 0,
-   "listed": 550,
+   "listed": 530,
    "missing": 0,
-   "new": 23,
-   "pages": 55,
+   "new": 12,
+   "pages": 53,
    "rechecked": 0,
-   "tries": 56,
+   "tries": 54,
    "unparsed": 0
   },
   "wevity": {
@@ -73,12 +73,12 @@
    "extended": 0,
    "failed": 0,
    "failed_days": 0,
-   "listed": 315,
+   "listed": 330,
    "missing": 1,
-   "new": 7,
-   "rechecked": 61,
+   "new": 12,
+   "rechecked": 56,
    "tries": 91,
-   "unparsed": 1
+   "unparsed": 0
   }
  }
 }
