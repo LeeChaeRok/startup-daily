@@ -1,0 +1,2582 @@
+{
+  "hakuou-robotics-2026": {
+    "tagline": "A company that makes automated forklifts for logistics and manufacturing sites.",
+    "category": [
+      "Robotics",
+      "Logistics Automation",
+      "Autonomous Driving"
+    ],
+    "headquarters": {
+      "country_ko": "Japan"
+    },
+    "founders": [
+      {
+        "role": "CEO",
+        "background": "Majored in Intelligent Systems Science at the graduate school of Tokyo Institute of Technology (now Institute of Science Tokyo). After gaining experience developing autonomous vehicles and logistics robots at a heavy industry company, an automotive company, and an autonomous driving startup, founded Hakuou Robotics in December 2022.",
+        "notable_achievement": "As technical leader of a commercial autonomous taxi service at an autonomous driving startup, led system design, behavior planning AI, and vehicle control development; at the same company, led the development and productization of automated forklift technology."
+      },
+      {
+        "role": "Executive Director & COO",
+        "background": "Graduated from Waseda University's School of Political Science and Economics, earned an MBA from Business Breakthrough University Graduate School. Worked in business development, management, and new business at the Recruit Group, eBay Japan, a digital broadcast distribution operator, and an autonomous driving startup. Involved with Hakuou Robotics from its early stage.",
+        "notable_achievement": "At an autonomous driving startup, led autonomous driving development and business development as project manager."
+      }
+    ],
+    "product": {
+      "summary": "Hakuou Robotics' AutoFork is an automated forklift that mounts the company's own autonomous driving software on a Logisnext walkie pallet truck. With a playback function that remembers a driving route once operated by a person, it can start automated operation from the day of delivery without PC work, and it recognizes the positions of multiple loaded pallets at once and transports them sequentially. It also automates inter-floor transport by linking with site equipment such as elevators, vertical conveyors, and palletizer robots. The 1-ton compatible 'AutoFork Reach' is scheduled for mass production in 2027.",
+      "problem_statement": "Logistics and manufacturing sites face a serious shortage of forklift operators, and existing automated transport equipment often remains at the proof-of-concept stage due to barriers of introduction cost and setup time.",
+      "solution": "Developed AutoFork, an automated forklift that uses proprietary autonomous driving technology for easy equipment setup and simple integration with existing equipment. It can switch between manned and unmanned operation with a single switch, and is available with a purchase price model without monthly license fees.",
+      "key_features": [
+        "Playback function: remembers a route manually operated once and repeats it; operable from the day of delivery.",
+        "Simultaneous recognition of multiple pallets: camera detects the positions of multiple scattered pallets at once.",
+        "Integration with existing equipment: automatic linkage with elevators, vertical conveyors, and palletizer robots.",
+        "±10 mm stop accuracy and obstacle detection.",
+        "Switch between manned/unmanned operation (single switch)."
+      ],
+      "tech_stack_or_innovation": "Proprietary autonomous driving software and object recognition technology. Laser guidance and playback function enable setting and changing automated transport scenarios on-site without specialized programming knowledge.",
+      "target_customer": "Factories and logistics warehouses of manufacturing, logistics, and 3PL companies.",
+      "business_model": "Purchase of the AutoFork walkie base unit (¥6.4M, excluding tax), with an optional Standard operation plan including a monthly license for equipment linkage and multi-unit coordination. Revenue from hardware sales and software licenses."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Toyota Industries (Toyota Automatic Loom Works and subsidiaries)",
+          "comparison": "Global forklift market leader. Has a lineup of autonomous forklifts 'Toyota AGV'. Hakuou differentiates as a Japanese startup by lowering introduction cost and setup time."
+        },
+        {
+          "name": "Mitsubishi Logisnext",
+          "comparison": "Hakuou's body supply partner and competitor. Also has its own AGV lineup. Hakuou secures product supply through the partnership while developing independent products."
+        },
+        {
+          "name": "Rocla (Finland, under Mitsubishi Logisnext)",
+          "comparison": "Global AGV/AMR leader. Hakuou specializes in lowering verification and introduction barriers in Japan."
+        }
+      ],
+      "key_differentiator": "As a Japanese-made automated forklift, it offers playback function for same-day operation, setup by on-site staff without a PC, easy integration with existing elevators and conveyors, and a purchase price without subscription.",
+      "moat": "Body supply partnership with Logisnext (August 2025) secures production base; incubation and capital relationship with Prologis provides logistics site network; product design complies with Japanese domestic electronic components and safety standards.",
+      "competitive_position_summary": "Although a new entrant in the Japanese automated forklift market, initial production lot of AutoFork sold out (approx. 3 months), won Japan Robot Award, and is rapidly accumulating proof-of-concept and deployment track records. Brand power is weaker than large forklift manufacturers, but strengths in introduction cost and setup speed appeal to small and mid-sized logistics and manufacturing sites."
+    },
+    "trending_reason": {
+      "summary": "Raised ¥600M (approx. KRW 5.6B) in Series A on December 16, 2026, and gained attention for rapid growth in the automated forklift market, with initial production lot selling out quickly and winning a robot award.",
+      "catalysts": [
+        "Severe driver shortage in Japanese logistics industry driving surging demand for automation.",
+        "Entering actual mass production and operation stage beyond proof-of-concept (initial lot sold out, multiple sites in actual operation).",
+        "Participation of JIC Venture Growth Investment (policy funds) opens possibilities for government and large enterprise channels."
+      ],
+      "growth_metrics": "Initial production lot of AutoFork walkie (10 units) sold out approximately 3 months after delivery start in December 2025 (announced April 2026). Won the 12th Japan Robot Award Excellence Award in the Business/Social Implementation category in November 2026."
+    },
+    "funding": {
+      "total_raised": "Approx. ¥600M",
+      "total_raised_note": "In yen. Approx. ¥600M (approx. KRW 5.58B at December 2026 exchange rate, approx. $3.76M at the time).",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Approx. ¥600M",
+        "note": "In yen. Series A round total of ¥600M raised through a third-party allocation. Announced on December 16, 2026."
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Sole investment by existing shareholder Prologis. August 2024."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Japan's automated forklift/AGV market is approx. ¥150B–¥200B (2025 est.). Global AGV market is approx. $4B in 2025, growing 15–20% CAGR.",
+      "market_trend": "Worsening labor shortages in Japanese logistics and manufacturing make automation essential. Government subsidies and robot adoption support are expanding. Demand surges for mass-produced, operationally proven products beyond proof-of-concept.",
+      "growth_potential": "Initial lot sold out, multiple sites deployed, robot award won, building B2B credibility. AutoFork Reach mass production planned in 2027 for product line expansion. Revenue expansion possible through logistics platform development.",
+      "risks": [
+        "Intensifying competition from large companies (Toyota, Mitsubishi, etc.).",
+        "Need for local regulations and partnerships when expanding outside Japan.",
+        "Supply chain risks from production expansion as a hardware manufacturer."
+      ],
+      "risk_mitigation": "Body supply partnership with Logisnext secures production base; partnerships with logistics real estate companies like Prologis leverage on-site networks; Series A funding strengthens capacity and quality systems."
+    },
+    "related_links": [
+      {
+        "title": "Hakuou Robotics official website"
+      },
+      {
+        "title": "Series A press release (Japanese)"
+      }
+    ],
+    "editor_pick_comment": "The initial lot selling out in three months signals that Japanese demand for automated forklifts has moved past proof-of-concept into a full-scale adoption phase."
+  },
+  "pickle-2026": {
+    "tagline": "A personal AI agent that handles everyday tasks for Koreans.",
+    "category": [
+      "AI Agent",
+      "Personal Assistant",
+      "Automation"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "role": "CEO and Co-founder",
+        "background": "Graduated from Hansung Science High School, then entered Kyung Hee University Medical School but dropped out. At age 22, founded fresh food distribution brand 'CumeFood' and grew it to annual sales of approx. KRW 2B. A serial entrepreneur. Established Pickle Inc. in Delaware, USA in September 2024.",
+        "notable_achievement": "Selected for YC Winter 2025 batch"
+      },
+      {
+        "role": "Co-founder",
+        "background": "From Kyung Hee University Medical School. Has experience researching AI models for wrist fracture diagnosis assistance during undergraduate studies. Oversees Pickle's backend and infrastructure."
+      },
+      {
+        "role": "Co-founder",
+        "background": "Graduated from Korea Science Academy of KAIST, then double-majored in Computer Science and Electrical & Electronic Engineering at KAIST. Has experience developing viral consumer apps such as a short-form dating app and a real-time walkie-talkie app."
+      },
+      {
+        "role": "Co-founder",
+        "background": "From Korea Science Academy of KAIST and KAIST. Leads AI development."
+      },
+      {
+        "role": "Co-founder",
+        "background": "From Sungkyunkwan University's Department of Computer Engineering. With SNS operation experience, has accumulated over 100M cumulative views."
+      }
+    ],
+    "team_highlights": "Composed of 6 founders, all in their 20s and Korean. Based in Silicon Valley, USA. Registered the Korean legal entity (Pickle Korea) in Q4 2026.",
+    "product": {
+      "summary": "Pickle is a personal AI agent app that, when users request via chat or voice, the AI directly browses websites and makes calls to handle everyday tasks such as restaurant reservations, product orders, KTX bookings, and customer service inquiries.",
+      "problem_statement": "Existing AI assistants (ChatGPT, Gemini, etc.) are limited to providing information or answering questions, so users still had to make calls, browse websites, and handle various tasks themselves.",
+      "solution": "Pickle accesses websites from its own cloud browser to handle login, search, order, and payment, and uses its own outgoing number to directly call restaurants, customer centers, etc. Important tasks (payment, reservations) require user approval before proceeding.",
+      "key_features": [
+        "Proxy calls: Uses its own 02 number to call restaurants, hospitals, customer centers, and government offices to handle inquiries, reservations, and refunds; provides real-time call monitoring and post-call summaries.",
+        "Web task delegation: The AI directly handles product search, order, and payment on Coupang, Daisomall, etc., as well as KTX booking and government document issuance on Government24.",
+        "App and service integration: Can connect with Naver, KakaoTalk, Gmail, Google Calendar, Government24, Coupang, telecom carriers, airlines, etc.",
+        "AI-to-AI scheduling: Checks free time with a friend's Pickle to coordinate meeting times and even handle restaurant reservations.",
+        "Mini-apps: Users can create custom mini-apps with desired functions and share them with friends.",
+        "PC app: Launched Windows and Mac apps on December 10, 2026."
+      ],
+      "tech_stack_or_innovation": "Proprietary cloud browser-based web automation + voice call AI engine. User account information (passwords, card numbers) is stored in an encrypted vault on the device and is never directly transmitted to the AI, forming a secure architecture.",
+      "target_customer": "General Korean consumers burdened by everyday tasks (calls, reservations, orders, civil complaints). Surpassed 1M MAU in 57 days after launch, securing a broad user base.",
+      "business_model": "Currently offered free in Korea as of 2026. Plans to launch a paid subscription model ('Pickle Plus') in H1 2027. Operating an 'energy' deduction system based on usage."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Meta Muse",
+          "comparison": "Personal AI agent launched by Meta in Korea in December 2026. It emphasizes partnerships with domestic platforms like Musinsa, Olive Young, Yogiyo, and Socar, but Pickle has captured the market earlier and leads in integration with more diverse Korean platforms like Naver and Government24."
+        },
+        {
+          "name": "A-Dot-All",
+          "comparison": "AI assistant service that makes proxy calls using the user's own phone number. Pickle differentiates by using a company number."
+        },
+        {
+          "name": "Naver TalkTalk/Clova",
+          "comparison": "Naver has taken a guarded stance, restricting platform access for AI agents. Pickle has already secured users for integrations with Naver Mail, Shopping, etc."
+        }
+      ],
+      "key_differentiator": "Position as an independent Silicon Valley-based startup. Emphasizes that it is not tied to the interests of existing platforms (Naver, Coupang) or advertisers, allowing it to prioritize user convenience in design.",
+      "moat": "Localization specialized in Korean phone calls and domestic platform integration (Naver, Government24, Korail, Coupang, etc.). User-provided account information and accumulated usage pattern data create switching barriers.",
+      "competitive_position_summary": "Secured the top spot by MAU in the Korean AI agent market in Q4 2026, establishing an early lead. Operates both a Silicon Valley headquarters and a Korean entity, pursuing global expansion and the Korean market simultaneously."
+    },
+    "trending_reason": {
+      "catalysts": [
+        "The differentiated value proposition of an 'action-oriented AI' that makes calls and handles web tasks for users, spreading through word of mouth.",
+        "Integration with services deeply embedded in Korean daily life, such as Naver, Government24, Korail, and Coupang.",
+        "Simultaneously launched PC app and video generation features with Meta Muse's entry into Korea, proving competitiveness.",
+        "Confirmed Series A investment of approx. KRW 70B from Altos Ventures and Hongshan (HSG)."
+      ],
+      "media_mentions": [
+        {
+          "source": "DealSite",
+          "title": "Pickle falls out with VCs... insists on 100B, SOS to Altos"
+        },
+        {
+          "source": "MoneyToday",
+          "title": "[Exclusive] Altos Ventures pushes 70B investment as lead investor in AI assistant 'Pickle'"
+        },
+        {
+          "source": "Newsis",
+          "title": "Pickle surpasses 1M users in 57 days... CEO Park Chae-geun 'Will launch paid subscription in H1 next year'"
+        },
+        {
+          "source": "Newsis",
+          "title": "AI assistant 'Pickle' with 1M monthly users now available on PC"
+        },
+        null,
+        null,
+        {
+          "source": "Maeil Business Newspaper"
+        },
+        {
+          "source": "Dong-A Ilbo/DBR"
+        },
+        {
+          "source": "Electronic Times (English)"
+        },
+        {
+          "source": "Byline Network",
+          "title": "AI agent 'Pickle' used by 400K in a month... Platform companies grow more concerned"
+        }
+      ],
+      "growth_metrics": "Beta launch on October 14, 2026 → 100,000 MAU within three weeks → 700,000 cumulative users in about 50 days → 1M MAU surpassed in 57 days → 1.2M daily active users (as of December 15). November new installs: 548,327 (up roughly 19x from the previous month). Ranked No. 2 among free apps on the App Store.",
+      "summary": "Pickle became one of Korea's fastest-growing AI apps, surpassing 1M MAU just 57 days after its domestic beta launch on October 14, 2026. In November, it recorded 548,000 new installs, ranking third behind ChatGPT and Claude and well ahead of Google Gemini (140,000)."
+    },
+    "funding": {
+      "total_raised": "Approx. KRW 70B",
+      "total_raised_note": "Series A KRW 70B (payment expected December 18, per DealSite report) + Seed KRW 6B (June 2025) total. Pre-seed (early 2025) undisclosed.",
+      "valuation_estimate": "$300M (based on SAFE valuation cap, est.)",
+      "latest_round": {
+        "amount": "Approx. KRW 70B",
+        "note": "Reduced from initial target of KRW 100B. Payment expected December 18. SAFE structure, valuation cap $300M (approx. KRW 390B).",
+        "notable_investors": [
+          null,
+          "Hongshan (HSG, formerly Sequoia Capital China)"
+        ]
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Selected for Y Combinator Winter 2025 batch, participation from NFX and Cru Capital"
+        },
+        {
+          "amount": "Approx. KRW 6B",
+          "note": "Approx. $4.6M (estimated at KRW 1,300/USD)"
+        },
+        {
+          "amount": "Approx. KRW 70B",
+          "note": "Approx. $54M (estimated at KRW 1,300/USD). Reduced from initial target of KRW 100B. Payment expected December 18."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The personal AI agent market is in early formation globally in 2026. SAM is estimated at approx. 20M personal assistant app users among Korea's approx. 50M smartphone users. Achieved 1M MAU within 2 months of launch, securing SOM.",
+      "market_trend": "The AI agent market began to fully open from H2 2026. Competition from global big tech in personal AI assistants is intensifying, with Meta Muse's entry into Korea (December 2026) and Apple Intelligence. Domestically, Pickle is enjoying a first-mover advantage as an independent startup.",
+      "growth_potential": "Plans to introduce a paid subscription model in H1 2027, transitioning from the current free service. Expanding user base with PC app launch. Currently serving Korea, the US, and Japan, with potential for further Asian market expansion. Holds a global network as a YC alum.",
+      "risks": [
+        "Possibility that domestic platforms like Naver, Coupang, and Korail may block or restrict AI agent access.",
+        "Offensive from global big tech (Meta (Muse), Apple, Google) leveraging financial resources and user bases.",
+        "Security incidents in the structure where user account information (Naver, Kakao, Coupang, etc.) is entrusted could be devastating.",
+        "The Series A target (KRW 100B) was not achieved and was reduced to KRW 70B, indicating possible contraction in investor sentiment.",
+        "Potential user churn from free tier when transitioning to paid subscription."
+      ],
+      "risk_mitigation": "Emphasizes a security structure where account info is stored in an encrypted vault on the device and not directly passed to the AI. Approaches competition with existing platforms as a strategy to 'grow the early market pie together' rather than directly competing. Plans to further secure the user base before the paid subscription conversion in H1 2027."
+    },
+    "related_links": [
+      {
+        "title": "Pickle Official Website (Korean)"
+      },
+      {
+        "title": "Pickle Official Help"
+      },
+      null,
+      null,
+      {
+        "title": "Wikipedia - Pickle (company)"
+      }
+    ],
+    "editor_pick_comment": "An AI agent that a team of six 20-something Koreans built to take on giant platforms like Naver, Coupang, and Meta, amassing 1 million users in 57 days. The key point to watch in future updates is their decision to raise an early Series A of KRW 70B—prioritizing survival over a larger cash pile."
+  },
+  "nectin-therapeutics-2026": {
+    "tagline": "A biotech developing PVR(CD155)-targeted immuno-oncology therapeutics and ADCs for solid tumors.",
+    "category": [
+      "Immuno-oncology",
+      "Antibody-drug conjugate (ADC)"
+    ],
+    "headquarters": {
+      "country_ko": "Israel"
+    },
+    "founders": [
+      {
+        "background": "From Hebrew University. Specializes in immunology and tumor biology.",
+        "notable_achievement": "Contributed to the discovery and targeting of the PVR(CD155) pathway."
+      }
+    ],
+    "team_highlights": "Chairman and interim CEO Dr. Yaron Daniely has extensive oncology R&D experience and has secured clinical collaborations with MD Anderson and MSD (Merck).",
+    "product": {
+      "summary": "Developing NTX1088, the first humanized monoclonal antibody targeting the PVR(CD155) protein, and NTX8090, an ADC conjugating the same antibody with an exatecan payload.",
+      "problem_statement": "There is an urgent need for new treatment options for solid tumor patients who have developed resistance to existing immune checkpoint inhibitors (PD-1/PD-L1, CTLA-4).",
+      "solution": "NTX1088 blocks the binding of PVR to inhibitory receptors TIGIT, CD96, and KIR2DL5a as well as the activating receptor DNAM1, and in particular prevents DNAM1 degradation, restoring T cell and NK cell activity. NTX8090 delivers the anticancer drug directly to PVR-positive tumor cells.",
+      "key_features": [
+        "First clinical-stage antibody targeting PVR(CD155).",
+        "35% objective response rate (PVR-positive patient group, Phase 1).",
+        "Developing two mechanisms (immune reactivation + ADC) targeting the same antigen."
+      ],
+      "tech_stack_or_innovation": "Unique mechanism of action that simultaneously blocks multiple receptor bindings of PVR; ADC design leveraging the internalization property of PVR upon antibody binding.",
+      "target_customer": "Patients with non-small cell lung cancer (NSCLC) and gastroesophageal junction (GEJ) cancer resistant to immune checkpoint inhibitors; later, patients with solid tumors including metastatic colorectal cancer (mCRC).",
+      "business_model": "As a clinical-stage biotech, pursuing co-development/licensing out with global pharmaceutical companies and potential self-commercialization."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "TIGIT-targeting antibodies (e.g., BMS-986207) block only part of the PVR pathway, whereas Nectin targets PVR itself to neutralize multiple receptors at once."
+        },
+        {
+          "comparison": "While some target the PVRIG pathway, Nectin directly targets PVR/CD155 for a more comprehensive approach."
+        }
+      ],
+      "key_differentiator": "First and only mechanism that simultaneously blocks three inhibitory signals (TIGIT, CD96, KIR2DL5a) by targeting a single antigen, PVR, and also prevents DNAM1 degradation.",
+      "moat": "Patent portfolio based on deep understanding of PVR biology; notable response rates and durability in a selected patient group (PD-L1 positive + PVR positive).",
+      "competitive_position_summary": "A next-generation immuno-oncology leader that could provide new treatment options for immune checkpoint inhibitor-resistant patients; early Phase 2 data will be critical."
+    },
+    "trending_reason": {
+      "summary": "On December 7, 2026, announced a $30M Series B investment led by aMoon. The PVR-targeting antibody NTX1088 showed a 17% objective response rate in resistant solid tumor patients in Phase 1, and a 35% response rate in PVR-positive patients, paving the way for Phase 2 entry.",
+      "catalysts": [
+        "35% response rate in resistant NSCLC/GEJ patients in Phase 1 (PVR positive).",
+        "Phase 1 initiation of PVR-targeted ADC NTX8090 imminent (expected Q1 2027).",
+        "Clinical collaboration with MSD (Merck) for combination with Keytruda."
+      ],
+      "growth_metrics": "In Phase 1, 8 of 46 patients (17%) achieved objective response, median duration of response exceeded 14 months, and 5 patients continue on treatment."
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed.",
+      "latest_round": {
+        "note": "Led by aMoon, with participation from new and existing investors including European Innovation Council Fund, Kos Biotechnology Partners, etc."
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed.",
+          "note": "Early-stage investment based on Hebrew University technology transfer (2017).",
+          "lead_investor": "Undisclosed."
+        },
+        {
+          "amount": "Undisclosed.",
+          "note": "Participation from aMoon, Peregrine Ventures, etc. (estimated 2020-2021).",
+          "lead_investor": "aMoon (estimated)."
+        }
+      ],
+      "total_raised_note": "Only Series B disclosed. Size of previous rounds not confirmed. / Series B, December 2026"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global immune checkpoint inhibitor market is estimated at approx. $50B in 2026, and the market for treatments targeting resistant solid tumors is estimated at over $15B.",
+      "market_trend": "Active research on 'next-generation immune checkpoints' to overcome resistance to first-generation PD-1/L1 immuno-oncology drugs. Combination therapies targeting various checkpoints such as TIGIT, LAG-3, and PVR are gaining attention.",
+      "growth_potential": "If NTX1088 proves efficacy in resistant NSCLC/GEJ in Phase 2, it could expand to the three major immuno-oncology indications (lung cancer, gastric cancer, colorectal cancer). The PVR-targeted ADC is expected to extend the treatment scope to immunologically 'cold tumors'.",
+      "risks": [
+        "Potential decline in response rate in Phase 2 compared to Phase 1 (diminished effect in a less selected patient population).",
+        "Increasing competition in the PVR target space (lessons from numerous TIGIT antibody clinical failures).",
+        "Inability to predict cash runway due to lack of disclosed financial information (only total funding of $30M disclosed)."
+      ],
+      "risk_mitigation": "Combination with Keytruda differentiates from first-generation immuno-oncology drugs and facilitates market entry; dual strategy with ADC pipeline to prepare for target resistance scenarios."
+    },
+    "related_links": [
+      {
+        "title": "Nectin Therapeutics Official Website"
+      },
+      {
+        "title": "Development Pipeline"
+      },
+      {
+        "title": "About Us"
+      }
+    ],
+    "editor_pick_comment": "The design of simultaneously blocking multiple immune inhibitory pathways with a single target, PVR, is differentiating, but the key is whether it can demonstrate clinical benefit in Phase 2. With the financial information disclosed so far, it is difficult to assess the company's sustainability."
+  },
+  "narrative-2026": {
+    "tagline": "AI platform that automates regulatory risk assessment for financial firms",
+    "category": [
+      "Compliance",
+      "Risk Management",
+      "AI Agent"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Product development experience in regulated industries",
+        "notable_achievement": "Co-founded Narrative"
+      },
+      {
+        "background": "Legal and compliance leadership at PayPal and LendingClub",
+        "notable_achievement": "Former PayPal, LendingClub"
+      }
+    ],
+    "team_highlights": "Engineering and customer-facing team from Palantir, Citadel, Cursor, Ramp, Stripe, Sardine, Ethos, Capchase",
+    "product": {
+      "summary": "Provides a 'judgment layer' where AI agents trained on a regulated company's internal policies, data, and past decisions handle repetitive tasks, while experts review and approve exceptions. Every decision and rationale is recorded in a single record for regulatory audits.",
+      "problem_statement": "In regulated industries, manual review and periodic sampling can't keep up with increasing workloads, and veteran experience and judgment can't scale across the organization.",
+      "solution": "Narrative pre-processes tasks with AI agents that learn an organization's unique risk appetite, and accumulates the rationale from cases verified and corrected by experts, reusing it for similar cases.",
+      "key_features": [
+        "Model-agnostic design enables use of best models",
+        "Custom-trained AI agents handle repetitive tasks",
+        "Operates within existing work tools",
+        "Connects all decisions, rationale, and audit trails in a single record"
+      ],
+      "tech_stack_or_innovation": "Uses a mix of frontier and custom models, continuously learning from expert judgment to build a proprietary 'judgment layer' for the organization.",
+      "target_customer": "Banks, fintechs, and other regulated financial institutions (future expansion into insurance, healthcare, defense, etc.)",
+      "business_model": "SaaS subscription"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "AI compliance platform; raised $175M from BlackRock HPS in June 2026"
+        },
+        {
+          "comparison": "AI agent for customer verification; raised $20M in April 2026"
+        }
+      ],
+      "key_differentiator": "A 'judgment layer' that replicates and scales an organization's risk judgment with AI, rather than rules",
+      "moat": "Data network effect: accuracy improves over time by learning an organization's unique policies, data, and past decisions",
+      "competitive_position_summary": "Differentiates by focusing on scaling expert judgment rather than rule automation, standing out in complex regulatory environments."
+    },
+    "trending_reason": {
+      "summary": "Exited stealth on December 2, 2026, raising $30M (including $25M Series A) led by Threshold Ventures and Slow Ventures. Secured production use cases with Lead Bank, Rain, Happen Bank.",
+      "catalysts": [
+        "Growing regulatory concerns over AI agents from US and European financial authorities",
+        "Surge in compliance automation demand from fintech and banks"
+      ],
+      "growth_metrics": "Undisclosed"
+    },
+    "funding": {
+      "total_raised_note": "Series A $25M, total $30M including seed round",
+      "valuation_estimate": "$80M (est.)",
+      "latest_round": {
+        "note": "Led by Threshold Ventures, with participation from Slow Ventures and others"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Led by Slow Ventures, amount undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global regtech market projected to grow to over $20B by 2030 (per external data)",
+      "market_trend": "Increased compliance automation demand due to regulatory tightening on AI agents; rising risk management complexity from fintech expansion",
+      "growth_potential": "Expandable beyond finance into insurance, healthcare, defense, and other regulated industries",
+      "risks": [
+        "Competition from well-funded rivals like Behavox",
+        "Regulatory approval risk for AI-driven judgments",
+        "Initial implementation burden requiring per-organization customization"
+      ],
+      "risk_mitigation": "Ensures regulatory flexibility through human-in-the-loop and model-agnostic design; provides hands-on onboarding"
+    },
+    "related_links": [
+      {
+        "title": "Narrative official website"
+      },
+      {
+        "title": "Narrative Series A announcement blog"
+      }
+    ],
+    "editor_pick_comment": "The compliance space is crowded with rule-based tools, but Narrative's approach of scaling an organization's tacit judgment with AI is a true differentiator — though it must prove the accuracy and reliability of its 'judgment layer' before expanding beyond finance into insurance and healthcare."
+  },
+  "breaker-industries-2026": {
+    "tagline": "An agent platform that lets you control unmanned systems by voice on the defense field.",
+    "category": [
+      "Defense",
+      "Autonomous Systems",
+      "AI Agents"
+    ],
+    "headquarters": {
+      "country_ko": "Australia"
+    },
+    "founders": [
+      {
+        "background": "Graduate of UNSW, Australia. Has experience in defense and software before starting the company. Estimated to possess military operational experience.",
+        "notable_achievement": "Founded the company through the UNSW Founders Defence 10x Accelerator program."
+      },
+      {
+        "background": "Machine learning engineer from UNSW, Australia. In charge of technical leadership.",
+        "notable_achievement": "Featured in a Forbes Australia interview as the founder of an autonomous defense startup."
+      },
+      {
+        "background": "From UNSW. Oversees overall technology. Estimated to have research experience in AI/robotics before founding.",
+        "notable_achievement": "All three founders are UNSW alumni, and through their collaborative relationship with the university, they have won the CRC-P national project."
+      }
+    ],
+    "team_highlights": "Team consists of the three co-founders plus engineers and military consultants. Many team members are veterans, reflecting actual operational requirements in product design.",
+    "product": {
+      "summary": "Avalon is AI agent software installed on existing unmanned platforms (drones, ground vehicles, surface vessels). It allows operators to command an entire robot team with a single spoken command using standard Push-to-Talk radios.",
+      "problem_statement": "Current military unmanned systems require one operator per vehicle, tied to a dedicated controller and screen, limiting force multiplication. Operators are already focused on primary tasks (driving, shooting, flying), and handling separate equipment is a burden.",
+      "solution": "Avalon runs on each robot's onboard edge computer, combining the operator's voice commands with mission context to control multiple units simultaneously. It continues operations even in communication-denied environments without relying on the cloud.",
+      "key_features": [
+        "Command an entire robot team using only voice (Push-to-Talk)",
+        "Offline operation: no cloud needed, works in jamming environments",
+        "Pre-inject context via mission briefing text or ATAK map data",
+        "Decision transparency: robots explain their decisions in plain text and log everything",
+        "Platform-neutral: can be installed on various types including drones, ground vehicles, and surface vessels"
+      ],
+      "tech_stack_or_innovation": "Proprietary noise-robust speech recognition, uncertainty-aware sequence decoding, and dynamic world model feedback loop. Small AI models optimized for edge devices. An agent architecture that interprets voice commands as real-time natural language.",
+      "target_customer": "Special operations commands and regular military units in the US, Australia, UK, Singapore, etc.; unmanned system manufacturers; defense prime contractors.",
+      "business_model": "Software license sales and integration service contracts. A revenue structure where drone manufacturers embed Avalon as an OEM. Revenue is being secured through direct contracts (pilot programs) with defense ministries."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Shield AI's Hivemind is an AI pilot specialized in autonomous flight. Breaker focuses on orchestrating multiple types (air, ground, sea) via voice commands."
+        },
+        {
+          "comparison": "Anduril provides sensor fusion and autonomous missions through its Lattice platform, but Breaker differentiates with a voice-based command interface."
+        },
+        {
+          "comparison": "Palantir is a battlefield data analysis and decision-support platform. Breaker focuses on real-time robot control and voice interfaces."
+        }
+      ],
+      "key_differentiator": "Operators command robot teams using only standard radios, with no extra equipment. Fully autonomous even in communication-denied environments. Platform-neutral and edge-onboard AI.",
+      "moat": "Military-specific speech recognition data and learning from real operational environments; lightweight edge device models; live pilot contracts with key customers (USSOCOM, Singaporean Ministry of Defence); cooperation network within AUKUS countries.",
+      "competitive_position_summary": "Leader in voice-based multi-robot orchestration. Established defense giants (Anduril, Palantir) are not specialized in voice commands, and smaller startups have yet to secure military certification. Currently in revenue generation, with the military taking notice of this product that shifts the operator-to-vehicle ratio from 1:1 to 1:N."
+    },
+    "trending_reason": {
+      "summary": "The A$9M (approx. KRW 8.3B) seed investment in November 2026 and the selection for the Australian government's CRC-P national project (A$1.68M, approx. KRW 1.56B) drew attention. Additionally, a trial operation with the Australian Army's 1st Armoured Regiment (December 2026) has accelerated its rise as a defense AI startup.",
+      "catalysts": [
+        "November 2026: US$6M (approx. A$9M) seed investment led by Bessemer",
+        "November 20, 2026: Australian government CRC-P grant of A$1.68M (approx. KRW 1.56B) awarded (consortium with Rheinmetall and UNSW)",
+        "October 2026: Demonstrated Avalon integration on Rheinmetall Boxer armored vehicle; voice-controlled drone command succeeded with less than 30 minutes of training",
+        "December 2026: Selected for on-site demonstration at Cultana AIS 2026 with the Australian Army's 1st Armoured Regiment",
+        "Signed pilot contracts with the US Special Operations Command (USSOCOM) and the Singaporean Ministry of Defence"
+      ],
+      "growth_metrics": "Cumulative investment as of December 2026: $11M (A$15.58M). Revenue-generating stage, but specific figures are undisclosed. Won a A$1.2M (approx. KRW 1.12B) grant from the Industry Growth Program in June 2026."
+    },
+    "funding": {
+      "total_raised_note": "$11M (est.) plus approx. $1.6M in grants. Includes Seed $6M (US$) + grants A$1.68M + A$1.2M.",
+      "valuation_estimate": "$80M (est.)",
+      "latest_round": {
+        "note": "Reported as A$9M (Australian dollars), while the company's official announcement is US$6M. Difference due to exchange rate fluctuations."
+      },
+      "funding_history": [
+        {
+          "note": "Led by Main Sequence. Approx. A$3M (est.)."
+        },
+        {
+          "note": "Australian government Industry Growth Program. A$1.2M."
+        },
+        {
+          "note": "Australian government CRC-P program. A$1.68M (approx. US$1.1M)."
+        }
+      ]
+    },
+    "market_outlook": {
+      "market_trend": "Major defense ministries are adopting human-machine teaming (HM-T) as a core strategy. AUKUS countries are jointly developing autonomous systems, driving surging demand for voice and natural language interfaces. Edge AI that works in communication-denied environments is a key topic.",
+      "growth_potential": "By enabling single-operator multi-robot operations, Avalon could expand the current 1:1 ratio to 1:5~1:20, potentially reducing total cost of ownership (TCO) by over 60% (est.), leading to rapid adoption.",
+      "risks": [
+        "Defense contracts are long-term and irregular, vulnerable to political changes (budget cuts, regime changes)",
+        "Large defense companies (Anduril, Shield AI) may develop similar capabilities in-house or acquire/merge",
+        "If speech recognition is vulnerable to battlefield noise or jamming, reliability may decrease",
+        "Regulation and export controls (ITAR, Australian defense export licenses) may limit market expansion"
+      ],
+      "risk_mitigation": "Diversified multinational customer portfolio (US, Australia, Singapore, UAE) reduces dependence on a single client. Platform-neutral architecture avoids lock-in to specific hardware vendors. Conducting CRC-P research to improve edge onboard speech recognition performance. Minimizes export regulation risks through AUKUS country base."
+    },
+    "related_links": [
+      {
+        "title": "Breaker Industries official website"
+      },
+      {
+        "title": "Official announcement of CRC-P award"
+      },
+      {
+        "title": "Official announcement of Seed investment"
+      },
+      {
+        "title": "Forbes Australia article"
+      },
+      {
+        "title": "UNSW investment portfolio introduction"
+      }
+    ],
+    "editor_pick_comment": "The military drone market will move toward orchestration software that breaks the person-to-machine ratio, and Breaker is accelerating that shift with the most natural interface: voice."
+  },
+  "undecimal-bio-2026": {
+    "tagline": "A platform biotech with technology for delivering siRNA to extrahepatic tissues",
+    "category": [
+      "siRNA therapeutics",
+      "Drug delivery platform"
+    ],
+    "headquarters": {
+      "country_ko": "United Kingdom"
+    },
+    "founders": [
+      {
+        "background": "Computational biologist, former CSO of MyHeritage, co-founder of Eleven Therapeutics",
+        "notable_achievement": "Authority in genetic data analysis, former professor at Columbia University"
+      },
+      {
+        "background": "Co-founder of Eleven Therapeutics, biotech operations expert"
+      }
+    ],
+    "team_highlights": "Composed of a lab in Cambridge (UK) and a computational team in Tel Aviv (Israel); UK team of 11 people",
+    "product": {
+      "summary": "The DELiveri® platform combines combinatorial chemistry and transformer-based AI to identify conjugates that deliver siRNA to extrahepatic tissues.",
+      "problem_statement": "There are multiple FDA-approved siRNA therapeutics, but delivery to extrahepatic tissues remains a major barrier. Existing GalNAc conjugates are specific only to the liver.",
+      "solution": "Using large combinatorial libraries and high-throughput screening that reads cellular uptake at single-molecule resolution, plus AI to decode structure-activity relationships, we design synthetic conjugates that deliver siRNA to desired cell types.",
+      "key_features": [
+        "Function-based readout (measures intracellular delivery, not binding)",
+        "Hypothesis-free: directly measures which molecules cells take up without assuming target biology",
+        "Small-molecule conjugates: easy to manufacture and characterize; compatible with existing development pathways",
+        "Iterative learning: each screening round generates training data for the next"
+      ],
+      "tech_stack_or_innovation": "Transformer-based AI + large-scale combinatorial chemistry + single-molecule resolution functional readout",
+      "target_customer": "Big pharma (already collaborating with Novo Nordisk, etc.), developers of renal-vascular disease therapies",
+      "business_model": "In-house pipeline development and research collaborations with large pharma (R&D fee + milestones + royalties)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Has a conjugate platform for extrahepatic delivery (Targeted RNAi Molecule, TRiM); clinical stage"
+        },
+        {
+          "comparison": "Leader in siRNA, pursuing extrahepatic delivery strategies; Undecimal differentiates with AI-based high-throughput screening"
+        }
+      ],
+      "key_differentiator": "Hypothesis-free discovery of molecules that cells themselves take up, and AI-driven structure-activity learning to accelerate iteration",
+      "moat": "Proprietary large-scale combinatorial library and single-molecule readout technology; as training data accumulates, AI prediction improves",
+      "competitive_position_summary": "Early-stage AI-based platform in extrahepatic siRNA delivery, but recognized potential through big pharma collaborations and notable investor participation"
+    },
+    "trending_reason": {
+      "summary": "In the high unmet-need field of extrahepatic siRNA delivery, raised $18M seed investment; platform's AI-based originality draws attention",
+      "catalysts": [
+        "Announced $18M seed investment alongside spin-off from Eleven Therapeutics in October 2026",
+        "Already signed collaborations with big pharma including Novo Nordisk",
+        "siRNA therapeutic market expansion (increasing demand for next-generation delivery technology after GalNAc)"
+      ],
+      "growth_metrics": "No disclosed revenue or pipeline stage"
+    },
+    "funding": {
+      "total_raised_note": "Seed round, oversubscribed",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Oversubscribed; Endpoints News calls it Seed, some outlets say Series A, but official press release says Seed"
+      }
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global siRNA therapeutics market estimated at approx. $6B by 2028, with potential to exceed $10B when including extrahepatic delivery technology",
+      "market_trend": "Extrahepatic delivery is the industry's biggest challenge after GalNAc; combining AI and combinatorial chemistry greatly improves screening efficiency",
+      "growth_potential": "Early stage but high growth expected due to big pharma collaborations and significant investor interest",
+      "risks": [
+        "No in vivo data or public preclinical results yet",
+        "Historical failures in extrahepatic delivery; technology validation required",
+        "Later clinical entry compared to competitors (Arrowhead, Alnylam, etc.)"
+      ],
+      "risk_mitigation": "Collaborations with large pharma secure resources and accelerate validation; AI platform itself can diversify targets"
+    },
+    "editor_pick_comment": "Given that validating extrahepatic delivery is the industry's biggest challenge, Undecimal's technology risk remains high until the platform demonstrates actual drug distribution in animal models."
+  },
+  "reme-d-2026": {
+    "tagline": "A biotech creating cold-chain-free molecular diagnostic kits optimized for low-resource settings in Africa.",
+    "category": [
+      "Molecular Diagnostics",
+      "Health Tech",
+      "African Healthcare"
+    ],
+    "headquarters": {
+      "country_ko": "Egypt"
+    },
+    "founders": [
+      {
+        "background": "Has experience participating in a project to build Egypt's domestic diagnostic system during the COVID-19 response.",
+        "notable_achievement": "Founded Reme-D, filed a US patent, developed 30 diagnostic kits, and supplied over 550K diagnostic kits within two years of founding."
+      }
+    ],
+    "team_highlights": "Half of the 50 employees are women scientists.",
+    "product": {
+      "summary": "Reme-D is a Cairo, Egypt-based biotech that manufactures cold-chain-free molecular diagnostic kits in-house. It offers over 30 diagnostic products for infectious diseases and genetic disorders, at up to 6x cheaper than imported alternatives.",
+      "problem_statement": "In Africa, only 30% of healthcare facilities have basic diagnostic equipment. Most diagnostic kits are imported and require cold-chain distribution, making them difficult to use in areas with unstable electricity.",
+      "solution": "Leveraging nanotechnology and lyophilization, the company developed diagnostic kits stable at temperatures above 30°C. Local production reduces logistics costs and improves supply reliability.",
+      "key_features": [
+        "No refrigeration needed (room temperature stability)",
+        "Up to 6x cheaper than imports",
+        "Can diagnose 30 diseases (TB, HIV, hepatitis, HPV, Familial Mediterranean Fever, etc.)",
+        "Deployed a portable solar-powered mobile testing unit"
+      ],
+      "tech_stack_or_innovation": "Reagent stabilization technology based on nanotechnology and lyophilization; US patent pending.",
+      "target_customer": "Public and private healthcare institutions, laboratories, and government health agencies in Africa and the Middle East.",
+      "business_model": "B2B sales of diagnostic kits and lab consumables, supply of mobile diagnostic units."
+    },
+    "competitive_landscape": {
+      "key_differentiator": "Price competitiveness through local production; removal of logistics barriers via cold-chain-free technology.",
+      "moat": "Patented nanotechnology (pending), and a region-specific product portfolio including genetic diagnostics for Familial Mediterranean Fever.",
+      "competitive_position_summary": "Early-stage but has secured credibility through collaboration with the WHO Egypt office; supplies products to four countries."
+    },
+    "trending_reason": {
+      "summary": "Closed a $1.45M pre-Series A in July 2026; participated in the WHO solar-powered mobile testing unit project.",
+      "catalysts": [
+        "Pre-Series A led by Anara Impact Capital",
+        "Solar mobile testing unit project in partnership with the WHO Egypt office",
+        "Track record of supplying over 550K diagnostic kits"
+      ],
+      "growth_metrics": "Grown to 50 employees since founding in 2023; plans to expand production facilities to 1,500 sqm, with production capacity expected to increase 10x."
+    },
+    "funding": {
+      "total_raised_note": "Includes a $500,000 equity investment from GIF in April 2026 and a $1.45M pre-Series A in July 2026.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Includes $500,000 from GIF"
+      },
+      "funding_history": [
+        {
+          "note": "Equity investment from Global Innovation Fund"
+        },
+        {
+          "note": "Led by Anara Impact Capital, with GIF re-participating"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The African in vitro diagnostics market is estimated at approx. $1.5B in 2025, with local production accounting for a negligible share, indicating significant growth potential.",
+      "market_trend": "Rising infectious disease burden, emergence of new diseases due to climate change, and growing demand for local production and cold-chain-free technology.",
+      "growth_potential": "Currently active in four countries; plans to expand across Africa; production capacity to increase 10x.",
+      "risks": [
+        "Competition from large diagnostics companies (Roche, Abbott, etc.)",
+        "Potential delays in obtaining regulatory certifications per country",
+        "Challenge of maintaining quality while scaling production"
+      ],
+      "risk_mitigation": "Differentiation through patented technology, credibility via WHO partnership, phased market expansion strategy."
+    },
+    "editor_pick_comment": "Cold-chain-free, locally produced diagnostic kits could be a game-changer for the African health market, but competition with global players and regulatory hurdles will be key challenges."
+  },
+  "aktoria-robotics-2026": {
+    "tagline": "A teleoperation platform for collecting robot training data in real-world environments",
+    "category": [
+      "Robot Data Collection",
+      "Teleoperation"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "MS in Machine Learning from CMU, Researcher at Microsoft Research, participated in research at MIT, Cambridge, and National University of Singapore",
+        "notable_achievement": "Author of 15+ papers"
+      },
+      {
+        "background": "MS in Robotics from CMU, studied Physics and Quantum Technologies at IISc Bangalore, previously at Zoox",
+        "notable_achievement": "Recipient of India's highest youth honor Bal Puraskar, first author on multiple papers at ICRA and IORS"
+      }
+    ],
+    "product": {
+      "summary": "Aktoria Robotics provides low-latency remote control software and a 24/7 network of skilled robot operators, helping robotics companies collect data in real-world environments and solve deployment challenges.",
+      "problem_statement": "Real-world task data needed for training robot foundation models mostly consists of short, scripted tasks collected in lab environments, while data on complex multi-step tasks and failure scenarios is extremely scarce. Moreover, full autonomy is not yet realized, so robotics companies face high cost and time in building their own teleoperation teams.",
+      "solution": "Aktoria offers low-latency (approx. 140ms between US-India) teleoperation software and a pool of skilled operators distributed across India, Mexico, and the US. It records the moments when an operator intervenes when the robot is stuck, collecting high-quality teleoperation data including failure scenarios.",
+      "key_features": [
+        "Sub-5ms local, sub-140ms international low-latency teleoperation",
+        "24/7 operations center (India, Mexico, US)",
+        "Automatic recording of intervention data",
+        "Egocentric video and handheld gripper (UMI) data collection",
+        "Full data ownership per customer with support for export/deletion"
+      ],
+      "tech_stack_or_innovation": "Proprietary low-latency teleoperation software, data pipeline that automatically records operator intervention when robot fails",
+      "target_customer": "Robot foundation model developers, deployed robotics companies (especially mobile manipulators and humanoids)",
+      "business_model": "Revenue based on customer robot deployment and data collection service contracts, recurring contract revenue of six-figure per week (approx. $100K+)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "They combine data evaluation with in-house data collection, but Aktoria's 'Human as API' approach integrates intervention data and operations."
+        },
+        {
+          "comparison": "Focuses on collecting demonstrations in real-world task environments, but does not combine a 24/7 global operator network with low-latency remote control like Aktoria."
+        }
+      ],
+      "key_differentiator": "Intentionally collecting intervention data at the moment a robot model fails in real deployment, providing key data needed to improve foundation model recovery capabilities.",
+      "moat": "Proprietary robots and global operator network, low-latency teleoperation infrastructure, already secured six-figure weekly contract revenue and profitability.",
+      "competitive_position_summary": "Holds a leading position in teleoperation data collection, growing rapidly with early investments from Accel and Y Combinator and customer acquisition."
+    },
+    "trending_reason": {
+      "summary": "Raised $6M seed round led by Accel in December 2026 and joined Y Combinator batch, achieved profitability and six-figure weekly contract revenue within six months of founding.",
+      "catalysts": [
+        "$6M seed round (Accel, Y Combinator, and others)",
+        "Surge in demand for real-world environment data needed for robot foundation model training",
+        "Data bottleneck highlighted as a key issue at Conference on Robot Learning (CoRL) 2026"
+      ],
+      "growth_metrics": "Six-figure weekly recurring contract revenue (est. $100K+), achieved GAAP profitability within six months of founding, currently about 50 people with plans to expand to 300 within a year."
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "Among the robot foundation model market (est. approx. $200B), the real-world data collection market is growing rapidly, but exact TAM is undisclosed.",
+      "market_trend": "Increasing demand for data collection (especially teleoperation and failure data) to achieve robot autonomy, data bottleneck emerged as a core topic at CoRL 2026.",
+      "growth_potential": "Still in early stage, but data collection demand is expected to explode with the expansion of robot deployment. Achieving profitability and six-figure weekly contract revenue within six months of founding indicates high growth potential.",
+      "risks": [
+        "Intensifying competition: similar startups like Mecka and Humyn, and in-house data collection capabilities of large robotics companies.",
+        "Technical limitations: maintaining scalability and reliability of ultra-low-latency remote control.",
+        "Operational risks: quality management and cost control when expanding global operator network."
+      ],
+      "risk_mitigation": "Exclusive investment in proprietary robots and network, customer lock-in through 24/7 operations and data ownership policies, strong investor support from Accel and others."
+    },
+    "related_links": [
+      {
+        "title": "Aktoria Robotics Official Website"
+      },
+      {
+        "title": "Y Combinator Company Profile Page"
+      },
+      {
+        "title": "Business Standard Article"
+      },
+      {
+        "title": "EINPresswire Article"
+      },
+      {
+        "title": "Robotics and Automation News Article"
+      },
+      {
+        "title": "DevCuration Article"
+      }
+    ],
+    "editor_pick_comment": "Selling 'data pickaxes' in the robot data market: Collecting failure data could be the key to solving a critical weakness of foundation models."
+  },
+  "grip-robotics-2026": {
+    "tagline": "A company building robots that sort plastics from organic waste.",
+    "category": [
+      "Robotics",
+      "Waste Management"
+    ],
+    "headquarters": {
+      "country_ko": "Switzerland"
+    },
+    "founders": [
+      {
+        "background": "Robotics researcher from ETH Zurich. Published at ICRA. Worked at Gravis Robotics, Ursa Mining, etc.",
+        "notable_achievement": "Developed autonomous race cars."
+      },
+      {
+        "background": "From ETH Zurich. Co-founded and engineered at Ursa Mining. Experience at ANYbotics and AMZ (autonomous race cars).",
+        "notable_achievement": "Developed autonomous mining excavators and drones."
+      }
+    ],
+    "team_highlights": "A six-person team consisting of two co-founders and four robotics engineers. Actively hiring in Switzerland, Poland, and the US.",
+    "product": {
+      "summary": "Grip provides a robotic system that combines AI vision and custom grippers to automatically pick contaminants like plastics at organic waste processing facilities. It can perform up to 22 grips per minute, offers longer endurance than humans, and is highly scalable.",
+      "problem_statement": "Manually picking plastics mixed into organic waste (e.g., food scraps) is still common. Existing sorting robots only work on conveyor belts with neatly arranged waste and fail when waste is crumpled or tangled as in real conditions.",
+      "solution": "Grip uses learning-based manipulation (Grasp AI) and a durable tri-directional gripper to pick contaminants even in the most chaotic waste streams (front-end). The robot shares all grip success/failure data across units, becoming more accurate and adaptive over time.",
+      "key_features": [
+        "Custom tri-directional gripper: up to 22 grips per minute.",
+        "Vision model for contaminant recognition and grip reinforcement learning.",
+        "A learning system where all robots share data.",
+        "Adding touch sensing."
+      ],
+      "tech_stack_or_innovation": "Grip's core is 'intelligence.' Unlike conventional robots that repeat fixed motions, Grip collects and learns from all grip data (including successes and failures) during real operation to continuously improve manipulation. The hardware is based on low-cost industrial arms, with replaceable gripper fingers to enhance durability and reduce maintenance costs.",
+      "target_customer": "Organic waste processing plants in Europe and North America (approx. 10,000 facilities). Plans to expand into construction waste, e-waste, and the overall waste processing market (>$15B).",
+      "business_model": "Robots provided as-a-service. Customers pay a monthly fee without upfront investment; Grip handles installation and maintenance."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Raised approx. $91M as of December 2024. Uses suction arms but performs optimally under well-sorted conditions. Grip can operate in more chaotic environments."
+        },
+        {
+          "comparison": "Raised approx. $29M. Specialized in recycling sorting robots. Grip focuses particularly on organic waste."
+        },
+        {
+          "comparison": "Large public company selling sensor-based sorting systems. Grip differentiates with robotic arm manipulation."
+        }
+      ],
+      "key_differentiator": "First, targets organic waste—the dirtiest, most variable stream. Second, all robots share and learn from grip data, adapting on-site. Third, low-cost industrial arm hardware and an as-a-service model reduce the initial investment barrier for customers.",
+      "moat": "Accumulates a unique grip dataset obtainable only from waste sites, creating a data network effect over time that competitors find hard to catch up with.",
+      "competitive_position_summary": "Grip is still an early-stage startup at Seed level, far behind AMP Robotics or TOMRA in scale and capital. However, in the organic waste niche, it is rapidly building a position with 'data-driven adaptive grip' technology, attracting investor attention after the YC Demo Day."
+    },
+    "trending_reason": {
+      "summary": "The news of a $3M pre-seed raise (approx. KRW 3.9B) announced on December 14, 2026, along with participation in Y Combinator S26 batch, drew attention. According to the World Bank, global municipal waste generation is projected to reach 3.86 billion tons annually by 2050, driving demand for cost-effective AI-robot-based waste processing.",
+      "catalysts": [
+        "Selected for Y Combinator Summer 2026 batch and raised $3M pre-seed (2026-12-14).",
+        "Current pilots at La Coulette and Biogas Zürich in Switzerland.",
+        "Preparing the first project in California."
+      ],
+      "growth_metrics": "Customers: 2 pilot sites (Europe) → targeting 5 paid customers. Current team of 6. Quarterly customer growth rate: undisclosed."
+    },
+    "funding": {
+      "total_raised_note": "Combined with Y Combinator base investment ($500K) and pre-seed $3M.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "notable_investors": [
+          null,
+          null,
+          null,
+          "Google executives (Angel)",
+          "Foxglove executives (Angel)",
+          "Voliro executives (Angel)"
+        ]
+      },
+      "funding_history": [
+        {
+          "note": "Y Combinator Summer 2026 batch base investment"
+        },
+        {
+          "amount": "Undisclosed",
+          "lead_investor": "Undisclosed"
+        },
+        {
+          "note": "Round lead: VitaminºC, Movens Capital"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global waste processing market is estimated at over $150B annually. Grip initially targets the organic waste segment. SAM (approx. 10,000 organic waste processing plants in Europe and North America) is in the hundreds of millions of dollars. SOM (contracting with 50-100 facilities within three years) is in the tens of millions.",
+      "market_trend": "According to the World Bank, global municipal waste generation is expected to rise from 2.56 billion tons in 2022 to 3.86 billion tons in 2050 (1.5% CAGR). The EU and US are tightening landfill methane regulations and expanding investments in organic waste processing infrastructure. Demand for AI- and robot-based automation is rising.",
+      "growth_potential": "Starting from the organic waste market, expansion possible into construction, e-waste, and other waste streams (est.). The as-a-service model ensures long-term recurring revenue. With five European and three US facilities secured by 2027, annual revenue is expected to exceed $1M.",
+      "risks": [
+        "High early market education and sales costs; conservative purchasing decisions at waste plants.",
+        "Potential retaliation from large competitors like AMP Robotics and TOMRA.",
+        "Robot durability issues: failure rates during long-term operation in corrosive/putrefying environments."
+      ],
+      "risk_mitigation": "As-a-service model reduces customer upfront burden. Replaceable gripper fingers adopted. Data network effects widen tech gap vs. competitors. Potential to secure additional funding and sales channels through YC network."
+    },
+    "editor_pick_comment": "The founder switched the launchpad from rockets to landfills, but the market is bigger because 'dirty and hard' problems give robots a clearer incentive to replace humans."
+  },
+  "chart-2026": {
+    "tagline": "A company building hybrid rockets that people can ride safely",
+    "category": [
+      "Space",
+      "Rocket"
+    ],
+    "headquarters": {
+      "country_ko": "Japan"
+    },
+    "founders": [
+      {
+        "role": "CEO",
+        "background": "Before founding Chart, ran a space balloon business focusing on stratospheric photography and educational projects"
+      }
+    ],
+    "team_highlights": "CTO Daisuke Nishihama, COO Kouki Kitagawa, technical advisor Professor Ahiro Fukuchi (Saitama Institute of Technology, specializing in combustion and propulsion engineering)",
+    "product": {
+      "summary": "Chart designs and develops hybrid rocket engines that combine solid fuel with liquid/gaseous oxidizer, aiming to create a safe rocket capable of carrying humans in the future.",
+      "problem_statement": "Existing solid rockets are difficult to control after ignition, while liquid rockets have complex structures that impose limits in cost and safety.",
+      "solution": "The hybrid method, which separates fuel and oxidizer, reduces explosion risk. Adjusting oxidizer flow enables thrust control and combustion termination. A single feed system simplifies the structure, lowering development and testing costs.",
+      "key_features": [
+        "Hybrid propulsion system: solid fuel + liquid/gaseous oxidizer",
+        "Extremely low risk of fuel-only explosion",
+        "Burn termination and thrust control possible by cutting off oxidizer",
+        "Simplified structure with a single oxidizer feed system",
+        "Aiming for low-cost, high-frequency launches"
+      ],
+      "tech_stack_or_innovation": "In-house designed hybrid rocket engine (ground combustion test completed in December 2025)",
+      "target_customer": "Future demand for small satellite launches, space tourism, and suborbital flights for research. Currently supports rocket and propulsion R&D for universities and companies.",
+      "business_model": "Provides rocket launch services, engine and propulsion system technology development support, and runs stratospheric photography, content production, and IP collaboration projects using space balloons to secure funds for technology development."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Another Japanese hybrid rocket startup raised a $20M (approx. KRW 26B) seed investment in August 2026. It is progressing development on a much larger scale than Chart."
+        }
+      ],
+      "key_differentiator": "Own revenue base from space balloon business; runs IP and entertainment projects alongside rocket development to engage the public.",
+      "moat": "Differentiated hybrid propulsion technology, proprietary ground combustion test data, technical collaboration network with companies and universities.",
+      "competitive_position_summary": "Chart is at an early stage in Japan's hybrid rocket sector, but is establishing a foothold in a niche market based on the successful test of its own engine and execution capability proven through space balloons."
+    },
+    "trending_reason": {
+      "summary": "Announced a pre-seed investment in November 2026 and disclosed a target for a demonstration rocket launch in 2027, increasing attention in Japan's space startup ecosystem.",
+      "catalysts": [
+        "2026-11-27: Raised pre-seed round (participants include Saitama Resona, AntAI, Beyondge, etc.)",
+        "2026-12-21 (announced; ground combustion test estimated to have occurred in December 2025) successful ground combustion test",
+        "Plans for demonstration rocket launch in 2027"
+      ]
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "total_raised_note": "Exact amount of pre-seed round not disclosed",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "stage": "Pre-seed",
+        "amount": "Undisclosed",
+        "note": "Third-party allocation capital increase",
+        "lead_investor": "Saitama Resona Startup Support Investment Business Limited Liability Partnership",
+        "notable_investors": [
+          null,
+          null,
+          null,
+          "Individual investor"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Pre-seed",
+          "amount": "Undisclosed",
+          "note": "Third-party allocation capital increase, Saitama Resona and others participated",
+          "lead_investor": "Saitama Resona Startup Support Investment Business Limited Liability Partnership"
+        }
+      ]
+    },
+    "market_outlook": {
+      "market_trend": "With the Japanese government's space industry promotion policies and increasing demand for small satellites, space tourism, and stratospheric utilization, hybrid rockets are gaining attention for their low cost and safety.",
+      "growth_potential": "If the demonstration launch succeeds in 2027, Chart could secure a leading position in Japan's hybrid rocket market, with plans to expand to manned flights.",
+      "risks": [
+        "Technological development uncertainty (needs combustion testing and flight verification)",
+        "Funding risk (undisclosed amount; needs to secure continuous R&D funds)",
+        "Intensifying competition (competing with well-funded startups like Letara)",
+        "Regulatory and administrative procedures (Japanese space regulations and securing launch sites)"
+      ],
+      "risk_mitigation": "Revenue diversification through space balloon business, leveraging corporate and university collaboration network, and bringing in a technical advisor (professor from Saitama Institute of Technology) to mitigate technical risk."
+    },
+    "related_links": [
+      {
+        "title": "Chart official website"
+      },
+      {
+        "title": "Chart company overview"
+      },
+      {
+        "title": "Chart rocket development page"
+      }
+    ],
+    "editor_pick_comment": "What makes Chart unique is that it first generated cash flow with space balloons and then pivoted to rockets. The 2027 demonstration launch could be the first signal that changes Japan's hybrid rocket landscape."
+  },
+  "zendir-systems-2026": {
+    "tagline": "Digital twin platform for orbital service training",
+    "category": [
+      "Space Technology",
+      "Digital Twin",
+      "Simulation"
+    ],
+    "headquarters": {
+      "country_ko": "Australia"
+    },
+    "founders": [
+      {
+        "role": "CEO & Co-founder",
+        "background": "Engineer at the Australian Defence Force Academy",
+        "notable_achievement": "Started developing a high-fidelity digital twin platform after a satellite deployment failure"
+      },
+      {
+        "role": "CTO & Co-founder",
+        "background": "Engineer at the Australian Defence Force Academy",
+        "notable_achievement": "Co-developed the Z-Engine high-fidelity simulation engine"
+      }
+    ],
+    "team_highlights": "A small team of 13, mostly engineers and space operations experts",
+    "product": {
+      "summary": "A digital twin-based simulation platform for satellite and space mission operators. It can train and verify complex space missions such as orbital servicing, rendezvous, docking, and refueling.",
+      "problem_statement": "Existing simulation tools are disconnected from real mission operational environments, making adequate training and verification difficult for high-risk missions like orbital servicing.",
+      "solution": "Provides system-level simulation based on a high-fidelity digital twin engine (Z-Engine), with hardware-in-the-loop integration, synthetic data generation, and automation. In particular, the RPO (Rendezvous and Proximity Operations) testbed realistically reproduces orbital service scenarios.",
+      "key_features": [
+        "Z-Engine: high-fidelity digital twin engine",
+        "Zendir Studio: mission design and simulation configuration tool",
+        "RPO testbed: rendezvous, proximity operations, docking, and fuel transfer simulation",
+        "Operator training and mission rehearsal capabilities",
+        "Integration with real satellite data"
+      ],
+      "tech_stack_or_innovation": "The proprietary Z-Engine supports physics-based simulation and system-level integration, and can reflect real-time data. Unlike NASA's GMAT or Ansys STK, it is specialized for operator training and hardware integration.",
+      "target_customer": "Space agencies (Australian Space Agency, NASA, etc.), defense organizations, satellite operators, commercial space service companies (Astroscale, etc.), university labs",
+      "business_model": "Platform licensing and customized simulation service provision. Also builds testbeds tailored to customers' satellites and operational procedures."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "STK has strengths in orbit analysis and mission design, but Zendir focuses on high-fidelity operator training and digital twins."
+        },
+        {
+          "comparison": "GMAT is an open-source orbit design tool; Zendir provides a commercialized training and rehearsal environment."
+        },
+        {
+          "name": "Astroscale (in-house simulator)",
+          "comparison": "Astroscale is an orbital service provider and may have its own simulator, but Zendir is a general-purpose platform applicable to various customers."
+        }
+      ],
+      "key_differentiator": "A high-fidelity digital twin optimized for operator training and mission rehearsal, demonstrated through a joint whitepaper with Astroscale.",
+      "moat": "The RPO testbed is a validated environment modeled after real space service missions, with high entry barriers. Support from the Australian Space Agency and collaboration with Astroscale enhance credibility.",
+      "competitive_position_summary": "As the orbital service and space sustainability sector grows, Zendir is securing a leading position in the training and verification market."
+    },
+    "trending_reason": {
+      "summary": "In November 2026, the Australian Space Agency officially introduced Zendir's RPO testbed, attracting attention. As the orbital service market expands, demand for operator training is increasing.",
+      "catalysts": [
+        "Australian Space Agency's Moon to Mars program support",
+        "Joint whitepaper with Astroscale U.S. (November 2026)",
+        "Growing global interest in space sustainability and satellite life extension"
+      ],
+      "growth_metrics": "Raised AU$3.3M in seed round, conducted 6 mission rehearsals with 85 participants, including 11 from Astroscale U.S. operations"
+    },
+    "funding": {
+      "total_raised_note": "In Australian dollars. The only publicly disclosed equity issuance is the November 2024 seed round of AU$3.3M. The scale of early angel investment is undisclosed.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "AU$3.3M (approx. KRW 2.6B). Co-led by Investible and Beaten Zone Venture Partners. Oversubscribed."
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Galileo Ventures invested in 2021 (est.). Exact amount undisclosed."
+        },
+        {
+          "note": "AU$3.3M (approx. KRW 2.6B). Co-led by Investible and Beaten Zone Venture Partners. Oversubscribed."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global space simulation market is estimated at about $1.2B in 2025, and the orbital service market is expected to grow at over 20% CAGR by 2030.",
+      "market_trend": "Growing interest in space sustainability and satellite life extension is increasing orbital service missions, driving demand for operator training and simulation.",
+      "growth_potential": "Zendir has entered an early market and is expanding to North America and Europe with Australian government support and international partnerships. Even at the seed stage, it has significant potential to secure customers in defense and commercial sectors.",
+      "risks": [
+        "Market dominance of competitors (Ansys, NASA GMAT)",
+        "Early-stage company, time required for customer acquisition and large contracts",
+        "Space industry dependence on government budgets"
+      ],
+      "risk_mitigation": "Credibility secured through validated RPO testbed and Astroscale collaboration. Potential government contracts in Australia and the U.S. Platform-based business model offers high scalability."
+    },
+    "related_links": [
+      {
+        "title": "Zendir official site"
+      },
+      {
+        "title": "Australian Space Agency article"
+      },
+      {
+        "title": "Beaten Zone Venture Partners investment announcement"
+      },
+      {
+        "title": "Onebase analysis report"
+      }
+    ],
+    "editor_pick_comment": "The strategy to preempt operator training infrastructure before the orbital service market fully takes off stands out. The key is whether the collaboration with Astroscale will lead to actual contracts."
+  },
+  "metano-2026": {
+    "tagline": "Real-time runtime security platform that protects enterprise AI agents across the full lifecycle.",
+    "team_highlights": "Both founders are experts in launching and scaling enterprise security products from scratch. Notably, they come from product leadership roles, not CISO backgrounds.",
+    "editor_pick_comment": "The idea of graphing every decision an agent makes in real time precisely targets the blind spots of existing security tools. However, the market is still too small, and this seed round alone may not be enough to withstand counterattacks from large security vendors.",
+    "category": [
+      "AI Security",
+      "Agent Governance",
+      "Enterprise Security"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Former GM and VP at ServiceNow, VP at Zscaler and Palo Alto Networks, and founding PM of Demisto (acquired by Palo Alto Networks). Previously worked at Symantec and McAfee",
+        "notable_achievement": "Experience building four 0-to-1 security products"
+      },
+      {
+        "background": "Spent 20 years building endpoint security at FireEye, Bromium and McAfee. Holds more than 10 patents in cybersecurity and micro-VM technology",
+        "notable_achievement": "Experience scaling a product from zero to over 10M deployments"
+      }
+    ],
+    "product": {
+      "summary": "Metano is a unified runtime security platform that automatically discovers all AI agents deployed by an enterprise (across endpoints, SaaS, cloud platforms and in-house builds), analyzes their behavioral context in a real-time graph (Hive), and provides threat detection, guardrails and blocking from a single place.",
+      "problem_statement": "AI agents make decisions and take actions dynamically while using legitimate credentials, so existing EDR and network gateways cannot track or control their full behavior. In particular, shadow AI (unapproved agent use) is surging, and new vulnerabilities are emerging across MCP servers, skills and dependency supply chains.",
+      "solution": "Agent-specific sensors are installed on endpoints, browsers and cloud environments, and Hive, a real-time context graph, links tasks, identities, tools and data access within each session. When abnormal behavior occurs, automatic blocking (Kill Switch) and guardrails are applied. Detection rules mapped to MITRE ATLAS and the OWASP Top 10 for Agentic Applications are operated and updated automatically, like an operating system.",
+      "key_features": [
+        "Automatic discovery of 100+ AI agents, skills and tools, and identification of shadow AI",
+        "Session tracking based on a real-time behavioral context graph (Hive)",
+        "Runtime guardrails and emergency blocking (Kill Switch)",
+        "AI supply chain security (scanning skills, MCP servers and packages for vulnerabilities)",
+        "Support for on-premises deployment or deployment in customers' own cloud accounts (AWS/Azure/GCP)"
+      ],
+      "tech_stack_or_innovation": "The core is Hive, a real-time context graph technology. It links every agent's tasks, identities and tool access within a single session, analyzing not only 'what was done' but also 'why it is risky.' Additionally, under a 'Control as a Service' model, detection patterns update automatically, so customers do not need to maintain rules.",
+      "target_customer": "Enterprise CISO teams that operate multiple AI agents (coding assistants, SaaS copilots, cloud service agents) and are concerned about security and compliance",
+      "business_model": "SaaS subscription based on number of agents or users. Market entry through a free community edition (30-day real-time scanning)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Raised $21M for enterprise AI agent protection. Metano differentiates by covering endpoints, in-house built agents and SaaS in a single layer"
+        },
+        {
+          "comparison": "Focused on controlling data accessible to agents (€2.66M). Metano also covers behavior-based detection and guardrails"
+        },
+        {
+          "comparison": "$5M seed-stage startup focused on agent supervision. Metano also provides supply chain security and shadow AI detection"
+        }
+      ],
+      "key_differentiator": "Protects all surfaces (endpoints, in-house built agents, cloud platforms and SaaS) at once through a single sensor and a single context graph. Its 'Guardrails as a Service' means users do not write rules themselves; the platform automatically updates detection patterns.",
+      "moat": "Founding team's 0-to-1 enterprise security experience, SOC 2 Type 2 and ISO 27001 certifications, MITRE ATLAS and OWASP mapping, and on-premises deployment support, meeting enterprise purchasing criteria",
+      "competitive_position_summary": "Metano exited stealth mode in November 2026, the latest among AI agent security entrants, but offers the broadest protection surface on a single platform. It is accelerating market penetration through early customer Sigmoid (which hired a CISO) and its free community edition."
+    },
+    "trending_reason": {
+      "summary": "As AI agent security startups emerge one after another in the second half of 2026, Metano exited stealth mode on November 19 with a $12M seed round. Its approach of a single sensor and single context graph covering all agent surfaces (endpoints, in-house builds, SaaS and cloud) sets it apart.",
+      "catalysts": [
+        "Exit from stealth mode and announcement of $12M seed funding on November 19, 2026",
+        "Sierra Ventures (lead), Correlation Ventures, High Alpha and 360 ONE participated",
+        "Completed SOC 2 Type 2 and ISO 27001 certifications; listed in Okta's integration network",
+        "Free Metano Community edition (30-day scanning) lowers market entry barriers"
+      ],
+      "growth_metrics": "No officially announced customer count or revenue figures. Secured data engineering company Sigmoid (CISO Srivatsa Ramarao) as an early reference customer"
+    },
+    "funding": {
+      "valuation_estimate": "$80M (est.)",
+      "latest_round": {
+        "note": "Led by Sierra Ventures, with participation from Correlation Ventures, High Alpha and 360 ONE. Officially announced on November 19, 2026"
+      },
+      "funding_history": [
+        {
+          "note": "Presumed to have closed during the stealth period; publicly announced on November 19, 2026"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The AI agent security market began to take shape in 2025. Gartner forecasts that over 30% of large enterprises will deploy AI agents in production by the end of 2026. Within the existing enterprise security market (TAM $200B+) and the AI security submarket (SAM $10B+), agent security is growing rapidly",
+      "market_trend": "In the second half of 2026, the risks of autonomous AI agent decision-making and the shadow AI problem have emerged as top priorities for CISOs. The attack surface across AI supply chains, including MCP (Model Context Protocol) servers and skills, is expanding.",
+      "growth_potential": "Although the market is still early, few enterprise security startups have SOC 2 and ISO 27001 certifications and on-premises deployment, which favors entry into large enterprises. The free community edition enables fast market penetration.",
+      "risks": [
+        "The AI agent security market is still at an early stage, so enterprise awareness and budget allocation may be slow",
+        "Existing EDR and cloud security vendors (e.g., CrowdStrike, Palo Alto Networks) may quickly add agent security features",
+        "Competes with multiple seed-stage startups solving the same problem, including Opsin, Cygrid and Pretxt"
+      ],
+      "risk_mitigation": "Its single sensor and single context graph approach provides broader surface coverage than other startups. The founding team's network from large security vendors and enterprise sales experience help secure channels."
+    },
+    "related_links": [
+      {
+        "title": "Metano official website"
+      },
+      {
+        "title": "Metano newsroom - stealth exit announcement"
+      },
+      {
+        "title": "Metano team"
+      },
+      {
+        "title": "Metano product overview"
+      },
+      {
+        "title": "How Metano works"
+      }
+    ]
+  },
+  "talenteo-2026": {
+    "tagline": "HR and payroll platform for mid-sized companies in Francophone Africa",
+    "headquarters": {
+      "country_ko": "Algeria"
+    },
+    "founders": [
+      {
+        "background": "Founder of Algerian recruitment platform Emploitc.com",
+        "notable_achievement": "Founded Emploitc.com in 2006, grew it into Algeria's largest online recruitment platform"
+      },
+      {
+        "background": "Co-founder with a technical background"
+      }
+    ],
+    "team_highlights": "45 employees, mostly located in Algeria and Tunisia",
+    "product": {
+      "summary": "All-in-one HR and payroll SaaS for mid-sized companies. Nine modules provide integrated employee information management, time tracking, payroll, performance, training, career development, etc.",
+      "problem_statement": "Mid-sized companies in Francophone Africa find global HR suites expensive and ill-suited to local regulations, forcing reliance on spreadsheets and disconnected legacy systems.",
+      "solution": "Provides a cloud-based HR and payroll platform that complies with local regulations at a reasonable price for companies with 50 to 1,000 employees.",
+      "key_features": [
+        "HR record management",
+        "Time and attendance tracking",
+        "Payroll processing compliant with local laws",
+        "Performance management and evaluation",
+        "Training and career development management",
+        "Self-service portal",
+        "Integration with other systems",
+        "AI-based assistant (planned)",
+        "Automation of repetitive tasks via AI agents (planned)"
+      ],
+      "tech_stack_or_innovation": "Hosts AI models on its own infrastructure, and is introducing a three-stage AI approach (assistant → agent → autonomous agent) that assists rather than replaces human decision-making.",
+      "target_customer": "Mid-sized companies in Francophone Africa with 50 to 1,000 employees",
+      "business_model": "SaaS subscription (market-customized pricing)"
+    },
+    "competitive_landscape": {
+      "key_differentiator": "Payroll and HR functions fully tailored to local regulations in Francophone Africa, reasonable pricing, and a dedicated customer support team.",
+      "moat": "Deep understanding of local regulatory compliance, a customer base of over 200 companies, and investment in proprietary AI infrastructure.",
+      "competitive_position_summary": "Has carved out a niche in the Francophone African mid-market overlooked by global HR suites, and plans to further differentiate with AI features."
+    },
+    "trending_reason": {
+      "summary": "Raised a six-figure USD Seed+ round in December 2026, pushing total funding past $1M. Participation from international investors like Madica and FrontEnd Ventures, along with the AI roadmap announcement, is drawing attention.",
+      "catalysts": [
+        "Growing demand for HR digitization in Africa",
+        "Rapid expansion in Francophone African markets (Tunisia, Ivory Coast)",
+        "Trend toward AI-powered HR automation",
+        "International VCs investing in Algerian startups"
+      ],
+      "growth_metrics": "Acquired over 200 enterprise customers; Tunisia is expected to account for 30% of projected 2026 revenue; plans to enter additional Francophone African markets in early 2027.",
+      "media_mentions": [
+        {
+          "source": "Talenteo official blog"
+        }
+      ]
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "Six-figure USD round, total seed funding exceeds $1M"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Six-figure USD round"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The African HR software market is growing rapidly due to accelerating digitization, with Francophone Africa remaining relatively untapped.",
+      "market_trend": "Rising HR digital transformation demand among mid-sized companies, preference for SaaS tailored to local regulations, and increasing adoption of AI-based HR automation.",
+      "growth_potential": "Proven in Algeria and Tunisia, now expanding into Ivory Coast and other Francophone sub-Saharan African markets. Planned entry into additional markets in early 2027 signals significant potential.",
+      "risks": [
+        "Intensifying competition (entry of regional and global HR players)",
+        "Varying labor laws and regulations across Francophone African countries",
+        "Economic and political instability",
+        "Actual implementation and adoption of AI features"
+      ],
+      "risk_mitigation": "Strength in local regulatory compliance, hosting AI models on proprietary infrastructure to address data sovereignty concerns, and planning to secure further funding with a Series A round in preparation."
+    },
+    "related_links": [
+      {
+        "title": "Talenteo official website"
+      }
+    ],
+    "editor_pick_comment": "Starting from Algeria and attracting global VCs is impressive. The key variable for the Series A will be whether the planned AI agent rollout truly differentiates the platform."
+  },
+  "flights-2026": {
+    "tagline": "3D Surveying & Data AI Platform for Construction Sites",
+    "category": [
+      "Construction DX",
+      "3D Surveying",
+      "Drone & LiDAR"
+    ],
+    "headquarters": {
+      "city": "Nagoya",
+      "country_ko": "Japan"
+    },
+    "founders": [
+      {
+        "role": "CEO",
+        "background": "Founded FLIGHTS in 2016 while studying at Keio University. Multiple business development experiences at Recruit Media Technology Lab. Was a glider pilot in college."
+      }
+    ],
+    "team_highlights": "An engineering team rich in construction and measurement experience, including professional engineers and surveyors, handles R&D, hardware/software design, and business development in-house.",
+    "product": {
+      "summary": "FLIGHTS offers a product line that allows anyone to easily acquire 3D data at construction and civil engineering sites and utilize it with AI. The core service is 'Rakusoku', which combines a handheld laser scanner with browser-based software, and they also have a drone-mounted LiDAR called 'FLIGHTS SCAN'.",
+      "problem_statement": "As the construction industry faces worsening labor shortages, Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) is promoting the application of BIM/CIM principles under 'i-Construction 2.0', aiming for a 30% reduction in construction site workforce by 2040. However, acquiring 3D data on site requires expensive equipment and specialized skills, limiting its use.",
+      "solution": "Rakusoku Rent: Rents out a handheld scanner (relative accuracy ≤1cm, absolute accuracy ≤5cm), a smartphone app, a viewer for measurement and cross-section checking, and a high-performance PC as a set.\nRakusoku Geo: A web service that generates point clouds from uploaded drone photos, compares earthwork volumes, and automatically creates reports. Processes about 1,000 images in approx. 12 hours (85% reduction compared to conventional methods).",
+      "key_features": [
+        "Easy surveying for anyone with handheld laser scanner + smartphone app",
+        "Automatic earthwork volume measurement and report generation from drone photos",
+        "Supports integration with BIM/CIM data",
+        "AI-based automatic quality assessment of inspections and re-photography instructions"
+      ],
+      "tech_stack_or_innovation": "Production management engine and server-side optimization drastically reduce image processing time. They develop everything in-house: drone auto-flight and control, data quality management, and 3D processing.",
+      "target_customer": "Japan's super-general contractors (large general construction companies), small and medium construction companies, construction consultants, public agencies, etc.",
+      "business_model": "Rakusoku Rent: Monthly rental fee (amount undisclosed). Rakusoku Geo: Starter plan ¥50,000/month + setup fee ¥50,000 (pre-tax, 12-month contract, 10 users, 6,000 images, 1TB). Standard plan ¥100,000/month (15,000 images, 1.5TB). 3-month contracts also available."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Strong in large-scale surveying and map data, but not a compact, low-cost handheld scanner + rental model like Rakusoku."
+        },
+        {
+          "comparison": "Similar web service based on drone photogrammetry, but FLIGHTS has an advantage in local Japanese regulations and construction company networks."
+        },
+        {
+          "comparison": "A global BIM/digital twin platform, but does not provide on-site measurement hardware."
+        }
+      ],
+      "key_differentiator": "Rents handheld scanners so that on-site workers (not expert surveyors) can use them, and simplifies the entire process from measurement to report writing. The in-house development system integrating hardware, software, and field know-how, along with adoption track record with super-general contractors, creates an entry barrier.",
+      "moat": "Proprietary product configuration combining an in-house designed handheld scanner (manufactured by a Hong Kong partner) with a browser-based cloud service. Sales partnership with construction ICT company CTS, adoption by major construction companies, and human resources including professional engineers and surveyors.",
+      "competitive_position_summary": "Against the backdrop of Japan's i-Construction 2.0 policy and labor shortages, FLIGHTS aims to capture the low-entry-barrier 3D measurement market. It differentiates from direct competitors with a field-customized rental model and AI processing speed."
+    },
+    "trending_reason": {
+      "summary": "Completed Series A final close in December 2026 (total approx. ¥1.2B) to accelerate the development of construction AI solutions based on Rakusoku. Demand surged thanks to Japan's MLIT policy mandating BIM/CIM.",
+      "catalysts": [
+        "Expansion of BIM/CIM principle application under Japan's MLIT 'i-Construction 2.0'",
+        "Surge in demand for automation and efficiency due to worsening construction labor shortage",
+        "Increased adoption by super-general contractors and others after launch of Rakusoku Geo",
+        "Increased credibility with participation of global VCs like Pegasus Tech Ventures in Series A"
+      ],
+      "growth_metrics": "Rakusoku Geo image processing time reduced by approximately 85% from conventional (from about 12 hours to about 2 hours per 1,000 images). Published a case study with Arctio (construction equipment rental) as an adopter."
+    },
+    "funding": {
+      "total_raised": "approx. ¥1.2B",
+      "total_raised_note": "Cumulative as of Series A final close (including equity and debt). 6 new participants in final close, including debt.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "approx. ¥1.2B",
+        "note": "Series A final close. Includes first close (November 2025, approx. ¥380M). Includes debt."
+      },
+      "funding_history": [
+        {
+          "amount": "approx. ¥380M",
+          "note": "Series A first close. Participants: CTS, Dai Nippon Dia Consultants, Shinshu Startup & Succession Support No.2, directX Ventures (L is B), NOBUNAGA Growing Fund."
+        },
+        {
+          "amount": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "market_trend": "Japan's construction industry is seeing accelerated adoption of BIM/CIM due to labor shortages and government digitalization policies, leading to explosive growth in demand for 3D data.",
+      "growth_potential": "With i-Construction 2.0 targets (30% reduction in site workforce by 2040) and the expansion of smart construction, the market is expected to see high growth for at least 5–10 years.",
+      "risks": [
+        "The hardware rental model carries inventory risk and is capital intensive.",
+        "Dependence on Japan-specific standards and regulations may limit overseas expansion.",
+        "High dependence on super-general contractors: loss of a single customer could hit revenue."
+      ],
+      "risk_mitigation": "Improving margin structure with software and AI solutions, and switching from rental-only to Rakusoku Geo subscription model to secure stable revenue. Diversifying customers beyond super-general contractors to SMEs and consultants."
+    },
+    "related_links": [
+      {
+        "title": "FLIGHTS Website"
+      },
+      {
+        "title": "FLIGHTS Update News"
+      },
+      {
+        "title": "FLIGHTS SCAN Product Information"
+      }
+    ],
+    "editor_pick_comment": "A company that realized the premise that 'field data must exist' before construction AI. What Rakusoku proves is that pre-AI problems still remain."
+  },
+  "anorak-2026": {
+    "tagline": "A playable generative video content platform for specific hobby communities",
+    "category": [
+      "Gaming",
+      "Generative AI",
+      "Entertainment"
+    ],
+    "headquarters": {
+      "country_ko": "United Kingdom"
+    },
+    "founders": [
+      {
+        "background": "Co-founder and former CEO of Hutch. Hutch is a mobile game studio behind 'Top Drives', 'F1 Clash', acquired by MTG for approx. $375M.",
+        "notable_achievement": "Scaled Hutch to 180 employees and sold to MTG for $375M in 2020"
+      },
+      {
+        "background": "Co-founder and former CCO of Hutch. Directly produced Top Drives and F1 Clash.",
+        "notable_achievement": "Produced Hutch's core game titles"
+      },
+      {
+        "role": "AI Lead",
+        "background": "Head of Chengdu AI Lab. Leads Anorak's AI and generative video technology."
+      }
+    ],
+    "team_highlights": "Current team of 20, based in London and Chengdu. David Amor joined as COO.",
+    "product": {
+      "summary": "Anorak creates a new medium called 'interactive generative video' that responds in real-time to user choices and inputs. It provides playable content built for specific hobby communities such as fishing, sneakers, paddle, and birdwatching, and plans to launch a creator platform in early 2027 where anyone can build games from their own ideas.",
+      "problem_statement": "The traditional game development economy only focuses on a few large markets, making it uneconomical to produce games for small communities with diverse hobbies and interests.",
+      "solution": "Leverages generative video technology to drastically lower game production costs, and provides a platform where communities can create content tailored to their own interests.",
+      "key_features": [
+        "Real-time responsive generative video: Video is instantly generated and changes based on player choices",
+        "Hobby-specific content: Games for various niche communities like fishing, paddle, K-pop",
+        "Creator platform: Launching in early 2027, enabling users to create their own content",
+        "Proprietary inference engine: Unique technology that makes generative video faster, cheaper, and more controllable"
+      ],
+      "tech_stack_or_innovation": "Proprietary inference technology makes generative video faster, cheaper, and more controllable. An 'interactive generative video' engine that allows generated video to respond in real-time to player choices.",
+      "target_customer": "Niche communities with specific hobbies or interests (e.g., fishing, paddle, sneaker collectors, birdwatchers). These are groups overlooked by the traditional gaming market.",
+      "business_model": "Estimated to include game and content sales, creator platform fees, and subscription models."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Higgsfield is a general video generation model company that raised a $400M Series B, differing from Anorak's focus on interactivity and niche communities."
+        }
+      ],
+      "key_differentiator": "Focuses on real-time interactive generative video specialized for gameplay, targeting numerous niche communities that were difficult to reach under the traditional game economy.",
+      "moat": "Hutch management's expertise in game and community building, proprietary AI inference technology, and deep understanding of passion-driven communities.",
+      "competitive_position_summary": "As the generative AI-based gaming market is in its early stages, Anorak has a differentiated strategy to capture niche markets and expand the ecosystem with a creator platform."
+    },
+    "trending_reason": {
+      "summary": "On November 11, 2026, announced a $5M (approx. KRW 17.3B) pre-seed investment. Investors include Supercell, Play Ventures, Backed VC, and MTG, with Zynga co-founder Justin Waldron participating as an angel investor. This new venture by the former Hutch team is drawing attention.",
+      "catalysts": [
+        "2026-11-11: Announced $5M pre-seed investment (co-led by Backed VC and Play Ventures, with participation from Supercell and MTG)",
+        "New venture by the former Hutch founding team",
+        "High market interest in the convergence of generative AI and the gaming industry"
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Single pre-seed round amount",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Approx. KRW 17.3B (based on USD/KRW exchange rate as of 2026-11-11)"
+      }
+    },
+    "market_outlook": {
+      "market_trend": "With the rapid advancement of generative AI technology, its application in gaming and entertainment is increasing. In particular, user-generated content (UGC) is gaining importance, and demand for custom content targeting niche communities is on the rise.",
+      "growth_potential": "Generative AI-based platforms that lower the barriers to traditional game development can potentially serve numerous untapped communities, offering significant growth potential.",
+      "risks": [
+        "Imperfections and unpredictability of generative AI technology (quality and controllability issues)",
+        "Potential entry of large game companies and Big Tech with similar services",
+        "Uncertainty about the success of the creator platform",
+        "Need to verify monetization models in an early market"
+      ],
+      "risk_mitigation": "Differentiated technology through proprietary inference engine, proven game development and community management experience of the former Hutch team, and strategic investments from global gaming companies (Supercell, MTG) provide a stable growth foundation."
+    },
+    "related_links": [
+      {
+        "title": "Anorak Official Blog - Investment Announcement"
+      }
+    ],
+    "editor_pick_comment": "It remains to be seen whether they can replicate Hutch's success, but the vision of 'turning every hobby into a game' precisely captures the new possibilities unlocked by generative AI."
+  },
+  "scaledown-2026": {
+    "tagline": "An infrastructure that dramatically lowers AI costs with inference models specialized for single tasks",
+    "category": [
+      "AI Inference",
+      "Developer Tools",
+      "AI Infrastructure"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Former Accenture, supported GPU capacity planning for large hyperscaler clients and closed multi-million dollar enterprise deals",
+        "notable_achievement": "Co-founded ScaleDown and raised $5M pre-seed led by Menlo Ventures"
+      },
+      {
+        "background": "AI researcher who built all of ScaleDown’s models, led teams at several high-growth AI startups, and taught over 55,000 students on LinkedIn Learning and Udacity",
+        "notable_achievement": "Designed and implemented the Constrained Decoding Model (CDM) architecture"
+      }
+    ],
+    "product": {
+      "summary": "ScaleDown provides Constrained Decoding Models (CDM) specialized for single tasks like classification, extraction, summarization, compression, and tool calling. These models skip the token generation step of general LLMs, claiming up to 467x lower cost and up to 200x faster speed.",
+      "problem_statement": "LLMs are suited for complex reasoning, but in practice they incur excessive cost and latency for simple tasks like classification or extraction.",
+      "solution": "Create small specialized models for each task, eliminating unnecessary generation steps, and drastically reduce cost while maintaining accuracy.",
+      "key_features": [
+        "Dedicated models for Classify, Extract, Summarize, Compress, and Tool Calling",
+        "Minimize output steps using Constrained Decoding",
+        "Integrated with major gateways including OpenRouter, Vercel, and LangChain",
+        "Zero data retention option and self-hosting available",
+        "Free until December 2026"
+      ],
+      "tech_stack_or_innovation": "Constrained Decoding Model (CDM) – restricts output generation to within the input context, eliminating token generation costs",
+      "target_customer": "Developers and companies building AI agents, especially teams that need to process large volumes of simple tasks",
+      "business_model": "API usage-based pricing ($0.05 per 1M input tokens, output tokens free), free tier until December 2026"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "An approach to improve model serving for production workloads, possibly complementary to ScaleDown's task-specific models"
+        },
+        {
+          "comparison": "Brings optimization to customer hardware, similar efficiency goals as ScaleDown but different approach"
+        }
+      ],
+      "key_differentiator": "Dramatically improves inference cost and speed with task-specific constrained decoding models instead of general-purpose LLMs",
+      "moat": "Accuracy and cost advantage of task-specific models, early integration with major AI gateways (OpenRouter, Vercel, LangChain), patentable architecture",
+      "competitive_position_summary": "Early stage, but has a strong value proposition in cost efficiency and is seeing rapid adoption within the developer ecosystem."
+    },
+    "trending_reason": {
+      "summary": "On December 15, 2026, announced a $5M pre-seed investment led by Menlo Ventures. Models are already integrated into OpenRouter, Vercel, and LangChain, and an independent verification by Kappa Labs confirmed cost advantages.",
+      "catalysts": [
+        "$5M pre-seed investment (led by Menlo Ventures)",
+        "5th model Tool Calling launched",
+        "Integration with major AI gateways",
+        "Independent verification results from Kappa Labs (cost advantage confirmed, accuracy mixed)"
+      ],
+      "growth_metrics": "Expanded from first model launch in October 2026 to 5 models; as of December, free offering is driving developer adoption."
+    },
+    "funding": {
+      "total_raised_note": "Single pre-seed round; some sources mention participation by Right Side Capital Management but it was not included in the official press release.",
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global AI inference market is estimated at billions of dollars, and ScaleDown targets a niche specialized in handling simple tasks within it.",
+      "market_trend": "Demand for lightweight, low-cost inference is surging due to the proliferation of AI agents and RAG applications.",
+      "growth_potential": "High – companies are seeking alternatives to reduce LLM cost burdens, and ScaleDown's approach provides immediate cost savings.",
+      "risks": [
+        "Potential weakening of competitiveness due to price cuts and performance improvements in general-purpose LLMs",
+        "Accuracy fell short of expectations in Kappa Labs verification – need to establish reliability in production environments",
+        "Possibility of similar products launched by large tech companies"
+      ],
+      "risk_mitigation": "Ongoing benchmarking by independent bodies, model improvement through close collaboration with customers, and maintaining differentiation by expanding the specialized model portfolio"
+    },
+    "related_links": [
+      {
+        "title": "ScaleDown Official Website"
+      },
+      null,
+      {
+        "title": "BusinessWire Press Release"
+      }
+    ],
+    "editor_pick_comment": "Independent verification by Kappa Labs proved cost advantages but showed mixed accuracy results. Performance on real production workloads will be the key variable determining ScaleDown's sustainability."
+  },
+  "vibe-robotics-2026": {
+    "tagline": "A company building a robotic workforce to automate hotel housekeeping.",
+    "category": [
+      "Robotics",
+      "Hotel Automation",
+      "Artificial Intelligence"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Graduate of Purdue University. Experience as an ML engineer at NVIDIA and as a PM intern at Tesla.",
+        "notable_achievement": "Selected for YC W27, secured investment from Purdue Research Foundation"
+      },
+      {
+        "background": "Graduate of Purdue University. Specialist in robotic hardware/software."
+      },
+      {
+        "background": "Graduate of Purdue University. Experience as TPM at Tesla and AI researcher at KPMG."
+      }
+    ],
+    "team_highlights": "A founding team of 4, average age 22. Includes engineers from NVIDIA and Tesla.",
+    "product": {
+      "summary": "The Vibe 01 is a wheeled dual-arm robot that automates hotel room linen delivery, housekeeping cart restocking, and towel folding.",
+      "problem_statement": "The hotel industry faces a severe labor shortage for repetitive, labor-intensive housekeeping tasks. Folding towels or transporting linens requires skill while being difficult to improve in efficiency.",
+      "solution": "The Vibe 01 uses AI vision and dual-arm manipulation to handle linens and towels, and delivers them to the door without entering the room. It can press elevator buttons and move between floors.",
+      "key_features": [
+        "Fully autonomous towel folding in 23.8 seconds (AI learning-based)",
+        "No room entry required: respects guest privacy",
+        "Autonomous boarding of service elevators",
+        "Remote monitoring and emergency response system",
+        "Switchable among three tasks: guest delivery → housekeeping assistance → nighttime laundry folding"
+      ],
+      "tech_stack_or_innovation": "Deformable object manipulation technology learned from few-shot human demonstrations (hundreds of demos). Custom wheeled base + dual-arm structure.",
+      "target_customer": "Hotel chains (Hilton, Marriott, IHG, etc.) with approximately 300 rooms or more",
+      "business_model": "Monthly subscription Robot-as-a-Service. Strategy: pilot with initial customers, then sign full contracts."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Specializes in hospital robots; Vibe focuses on hotels"
+        },
+        {
+          "comparison": "Hotel cleaning robot, but lacks folding and delivery functions"
+        },
+        {
+          "comparison": "Delivery robot primarily for Japanese hotels; lacks folding capability compared to Vibe"
+        }
+      ],
+      "key_differentiator": "3-in-1: towel folding + linen transport + room delivery. Deformable object manipulation. Specialized in human 'repetitive tasks.'",
+      "moat": "AI manipulation algorithm learned from few demos, hotel live pilot data, YC and Root Ventures network.",
+      "competitive_position_summary": "Still early stage, but differentiated as a hotel-housekeeping-specific robot in target and functionality. Good positioning to engage Hilton, Marriott, IHG."
+    },
+    "trending_reason": {
+      "summary": "Shortly after being selected for YC Winter 2027 batch, Hilton hotel pilot begins; November 2026 Taiwanese media coverage and surge in global interest.",
+      "catalysts": [
+        "Selected for YC Winter 2027 batch (November 2026)",
+        "HiddenValue and Root Ventures participation in investment",
+        "On-site pilot launch at a Hilton hotel in Indiana",
+        "Taiwanese global founding team draws concentrated Taiwanese media coverage"
+      ],
+      "growth_metrics": "As of December 2026: team of 4, pilot at 1 hotel. Revenue not disclosed.",
+      "media_mentions": [
+        null,
+        {
+          "source": "Economy Daily News (UDN)",
+          "title": "Average age 22, Taiwanese youth challenge global robot market with Vibe Robotics, secures YC investment"
+        },
+        {
+          "source": "Rich Week",
+          "title": "Rejected NVIDIA full-time offer to start a company at 22... Taiwanese youth secures YC investment"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised_note": "YC standard $500K Seed investment + Root Ventures, Purdue Research Foundation participation. No official amount disclosed. (est.)",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "YC W27 batch standard investment, with participation from Root Ventures and Purdue Research Foundation. November 2026. (est.)"
+      },
+      "funding_history": [
+        {
+          "note": "Grant from Purdue Innovates Accelerator participation. March 2026. (est.)"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global hotel housekeeping market approximately $150B (est.). SAM: Chain hotel housekeeping outsourcing market $20B. SOM: $300M by entering 3,000 Hilton and Marriott hotels in North America within 5 years.",
+      "market_trend": "Worsening hotel industry labor shortage, spread of RaaS model, advances in deformable object manipulation AI technology.",
+      "growth_potential": "Expansion strategy: hotel → senior living → hospital → office → home. Market size grows exponentially with each stage.",
+      "risks": [
+        "Small initial pilot scale and insufficient proof of technical maturity",
+        "Possible scalability limitations due to varying on-site conditions across hotels",
+        "Threat of entry by competitors (especially large robotics companies)"
+      ],
+      "risk_mitigation": "Demonstrates efficiency by performing three tasks simultaneously in one hotel. Differentiates via software layer (multimodal interface) rather than hardware. Founders maintain tight on-site feedback loop."
+    },
+    "related_links": [
+      {
+        "title": "Y Combinator Company Page"
+      },
+      {
+        "title": "Purdue Innovates Accelerator Article"
+      }
+    ],
+    "editor_pick_comment": "This is the first 'hotel-only' robot from a Taiwanese founding team in their 20s that made it into YC. The narrow entry point of towel folding may actually accelerate rollout and help gauge market response."
+  },
+  "quivly-2026": {
+    "tagline": "Company that grows customer revenue with an AI agent that handles everything after the contract is signed",
+    "category": [
+      null,
+      "AI Agent",
+      "Customer Success (CS)"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "employee_count": "6 (est.)",
+    "founders": [
+      {
+        "background": "Previously worked in machine learning/data; exact previous employer not disclosed."
+      },
+      {
+        "background": "Previously had software engineering experience; exact previous employer not disclosed."
+      }
+    ],
+    "team_highlights": "Exact team size not confirmed via official channels, but PitchBook lists 6 members.",
+    "product": {
+      "summary": "Quivly offers a 'post-sales AI workforce' platform where AI agents automate the entire customer success lifecycle—onboarding, adoption, expansion, and renewal—after contract signing. CS reps no longer need to manually handle account analysis, task creation, risk detection, or expansion opportunity discovery; the system executes these without human intervention, with humans only reviewing risk/opportunity alerts and approvals.",
+      "problem_statement": "For SaaS companies using usage-based pricing, rapid onboarding and continuous customer expansion after contract signing are revenue-critical. Yet CS teams face a dilemma of either focusing on a few accounts or thinly managing many—especially Series A–B startups, who risk neglecting customer management due to limited headcount. Existing CS tools merely display data without replacing human analysts.",
+      "solution": "An AI agent workspace covering the entire lifecycle from contract to renewal. It automatically converts kickoff call content into onboarding projects, recommends recovery plans when usage drops sharply, and summarizes the entire account history at renewal time. Humans only need to approve key actions.",
+      "key_features": [
+        "Onboarding automation: Generates task lists from kickoff call scripts, with humans and agents sharing execution.",
+        "Adoption monitoring: Detects weekly usage drops and recommends response plans such as workshops or check-ins.",
+        "Expansion opportunity detection: Tracks external signals like customer acquisitions and tech stack changes to uncover upsell/cross-sell opportunities (Radar feature).",
+        "Renewal preparation: Automatically compiles a renewal brief by aggregating health scores, call records, and usage data before renewal date.",
+        "Action feed: Ranks risks and opportunities by urgency, providing draft suggestions for human review.",
+        "Ask Quivly: Queries real-time account info and suggests actions within Slack via natural language.",
+        "100+ pre-built integrations: Connects with major CS/CRM tools like Salesforce, HubSpot, Zendesk, Gong, Stripe, and Segment.",
+        "Project task management (Projects): Tracks projects from start to completion with forms and agent-generated tasks."
+      ],
+      "tech_stack_or_innovation": "Offers a no-code workflow builder on top of its own multi-agent architecture. Customer health signals update within one minute, and AI actions default to an 'internal review' mode where nothing is sent externally until approved by a human.",
+      "target_customer": "CS teams, Field Engineers (FDEs), and account managers at B2B SaaS startups using usage-based pricing—typically Series A–B companies (example customers: Siftly, Octolane, Hyperspell, Mycroft, Union AI, Upflex).",
+      "business_model": "SaaS subscription (monthly/annual plans). Official pricing is not disclosed; assumed to be custom enterprise quotes."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "The top legacy platform in CS. In 2026, it announced 'Agentic Stack' and 'Atlas AI-Native Services,' adding AI agent capabilities. Quivly differs by being agent-native from the start, offering more automated workflows."
+        },
+        {
+          "comparison": "A next-generation CS platform. In fall 2026, it gradually launched a multiplayer customer agent called 'Pi.' Compared to Quivly, it targets larger enterprise customers."
+        },
+        {
+          "name": "Totango (rebranded as Odie)",
+          "comparison": "Rebranded as 'Customer Knowledge Engine' in September 2026. It adds AI on top of an existing platform, whereas Quivly is optimized for AI agents from the ground up."
+        },
+        {
+          "comparison": "A competitor offering predictive CS analytics stacks, claiming 85–90% accuracy in renewal risk prediction. Quivly differentiates by automating execution as well."
+        },
+        {
+          "comparison": "A mid-market CS platform. Along with Quivly and Hook, ChurnZero was rated among the top three for deepest automation in the Startup Finance Guide."
+        }
+      ],
+      "key_differentiator": "AI agents autonomously execute core CS tasks end-to-end—onboarding, crisis response, expansion opportunity discovery, and renewal brief creation—rather than merely assisting humans. Notably, the default 'internal review' mode (no action sent externally without human approval) appeals to risk-sensitive teams.",
+      "moat": "100+ integrations, sophisticated agent logic based on each account's health score, usage, and call records, plus operational data and real-world implementation experience from Y Combinator and early customers (managing 10,000+ accounts).",
+      "competitive_position_summary": "Incumbent CS platforms (Gainsight, Planhat) dominate the upper enterprise market, but their AI features are largely bolted-ons. Quivly, built from the start with the goal of 'AI handling all CS work without humans,' is rapidly gaining ground among usage-based SaaS companies in Series A–B. Reporting $1M+ ARR at YC Demo Day validates this strategy early."
+    },
+    "trending_reason": {
+      "summary": "Selected for YC Fall 2026, Quivly drew attention at Demo Day on December 2, 2026, by announcing $1M+ ARR. It also shared concrete metrics: customers reduced onboarding time to 7 days (77% reduction from 30 days) and increased average revenue per existing customer by 4.3x. This is a strong signal that AI agents can deliver tangible ROI in B2B SaaS, accelerating a paradigm shift in the global CS market.",
+      "catalysts": [
+        "Selected for YC Fall 2026 batch and Demo Day presentation (2026-12-02)",
+        "Achieved $1M+ ARR (self-reported)",
+        "Demo Day revealed 'onboarding from 30 days to 7 days, 4.3x revenue per customer'",
+        "Featured in YC's official 'Launch YC' post",
+        "Detailed feature and customer case coverage in Founderland.ai article (2026-10-18)"
+      ],
+      "growth_metrics": "As of YC Demo Day self-report: $1M+ ARR (2026-12-02). Company claims average customer onboarding time reduced by 77% and revenue per customer expanded 4.3x. Mycroft customer case: time to value reduced by 50%, accounts per engineer increased 3–4x."
+    },
+    "funding": {
+      "total_raised_note": "Sum of accelerator and early-stage funding. Per PitchBook, composed of 4 investments: Grant $25K (2025-06), Accelerator $25K (2025-08), Early Stage VC (2025-10, amount undisclosed), Accelerator/Incubator $500K (2026-01, includes Y Combinator).",
+      "valuation_estimate": "Undisclosed (est. $80M)",
+      "latest_round": {
+        "note": "Presumably concurrent with YC Fall 2026 batch participation. Lead investor not disclosed."
+      },
+      "funding_history": [
+        {
+          "note": "Early accelerator participation (e.g., VentureBridge Program)"
+        },
+        {
+          "note": "Grant"
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "Amount undisclosed; SBXi and VitalStage Ventures are presumed participants"
+        },
+        {
+          "note": "Includes YC Fall 2026 batch stipend"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global CS platform market approx. $20B (2026 est.). SAM: AI-based CS agent/automation market approx. $5B. SOM: Usage-based pricing B2B SaaS ~$500M.",
+      "market_trend": "As B2B SaaS shifts to usage-based pricing, post-sales revenue expansion emerges as a key growth driver. Simultaneously, incumbents (Gainsight, Planhat, Totango) are rushing to add AI agents, creating an ideal opportunity for new entrants built from scratch for AI agents.",
+      "growth_potential": "Achieving $1M+ ARR immediately after the YC batch demonstrates high early velocity. As usage-based SaaS companies (including giants like Stripe, Snowflake, Datadog) scale their customer base, Quivly's value multiplies. The higher the proportion of tasks agents replace, the higher the willingness to pay per customer.",
+      "risks": [
+        "Large platforms (Gainsight, Planhat) may rapidly strengthen AI features and maintain market dominance.",
+        "Agent judgment errors (false risk alerts, incorrect expansion opportunities) could erode customer trust.",
+        "Revenue concentration on a single customer (6 named customers) still indicates an early stage.",
+        "Claim of managing 10,000 accounts aggregates customers' total accounts; actual monitoring depth per individual customer lacks verification (noted in Founderland article)."
+      ],
+      "risk_mitigation": "Human approval default prevents erroneous action transmission; customer case studies like Union AI demonstrate quantitative results (163 insights, 34 new accounts uncovered), building credibility."
+    },
+    "related_links": [
+      {
+        "title": "Quivly Official Website"
+      },
+      {
+        "title": "Y Combinator Company Profile"
+      },
+      {
+        "title": "PitchBook Company Profile"
+      },
+      {
+        "title": "Quivly Blog - AI Prompts for Forward Deployed Engineers"
+      }
+    ],
+    "editor_pick_comment": "Metrics like 77% faster onboarding and 4.3x revenue per customer are among the most concrete ROI proofs for AI agents in B2B CS. What stands out is that Quivly isn't 'AI-wrapping' an existing CS platform but was designed from the start for agents to handle routine tasks without humans. This distinction could be the key force reshaping the CS market landscape."
+  },
+  "sculpta-2026": {
+    "tagline": "RNA splicing-preserving data platform for drug discovery",
+    "category": [
+      "RNA Sequencing",
+      "Drug Discovery",
+      "AI Training Data"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Former Stanford University School of Medicine professor, MD/PhD, neuroscientist",
+        "notable_achievement": "Known for research on neuronal diversification and neurodegenerative diseases published in Nature, Cell, Science, etc."
+      }
+    ],
+    "team_highlights": "Small team of 5, composed of former Stanford researchers and bioinformatics engineers",
+    "product": {
+      "summary": "Provides a multiplex RNA sequencing kit using a proprietary bioorthogonal barcoding technology called BOB-seq that captures RNA splicing variants without loss.",
+      "problem_statement": "Existing RNA sequencing methods for large-scale drug screening, such as DRUG-seq and prime-seq, attach barcodes to the 3' end of RNA, missing splice junction sites. This prevents accurate evaluation of splicing-modulating drug effects.",
+      "solution": "Embeds a chemical handle into RNA via azide treatment, then attaches a barcode to the handle via click chemistry. Samples are pooled before enzymatic reactions and processed in a single tube, preserving splicing information intact.",
+      "key_features": [
+        "50x increase in UMI count compared to DRUG-seq",
+        "Full-length isoform analysis possible",
+        "Library preparation takes 1 day",
+        "Processes an entire 96-well plate in a single tube",
+        "Works with 50x less RNA input"
+      ],
+      "tech_stack_or_innovation": "Bioorthogonal barcoding chemistry (BOB-seq) – the first method that chemically attaches barcodes directly to RNA to preserve splicing information",
+      "target_customer": "Drug discovery teams at pharmaceutical companies, especially those developing splicing modulators (antisense oligonucleotides, small molecules); also companies building transcriptome-based AI models",
+      "business_model": "Kit sales and service provision; holds its own antisense oligonucleotide pipeline targeting Alzheimer’s, Parkinson’s, and ALS."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Current pharma standard but loses splicing information due to 3' end barcoding, detects 25x fewer splice junctions compared to BOB-seq"
+        },
+        {
+          "comparison": "Low-cost multiplex method but also loses splicing information, BOB-seq detects 6x more junctions"
+        }
+      ],
+      "key_differentiator": "Attaches barcodes to the entire RNA molecule, capturing splicing variants at the isoform level; minimizes barcoding errors by pooling samples before enzymatic reactions",
+      "moat": "Patent applications filed for BOB-seq chemistry and process, proprietary know-how, high-efficiency process refined through 186 optimization experiments",
+      "competitive_position_summary": "Unique position in drug discovery requiring precise measurement of splicing biology; still early stage but gaining visibility through Y Combinator entry"
+    },
+    "trending_reason": {
+      "summary": "Gained attention with a bioRxiv preprint in September 2026 and selection for Y Combinator Winter 2027 batch.",
+      "catalysts": [
+        "Participation in Y Combinator Winter 2027 batch",
+        "bioRxiv preprint (September 2026) published results of 24-sample screening validation",
+        "Winner of Alnylam BioVenture Challenge in 2025"
+      ],
+      "growth_metrics": "No disclosed customer count or revenue yet, but known to be in partnership discussions after 2026 YC Demo Day"
+    },
+    "funding": {
+      "total_raised_note": "Seed round $2.6M + accelerator $500K combined",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Estimated investment through California Life Sciences accelerator program"
+      }
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global transcriptomics market estimated at approx. $8B in 2026, RNA sequencing services market for drug discovery approx. $1B",
+      "market_trend": "Increasing demand for high-quality transcriptome data as AI-based drug discovery expands; splicing variants emerging as major targets for disease treatment",
+      "growth_potential": "Splicing modulator market projected to grow at 15% CAGR over the next five years, Sculpta’s technology could become an essential tool in the field",
+      "risks": [
+        "Adoption delays possible due to internal technology pivots by large pharma companies",
+        "Long-read sequencing (PacBio, ONT) could mature into an alternative for splicing analysis",
+        "Funding risk as an early-stage startup"
+      ],
+      "risk_mitigation": "Encourages community adoption by publishing open-source analysis code, pursues partnerships through YC network, demonstrates technology with own pipeline"
+    },
+    "related_links": [
+      {
+        "title": "Sculpta Official Website"
+      },
+      {
+        "title": "Y Combinator Company Profile"
+      },
+      {
+        "title": "BOB-seq Preprint Page"
+      },
+      {
+        "title": "PitchBook Profile"
+      },
+      {
+        "title": "Synbiobeta Article (2026-10-05)"
+      }
+    ],
+    "editor_pick_comment": "An attempt to fundamentally change the quality of transcriptome data for AI using an innovative chemical barcoding that preserves splicing information. Key factor will be pharma companies’ response after YC debut."
+  },
+  "opsis-2026": {
+    "tagline": "Autocomplete tool that completes sentences across all apps",
+    "category": [
+      "Productivity Tool",
+      "AI Assistant"
+    ],
+    "headquarters": {
+      "country_ko": "Australia"
+    },
+    "founders": [
+      {
+        "background": "Graduated from Melbourne High School, launched family rewards app KidKoin in 2020 covered by ABC News, interned at Red Marble AI, developed AI fitness coach app Kentra (1,000+ downloads, $1K+ MRR)",
+        "notable_achievement": "Created KidKoin as a high school student, featured in national news"
+      },
+      {
+        "background": "Graduated from Melbourne High School, currently studying at Monash University (ATAR 99.80), developed AI search app vSeek for VCE students at age 16 (used by 15,000+ users), interned at Monash DeepNeuron, won STEM in Schools national award",
+        "notable_achievement": "vSeek, built in high school, attracted 15,000+ users and was featured in official school materials"
+      }
+    ],
+    "product": {
+      "summary": "Opsis is a desktop app that suggests the next sentence based on visible screen content and data from connected apps when the user pauses typing in apps like Slack, Gmail, Google Docs, Claude, etc., and allows instant input with the Tab key.",
+      "problem_statement": "Knowledge workers switch between multiple apps, but each app is siloed, wasting time searching for context scattered across emails, messengers, and documents, and repeatedly typing the same content.",
+      "solution": "Reads data from user-authorized apps (Gmail, Calendar, Drive, Slack, Notion, Linear, GitHub, Outlook) and screen content, then suggests completed sentences or replies in real-time that match the user's work context. Press Tab once to input a phrase, twice to input a full reply, and each suggestion shows its source.",
+      "key_features": [
+        "Autocomplete support in all apps including Slack, Gmail, Docs, Claude",
+        "Generates suggestions by reading context from on-screen conversations, emails, and documents",
+        "Press Tab once for a phrase, twice for a full reply",
+        "Shows source app name for each suggestion",
+        "Automatically hides in Zoom, meetings, and screenshots",
+        "Quick dictation and summary note expander",
+        "Supports Mac (Apple Silicon) and Windows 64-bit",
+        "Does not work in code editors, terminals, password managers, or incognito windows"
+      ],
+      "tech_stack_or_innovation": "Uses cloud-based AI models (third-party), does not log input data, encrypts data in transit and at rest. Only uses data for service improvement with explicit user consent.",
+      "target_customer": "Knowledge workers and small teams who frequently write emails, messages, and documents across multiple apps.",
+      "business_model": "B2B SaaS (pricing undisclosed; as of December 2026, the product appears to be in a free-to-use stage)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "An AI assistant built by a team formerly from Grammarly; processes tasks based on current screen content. App integrations start on paid plans. Opsis differentiates by offering free app integrations and storing work history as searchable sessions."
+        },
+        {
+          "comparison": "A chat-based AI assistant that only works within its own app, requiring the user to manually describe or paste context. Opsis automatically reads the user's work context across all apps."
+        },
+        {
+          "comparison": "A tool that records screen as screenshots for searchability. Opsis provides not only recording but also real-time sentence autocomplete and answer writing, and automatically hides during screen sharing."
+        }
+      ],
+      "key_differentiator": "Without requiring the user to manually describe or copy context, it synthesizes data from all current apps to suggest completed sentences in real-time, transparently showing the source of each suggestion. It also deliberately avoids apps where the Tab key is important, such as code editors.",
+      "moat": "Technology to integrate data from multiple connected apps (Gmail, Slack, Notion, GitHub, etc.) to understand work context, plus real work session data accumulated from users. Founders' app development experience and YC network.",
+      "competitive_position_summary": "In a market where advanced AI assistants like Superhuman Go are going paid, Opsis is attracting early users with differentiators: 'free app integrations' and 'autocomplete in all apps.' Still in early stage (2 founders, YC accelerator), requiring validation of product and business model."
+    },
+    "trending_reason": {
+      "catalysts": [
+        "Accepted into Y Combinator Winter 2027 batch in October 2026",
+        "Raised $500K seed investment from YC"
+      ],
+      "growth_metrics": "Key metrics such as user count, MRR, and churn are not yet disclosed. Co-founder Siddak Bath previously achieved $1K+ MRR with his earlier app Kentra.",
+      "summary": "Opsis began drawing attention in October 2026 after being selected for the Y Combinator Winter 2027 batch. Its concise vision of an \"autocomplete for every app,\" built by two teenage founders, has drawn interest, as has its \"free app integration\" approach at a time when competitors in the AI assistant market, such as Superhuman Go, are moving to paid models."
+    },
+    "funding": {
+      "total_raised_note": "PitchBook, aVenture Research, and Fundraising Fox all agree on $500K. SAFE investment from Y Combinator.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Estimated to be a standard Y Combinator SAFE deal"
+      }
+    },
+    "market_outlook": {
+      "tam_sam_som": "The AI assistant market is estimated at approx. $15B in 2026, with competitors including Superhuman Go, Microsoft Copilot, ChatGPT, etc. The target 'knowledge workers who use multiple apps' numbers hundreds of millions.",
+      "market_trend": "As Superhuman Go goes paid in 2026, demand may arise for AI autocomplete tools offering free app integrations. Growing privacy concerns about screen recording tools like Microsoft Recall may shine a light on less invasive approaches like real-time autocomplete.",
+      "risks": [
+        "AI model costs: Using cloud APIs means costs could surge as users increase",
+        "Data privacy: Reading all user app data carries security and regulatory risks",
+        "Intensifying competition: Against large companies and well-funded startups like Superhuman Go, Microsoft Copilot",
+        "Platform dependency: Possible compatibility issues from macOS and Windows updates",
+        "Small team size: Only two founders must handle product development, marketing, and sales"
+      ],
+      "risk_mitigation": "Minimizes privacy risks through data encryption, data non-retention agreements with AI providers, and explicit opt-in consent. Leverages YC network for early customer acquisition and mentorship. Avoids code editors/terminals to build user trust.",
+      "growth_potential": "Acceptance into the YC batch and the $500K seed investment give Opsis a solid foundation for early growth. Being founded by teenagers could be an advantage in marketing, but product maturity and actual paid conversion rates will be the key factors. Whether it can sustain differentiated growth in a market crowded with strong competitors such as Superhuman Go and Copilot remains uncertain."
+    },
+    "related_links": [
+      {
+        "title": "Opsis Official Website"
+      },
+      {
+        "title": "Team Introduction Page"
+      },
+      {
+        "title": "Y Combinator Company Profile"
+      },
+      {
+        "title": "PitchBook Profile"
+      },
+      {
+        "title": "YC Acceptance Announcement Video"
+      }
+    ],
+    "team_highlights": "Two teenage founders based in Melbourne, Australia. Both are alumni of the same Melbourne high school, and each launched an app with real users while still in high school. Selected for the Y Combinator W27 batch, they are building the company full-time.",
+    "editor_pick_comment": "The strategy of two teenage founders targeting the very market where Superhuman Go has introduced paid plans, using \"free app integration\" as their entry point, is sharp. However, the product is still at the private beta stage, and how they address the fundamental challenges of AI model costs and data privacy will likely determine the outcome."
+  },
+  "asterline-2026": {
+    "tagline": "A quant trading firm generating profits from prediction markets using autonomous AI",
+    "category": [
+      null,
+      null,
+      "Quant Trading"
+    ],
+    "headquarters": {
+      "country_ko": "USA"
+    },
+    "founders": [
+      {
+        "background": "Computer Science at Purdue University"
+      },
+      {
+        "role": "Co-founder",
+        "background": "Mathematics, Computer Science, and Statistics at Purdue University; raised approximately $15M from two early-stage startups"
+      }
+    ],
+    "team_highlights": "Y Combinator Winter 2027 batch; a two-person team operating in New York",
+    "product": {
+      "summary": "Asterline builds autonomous AI research infrastructure to discover price inefficiencies in prediction markets and execute trades directly. Its agents use data, computing resources, and specialized tools to find market errors and convert them into profits.",
+      "problem_statement": "Existing AI benchmarks suffer from data contamination and fail to measure a model's true reasoning ability. Prediction markets, by contrast, deal with events that have not yet occurred, making contamination impossible. However, these markets involve global liquidity and large hedge funds, making price discovery highly efficient and making it difficult for AI to generate sustained profits.",
+      "solution": "Asterline's proprietary AI agents leverage vast data and computing resources to detect signals the market has missed, then execute trades in prediction markets based on those signals. The agents drive most of the strategy development.",
+      "key_features": [
+        "Autonomous AI research engine",
+        "Custom backtesting infrastructure",
+        "Real-time market data integration",
+        "Agent-driven strategy development"
+      ],
+      "tech_stack_or_innovation": "A fully autonomous AI agent system for quant trading in prediction markets. It differs from traditional AI evaluation by validating out-of-sample reasoning ability in real markets.",
+      "target_customer": "Currently a proprietary trading firm deploying its own capital; potential future expansion into external institutional capital or software subscription models.",
+      "business_model": "Proprietary trading profits from prediction markets. No customer fees or external capital management at present."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Large quant trading firms that also participate in prediction markets, but Asterline focuses on autonomous AI agents specialized for prediction markets."
+        },
+        {
+          "comparison": "Algorithmic trading firms have strengths, but Asterline's differentiator is that AI agents drive strategy development."
+        }
+      ],
+      "key_differentiator": "In the specialized domain of prediction markets, AI agents autonomously handle the entire process from research to execution. Most competitors use a mix of manual research and rule-based systems.",
+      "moat": "Prediction markets constantly receive new information, requiring ongoing research and signal discovery. If Asterline's autonomous AI system learns and adapts faster than competitors, it can sustain a competitive edge. However, there is the risk that alpha may decay quickly.",
+      "competitive_position_summary": "Asterline is a pioneer combining autonomous AI with the narrow but growing niche of prediction markets. As a two-person team, it is small compared to large competitors, but the agents' autonomous research capability is its core advantage."
+    },
+    "trending_reason": {
+      "summary": "As prediction markets exploded in growth in the second half of 2026 and AI reached parity with human superforecasters, attempts like Asterline's to monetize prediction markets with autonomous AI have gained attention.",
+      "catalysts": [
+        "AI models reached statistically indistinguishable performance from human superforecasters on ForecastBench (July 2026)",
+        "Kalshi monthly trading volume reached $122B in November 2026",
+        "Y Combinator Winter 2027 batch selection"
+      ],
+      "growth_metrics": "Undisclosed. Live trading performance and capital under management are not public."
+    },
+    "funding": {
+      "total_raised_note": "Raised through Convertible Note and Y Combinator",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Raised as part of the Y Combinator Winter 2027 batch"
+      },
+      "funding_history": [
+        {
+          "note": "YC batch funding"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global prediction market trading volume is growing rapidly. With Kalshi alone reaching $122B monthly volume, the TAM is estimated at hundreds of billions of dollars or more. Asterline's SAM will focus on the portion where AI-driven autonomous trading is feasible, targeting high-profit opportunities.",
+      "market_trend": "Prediction markets are expanding into politics, sports, weather, and cryptocurrency, with increasing institutional participation. AI's improving prediction capabilities both enhance market efficiency and create new opportunities.",
+      "growth_potential": "If Asterline can consistently discover alpha, it could grow quickly by increasing leverage on its own capital or attracting external capital. The overall liquidity growth in prediction markets is also favorable.",
+      "risks": [
+        "Alpha decay: profitability disappears when competitors discover the same signals",
+        "Increased competition: large trading firms like Susquehanna are entering prediction markets",
+        "Regulatory risk: stricter prediction market regulation in the U.S. could impact the business model"
+      ],
+      "risk_mitigation": "Ongoing R&D to discover new signals, diversification across prediction markets and asset classes, and a compliance framework to monitor regulatory changes"
+    },
+    "related_links": [
+      {
+        "title": "Asterline Official Website"
+      },
+      {
+        "title": "Y Combinator Company Profile"
+      },
+      {
+        "title": "CBInsights Profile"
+      },
+      {
+        "title": "LinkedIn Company Page"
+      },
+      {
+        "title": "BuildPodium Analysis"
+      }
+    ],
+    "editor_pick_comment": "An AI's ability to predict future events is the ultimate reasoning test, but when everyone sees the same data, the real battle is not about signals but speed and execution. Asterline trusts that difference to autonomous agents."
+  },
+  "herdr-2026": {
+    "tagline": "Building an open runtime for coding agents",
+    "category": [
+      "Developer tools",
+      "AI agents"
+    ],
+    "headquarters": {
+      "country_ko": "Turkey"
+    },
+    "founders": [
+      {
+        "background": "Developer based in Ankara, Turkey. Previously built AI-based ultrasound technology and led a fintech AI team.",
+        "notable_achievement": "Grew herdr to 25,000 GitHub stars and 340,000 downloads"
+      }
+    ],
+    "team_highlights": "Currently a solo founder, but expanding the team after closing the seed round",
+    "product": {
+      "summary": "An open-source runtime that lets developers run and manage multiple coding agents (Claude Code, Codex, etc.) simultaneously. It persists terminal sessions, shows agent status (working, blocked, completed, idle) at a glance, and organizes agents by project.",
+      "problem_statement": "When developers run multiple coding agents over long periods, it is hard to track each agent's status, and closing the laptop or an SSH disconnection terminates the session.",
+      "solution": "Herdr runs a background server that owns each machine's terminal sessions so work continues even if connections are interrupted. Users can monitor and control status via TUI, CLI, and socket API. There are 500+ community plugins.",
+      "key_features": [
+        "Persistent terminal sessions",
+        "Agent status tracking (working, blocked, completed, idle)",
+        "Workspace/tab/panel layout",
+        "CLI and socket API",
+        "Plugin marketplace",
+        "Remote machine support",
+        "Layout restoration after restart"
+      ],
+      "tech_stack_or_innovation": "Built in Rust, uses libghostty-vt terminal emulation, licensed under Apache-2.0",
+      "target_customer": "Developers and teams operating multiple coding agents concurrently",
+      "business_model": "The open-source runtime is free; monetization is expected through additional services like Herdr Cloud in the future"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A traditional terminal multiplexer with no agent-specific features and requires manual management"
+        },
+        {
+          "comparison": "Similar but limited in functionality and not optimized for modern agent workflows"
+        }
+      ],
+      "key_differentiator": "Automatic detection and classification of coding agent state, purpose-built for agents, and plugin marketplace",
+      "moat": "Rapid community growth (25K GitHub stars), 500+ plugins, ecosystem expansion through open source",
+      "competitive_position_summary": "Pioneered the agent-specific terminal multiplexer market and is currently the only dedicated solution. Competes with general-purpose tools like tmux, but has an edge in agent-specific features."
+    },
+    "trending_reason": {
+      "summary": "In September 2026, participated in Y Combinator’s Fall 2026 batch and secured a $6M seed round – a key milestone transitioning from an open-source project to a company.",
+      "catalysts": [
+        "Announced Y Combinator participation (August 2026)",
+        "$6M seed round led by Bessemer (September 2026)",
+        "Reached 25,000 GitHub stars and recorded 340,000 downloads"
+      ],
+      "growth_metrics": "25,000 GitHub stars, 340,000 downloads, and 500+ plugins within four months of launch (as of August 2026)"
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Led by Bessemer Venture Partners, with participation from Y Combinator, e2vc, and angel investors",
+        "notable_investors": [
+          null,
+          null,
+          null,
+          null,
+          "Görkem Yurtseven (co-founder of fal)"
+        ]
+      },
+      "funding_history": [
+        {
+          "note": "Includes YC batch investment"
+        }
+      ],
+      "total_raised_note": "Seed round that includes YC's standard $500,000 investment"
+    },
+    "market_outlook": {
+      "tam_sam_som": "Among ~30M software developers worldwide, the number using coding agents is growing rapidly. TAM is estimated at billions of dollars.",
+      "market_trend": "The surge in AI coding agent usage is driving demand for infrastructure tools to manage them. Developers are shifting to multi-agent workflows with multiple agents running simultaneously.",
+      "growth_potential": "If agent-based development becomes the standard, Herdr could establish itself as the core runtime for all AI coding workflows.",
+      "risks": [
+        "Large AI companies (e.g., OpenAI, Anthropic) could launch their own agent runtimes, intensifying competition",
+        "Monetization may be challenging due to open-source nature",
+        "Rapid initial growth, but requires sustained maintenance and scaling"
+      ],
+      "risk_mitigation": "Ecosystem building through open-source community, differentiation via plugin marketplace, and future monetization through cloud services"
+    },
+    "related_links": [
+      {
+        "title": "Herdr official site"
+      },
+      {
+        "title": "YC page"
+      },
+      {
+        "title": "Herdr blog"
+      }
+    ],
+    "editor_pick_comment": "A tool that fundamentally changes the developer experience, but its independence could be shaken if large AI companies dominate the ecosystem. The community-driven open-source strategy is the key battleground."
+  },
+  "godpack-2026": {
+    "tagline": "A gamified marketplace where you open Pokémon cards as digital packs and receive the physical cards",
+    "category": [
+      "Sports & Trading Cards",
+      "Gamified Commerce"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Dropped out of high school, traded cryptocurrencies, and worked at Kalshi and QFEX.",
+        "notable_achievement": "Selected for Y Combinator W27"
+      },
+      {
+        "background": "From DESY, previously active as a Robux trader.",
+        "notable_achievement": "Selected for Y Combinator W27"
+      }
+    ],
+    "team_highlights": "Both founders come from nontraditional tech education backgrounds, building experience in internet culture (cryptocurrencies, game item trading). The current team size is three.",
+    "product": {
+      "summary": "Godpack is a gamified shopping platform where users buy digital packs to pull rare Pokémon cards, which can then be shipped as physical items or resold on the platform.",
+      "problem_statement": "The trading card market suffers from trust issues in secondary transactions and low rare-card probabilities when buying individual packs, reducing accessibility for collectors.",
+      "solution": "Every pack's expected return is disclosed as 100%, and specific probabilities and card value ranges are transparently shown before opening. Pulled cards can be instantly resold on the platform or received as physical items.",
+      "key_features": [
+        "Five price tiers of digital packs: Starter ($1) to Master ($100)",
+        "Each pack contains one real Pokémon card, including graded slabs",
+        "All cards are Near Mint or better, including PSA-graded slabs",
+        "Instant resale of pulled cards with a 5% fee (VIPs as low as 1.5%)",
+        "Physical shipping: $5 within the US, $10 to Canada",
+        "Multi-pack opening, Battle Mode (up to 5 players), daily free pack, VIP level system",
+        "Browser-based app supporting both mobile and desktop"
+      ],
+      "tech_stack_or_innovation": "Operates a React-based web app and Expo-based mobile app from a single repository. Card values are determined by a proprietary market value estimation algorithm.",
+      "target_customer": "Pokémon card collectors who want the experience of actually pulling rare cards and the liquidity to cash out immediately.",
+      "business_model": "Revenue from pack sales and resale fees (5%, lower for VIPs). A 3% fee is also charged on withdrawals."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A real-time live streaming auction platform where trading cards are traded, but Godpack specializes in the gamified elements of digital pack opening and instant conversion."
+        },
+        {
+          "comparison": "A traditional secondary card marketplace that does not offer Godpack's 'pack-opening experience' and 'resale liquidity'."
+        },
+        {
+          "comparison": "A secondary marketplace for limited-edition goods (sneakers, cards), but lacks the gambling-like element of digital pack opening like Godpack."
+        },
+        {
+          "comparison": "One of the competitors identified by CBInsights; specific comparison is limited but targets a similar resale market."
+        }
+      ],
+      "key_differentiator": "Fixing the expected return of every pack at 100% and transparently disclosing full probabilities and value distribution before opening.",
+      "moat": "Backed by Y Combinator and rapid growth (2,000 users, $200K GMV in the first week) building early network effects. Additionally, the unique combination of 'pack-opening' experience and 'instant resale' liquidity is hard to replicate.",
+      "competitive_position_summary": "Though early stage, transparent probability disclosure and fast user acquisition position it to capture first-mover advantage in the gamified trading card market."
+    },
+    "trending_reason": {
+      "summary": "Selected for Y Combinator's W27 batch in October 2026 and officially launched simultaneously. Achieved 2,000 new users and over $200,000 in gross merchandise value (GMV) in the first week, showing rapid growth.",
+      "catalysts": [
+        "Selected for Y Combinator Winter 2027 batch (October 2026)",
+        "Acquired 2,000 users and surpassed $200,000 GMV within a week of official launch (October 18, 2026)",
+        "Aligns with the digital transformation of the trading card market and the gamification trend"
+      ],
+      "growth_metrics": "First week after launch: 2,000 new users and GMV of over $200,000 (based on LinkedIn post, 2026-10-18)"
+    },
+    "funding": {
+      "total_raised_note": "Sum of all rounds; both CBInsights and PitchBook report the same amount.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Convertible note with standard Y Combinator terms, estimated."
+      },
+      "funding_history": [
+        {
+          "note": "Y Combinator Accelerator/Incubator investment, likely under standard YC convertible note terms."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global trading card market is estimated at over $10B as of 2025, expanding further with digital transformation and collectible resale markets. Godpack targets the niche of digital gamified resale within this.",
+      "growth_potential": "Early growth rate (2,000 users, $200K GMV in first week) is very fast, and additional investment and partnerships through the YC network are likely. There is room to expand beyond Pokémon cards to other trading cards (Yu-Gi-Oh!, Magic: The Gathering) and broader internet culture collectibles.",
+      "risks": [
+        "Regulatory risk: potential tightening of regulations on probability-based items (gacha) in various countries",
+        "Platform dependency: potential legal issues regarding Pokémon Company International's IP license and trademark rights",
+        "Market volatility: speculative value of trading cards may fluctuate sharply with market conditions",
+        "Intensifying competition: large players like Whatnot and StockX may introduce similar features"
+      ],
+      "risk_mitigation": "Sets every pack's expected return at 100% and transparently discloses probabilities, positioning it as a 'collecting and trading experience' rather than 'gambling'. Currently limits service to the US and Canada to reduce regulatory risk.",
+      "market_trend": "The popularity of Pokémon TCG continues to rise worldwide, and the collectibles market has grown rapidly, especially since COVID-19. In addition, random-draw items (gacha) and NFT-like digital ownership experiences are becoming familiar to mainstream consumers."
+    },
+    "related_links": [
+      {
+        "title": "Godpack Official Website"
+      },
+      {
+        "title": "Godpack About Page"
+      },
+      {
+        "title": "Y Combinator Godpack Profile"
+      }
+    ],
+    "editor_pick_comment": "The risk tied to the specific Pokémon IP is significant, but the founders' unique backgrounds and YC's selection demonstrate confidence that this team can break new ground in gamified commerce."
+  },
+  "runtime-2026": {
+    "tagline": "A robotics software startup that lets robots plan their own actions on-site through simulation.",
+    "category": [
+      "Robotics Software",
+      "Artificial Intelligence",
+      "Industrial Automation"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "From Penn GRASP Lab, research in computer vision, control, reinforcement learning, publications in CVPR/ECCV/NeurIPS",
+        "notable_achievement": "Multiple conference presentations on robot foundation models"
+      },
+      {
+        "background": "Researcher at UPenn GRASP Lab, research in computer vision, control, robot foundation models, reviewer and author for CVPR/ECCV/NeurIPS",
+        "notable_achievement": "Research on simulation-based robot policies"
+      },
+      {
+        "background": "From Penn GRASP Lab, specializing in robot productization, manufacturing, and manipulation",
+        "notable_achievement": "Conducted various industry projects as a robotics engineer"
+      }
+    ],
+    "team_highlights": "All three co-founders are from the University of Pennsylvania's GRASP Lab, with deep experience in CV, control, reinforcement learning, and robot foundation models. The team consists of 5 people, and in addition to YC backing, angel investors include individuals from NVIDIA, OpenAI, Google, Lambda, and Jane Street.",
+    "product": {
+      "summary": "Runtime develops an 'agentic robot brain' that converts camera-observed scenes into simulations, explores possible actions, and executes the optimal motion—all before the robot performs the actual physical action. The core is enabling immediate learning of new tasks without separate fine-tuning or teleoperation.",
+      "problem_statement": "Current industrial robots require engineers to rewrite programs or collect large amounts of teleoperation data for each new task, which is very costly and time-consuming. The inability of robots to flexibly adapt to new environments is the biggest bottleneck in deployment.",
+      "solution": "Runtime immediately reconstructs the visual information perceived by the robot into a simulation space, simulates multiple actions within it, and then executes the action with the highest probability of success. After execution, it synchronizes the simulation with the real-world results to maintain accuracy. By repeating this process, task success rates improve significantly without human intervention.",
+      "key_features": [
+        "Real-time simulation-based action planning: Robot explores multiple options in a virtual environment and selects the optimal action before executing.",
+        "No fine-tuning required: Adapts immediately to new tasks or environments without updating model weights.",
+        "Zero teleoperation: No need for humans to manually demonstrate by moving the robot.",
+        "Simulation-to-reality synchronization: Virtual environment continuously matches the real robot's state.",
+        "Generalization performance: Experiments show that increasing the number of exploration attempts boosts success rates from below 20% to over 80% in novel setups."
+      ],
+      "tech_stack_or_innovation": "The core technology combines computer vision and reinforcement learning to implement a near-real-time closed loop of observation → simulation → exploration → execution → synchronization. This approach directly uses simulation, traditionally only for training, at inference (test time).",
+      "target_customer": "Companies that are deploying or planning to deploy robots in industrial settings, especially those that need to frequently switch between diverse tasks in logistics warehouses and manufacturing plants.",
+      "business_model": "B2B SaaS license or usage-based pricing. Runtime's software is installed on customer robots, and charges are expected per task or per robot. Currently accepting early access applications."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Launched an API in October 2026 providing managed infrastructure that reduces fine-tuning burden, but still requires some human intervention. Runtime differs technically by using simulation directly at inference time."
+        },
+        {
+          "comparison": "Announced zero-shot capabilities in November 2026, but pre-trained on vast human video and teleoperation data. Runtime explicitly states it will not rely on teleoperation data from the start."
+        },
+        {
+          "comparison": "Announced in August 2026, adapts via in-context demonstrations, but demonstrations are still required. Runtime is designed to not need even demonstrations."
+        }
+      ],
+      "key_differentiator": "The key differentiator is using simulation as a decision-making engine at inference time rather than a training tool, and completely eliminating human demonstrations or fine-tuning.",
+      "moat": "Real-time simulation-reality synchronization technology, research capabilities from Penn's GRASP Lab, and performance equal to or better than existing robot foundation models on public benchmarks. However, independent third-party evaluations and large-scale demonstrations are still lacking.",
+      "competitive_position_summary": "Very early stage with clear technical differentiation compared to competitors, but validation in actual industrial settings and scale-up ability have not been proven. Large competitors like NVIDIA and Physical Intelligence, with advantages in capital and data, are solving the same problem, making rapid execution critical."
+    },
+    "trending_reason": {
+      "summary": "A YC Fall 2026 batch company officially launched in November 2026, attracting industry attention with a clear vision of 'fine-tuning-free robot policies.' While it has no revenue or large-scale customers yet, interest centers on its potential to solve the key deployment bottleneck of 'lack of flexibility.'",
+      "catalysts": [
+        "Product launch through YC Launch YC in November 2026",
+        "Angel investors from NVIDIA, OpenAI, Google, and Jane Street",
+        "Academic reputation of the founding team from Penn's GRASP Lab",
+        "Proposing a new paradigm: Simulation-based Reasoning"
+      ],
+      "growth_metrics": "Official success rates have not been published, but the company claims that in internal experiments, increasing exploration attempts from 16 to 128 raised success rates from below 20% to over 80% in novel setups."
+    },
+    "funding": {
+      "total_raised_note": "$125,000 standard seed investment from YC Fall 2026 batch",
+      "valuation_estimate": "Undisclosed (est.: ~$8M, based on YC standard terms of 7% equity)",
+      "latest_round": {
+        "note": "Standard terms for YC Fall 2026 batch"
+      },
+      "funding_history": [
+        {
+          "note": "YC Fall 2026 batch"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global industrial robot market is estimated at approx. $80B in 2026, with software and services accounting for about 20%. The 'autonomous adaptive robot software' market that Runtime targets is still nascent but expected to grow rapidly as robot deployment expands.",
+      "market_trend": "Robot foundation models, zero-shot adaptation, and simulation-based learning are key industry trends. Major players like Physical Intelligence, NVIDIA, and Google are simultaneously entering this space.",
+      "growth_potential": "If robots can learn new tasks immediately without fine-tuning or teleoperation, the market could expand to include SMEs that previously found robot adoption difficult. Demand is expected to be high especially in electronics and consumer goods manufacturing, where flexible production is important.",
+      "risks": [
+        "Risk of failing to commercialize due to inability to achieve real-time loop speed",
+        "Possibility that large companies like NVIDIA and Google release similar features faster",
+        "Risk that the simulation-to-reality gap widens in complex real environments",
+        "No independent third-party validation or real customer references yet"
+      ],
+      "risk_mitigation": "Needed: securing early pilot customers via YC and angel investor networks, advancing technology through GRASP Lab's academic foundation, and building credibility by publishing results on open-source benchmarks."
+    },
+    "related_links": [
+      {
+        "title": "Runtime Official Website"
+      },
+      {
+        "title": "YC Company Page"
+      },
+      {
+        "title": "LinkedIn Company Page"
+      }
+    ],
+    "editor_pick_comment": "While large corporations compete on data scale, Runtime has chosen a strategy of extreme 'data efficiency' by embedding simulation into the inference process. Whether this approach will work on actual production lines is the key point to watch over the next year."
+  },
+  "plek-ai-2026": {
+    "tagline": "AI platform for private equity value creation",
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "MIT PhD (3 years), founded MIT Work Analytics Lab, founded Biot and Black Wheel",
+        "notable_achievement": "During his MIT PhD, published research modeling the entire U.S. workforce at the task level in the International Journal of Production Research"
+      },
+      {
+        "background": "EPFL degree in applied mathematics, MIT researcher, co-founded Fleetline (acquired in 2026)",
+        "notable_achievement": "Co-founded Fleetline and led its acquisition"
+      }
+    ],
+    "team_highlights": "Currently only 2 co-founders; no additional hiring plans confirmed",
+    "product": {
+      "summary": "An AI platform for PE firms: upload HR data, map each employee’s role to 50,000 job titles and 250,000 tasks, then simultaneously analyze span layers, org structure, offshoring, compensation, and AI exposure to identify EBITDA levers.",
+      "problem_statement": "After a private equity firm acquires a portfolio company, a team of five spends 6–8 weeks and up to seven figures in cost to develop a value creation plan. Traditional methods analyze only about 20 job families, lacking granularity.",
+      "solution": "Plek maps employee rosters to tens of thousands of jobs and tasks, then simultaneously analyzes six levers (span & layer, senior benchmarking, geographic location, compensation, AI replaceability, and functional overlap). Results appear in under a minute, and Plek adjusts for overlaps between levers at the individual level to prevent double counting.",
+      "key_features": [
+        "Upload employee roster → mapping to 50,000 jobs and 250,000 tasks",
+        "Simultaneous analysis of 6 value-creation levers (span & layer, org structure, location, compensation, AI exposure, functional overlap)",
+        "Adjusts for overlaps between levers at the employee level to calculate accurate EBITDA impact",
+        "Run scenarios from external AI agents via MCP",
+        "Optional AI interview agent converses with employees and managers to verify roles and tasks"
+      ],
+      "tech_stack_or_innovation": "Proprietary workforce model with 50,000 job titles and 250,000 tasks, parallel analysis engine, MCP-based agent integration",
+      "target_customer": "Private equity firms, PE-dedicated consulting firms, investment companies handling M&A and restructuring",
+      "business_model": "SaaS subscription (pricing undisclosed)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Provides org design and workforce analytics tools but lacks PE-specific value-creation levers and real-time scenario comparison."
+        },
+        {
+          "comparison": "Strong in people analytics but does not offer EBITDA lever analysis or offshoring ROI calculation tailored to PE deals."
+        },
+        {
+          "name": "Traditional consulting (McKinsey, BCG, etc.)",
+          "comparison": "Claims to reduce manual analysis from 6–8 weeks to 1 minute, with 12,500x greater granularity."
+        }
+      ],
+      "key_differentiator": "Parallel analysis of six levers specialized for PE value creation, with overlap elimination at the individual level for accurate EBITDA estimates. Claims 10,000x faster and 12,500x more granular than traditional consulting.",
+      "moat": "Proprietary workforce model developed at an MIT lab (50,000 jobs, 250,000 tasks), trust built through pilot results, real deployment within PE funds.",
+      "competitive_position_summary": "Early stage but benefits from first-mover advantage by replacing a specific PE workflow with software. YC batch and MIT pedigree boost credibility. However, accuracy and proof in real deals are still needed."
+    },
+    "trending_reason": {
+      "summary": "Gained attention by launching in Y Combinator’s Fall 2026 batch (November 2026). Announced that a 3,600-employee pilot found the same $30M EBITDA lever as a global PE consulting firm.",
+      "catalysts": [
+        "Y Combinator Fall 2026 batch launch (November 2026)",
+        "Published result from 3,600-employee pilot finding $30M EBITDA lever",
+        "Deployed at a $2B PE fund; onboarding a major PE advisory firm"
+      ],
+      "growth_metrics": "4 pilots completed (13,000, 3,600, 1,000, and 250 employees), 1 PE fund deployed, 1 large PE advisory firm onboarding"
+    },
+    "funding": {
+      "total_raised_note": "YC standard seed of $125K (some sources list $500K, but based on YC and LinkedIn, $125K is used)",
+      "valuation_estimate": "$5M (est.)",
+      "latest_round": {
+        "note": "Y Combinator seed investment (September 2026)"
+      },
+      "funding_history": [
+        {
+          "note": "Y Combinator standard seed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: global PE value creation market (approx. $50B+ in consulting fees); SAM: workforce analytics software for PE firms and advisors (est. $2B+); SOM: early stage, at pilot deployment level",
+      "market_trend": "PE industry is highly interested in AI for deal sourcing, due diligence, and value creation automation. Since labor costs significantly impact EBITDA, demand for tools like Plek is expected to grow.",
+      "growth_potential": "Rapid growth possible as PE firms deploy across more portfolio companies and consulting firms adopt the tool. Long-term goal: become 'Vanta for the workforce.'",
+      "risks": [
+        "Difficulty building trust if product accuracy is not proven in real PE deals",
+        "Increased competition if large consulting firms develop or acquire similar AI tools",
+        "Corporate data security and privacy concerns (sensitive HR data)",
+        "Small early team limits product development and customer support"
+      ],
+      "risk_mitigation": "Building trust by actively publishing pilot results, leveraging YC network, academic authority of MIT team, open MCP architecture enabling integration with client AI agents"
+    },
+    "related_links": [
+      {
+        "title": "Plek AI official website"
+      },
+      {
+        "title": "Y Combinator company page"
+      },
+      {
+        "title": "PitchBook profile"
+      },
+      {
+        "title": "LinkedIn company page"
+      },
+      {
+        "title": "Dealroom profile"
+      }
+    ],
+    "editor_pick_comment": "Noteworthy results reducing 6 weeks of consulting analysis to 1 minute, but reliability verification in real PE deals is still lacking."
+  },
+  "hopper-2026": {
+    "tagline": "A company building an inference cloud dedicated to voice agents",
+    "category": [
+      "AI Infrastructure",
+      "Voice AI"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Oversaw voice inference at Salient, handling millions of calls. Graduated in electrical engineering from IIT Madras.",
+        "notable_achievement": "Built voice inference infrastructure at Salient"
+      },
+      {
+        "background": "Developed inference kernels for Quest 3 at Meta Reality Labs. Graduated in electrical engineering from IIT Madras.",
+        "notable_achievement": "Developed inference kernels for Meta Quest 3"
+      }
+    ],
+    "team_highlights": "The two co-founders have known each other for over 13 years since high school and studied together at IIT Madras. Selected for the Y Combinator Fall 2026 batch.",
+    "product": {
+      "summary": "Hopper is an inference cloud service for real-time voice agents. It optimizes and deploys open-weight STT, TTS, and voice LLM models, then further trains models on customers' real-time traffic.",
+      "problem_statement": "Voice agents require extremely low latency in real-time conversations. Existing general-purpose inference services are not optimized for voice workloads, leading to high latency and cost.",
+      "solution": "Hopper provides a voice-dedicated inference engine that reduces TTFT to 80ms and fine-tunes models on customers' call data to improve performance for specific tasks.",
+      "key_features": [
+        "80ms TTFT on Gemma 4 31B model (7x faster than GPT-4.1)",
+        "150ms TTFA on Qwen 3 TTS (10x cheaper than ElevenLabs)",
+        "2x faster and 8x cheaper STT with Nemotron 3.5 ASR",
+        "Post-training pipeline leveraging customers' real-time traffic",
+        "Maintains 98% KV cache hit rate, tool and leaking detection monitoring"
+      ],
+      "tech_stack_or_innovation": "Drastically reduces latency through custom kernel optimization on open-weight models (Gemma 4, Qwen 3 TTS, Nemotron 3.5 ASR). Specifically optimizes the entire voice agent pipeline.",
+      "target_customer": "Enterprises operating real-time voice agents (customer support, lead qualification, voice assistants, etc.)",
+      "business_model": "Usage-based pricing for model inference and post-training services"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "While Fal specializes in video inference, Hopper is specialized for voice."
+        },
+        {
+          "comparison": "Sail focuses on long-term agent inference, while Hopper focuses on real-time voice."
+        },
+        {
+          "comparison": "They own their own voice agent products, potentially competing with customers, whereas Hopper is an independent infrastructure provider."
+        }
+      ],
+      "key_differentiator": "It is an inference cloud completely specialized for voice agents, continuously improving models using customers' real-time data. It also does not build its own voice agents, so it does not compete with customers.",
+      "moat": "Voice-specific optimization technology, post-training pipeline, founders' voice inference experience, YC network",
+      "competitive_position_summary": "Hopper is in an early stage in the voice agent infrastructure market, but it attempts differentiation with clear positioning and strong founder backgrounds. Competition with large cloud providers is inevitable, but it targets the niche with specialized optimization."
+    },
+    "trending_reason": {
+      "summary": "Hopper participated in Y Combinator Fall 2026 batch and officially launched in October 2026. It is drawing attention as demand for real-time inference optimization rises alongside the rapid growth of the voice agent market.",
+      "catalysts": [
+        "Selected for and launched from Y Combinator Fall 2026 batch (October 2026)",
+        "Explosive growth of the voice agent market",
+        "Improved quality of open-weight models increasing the viability of specialized inference"
+      ],
+      "growth_metrics": "Early stage; specific growth metrics not disclosed"
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Convertible Note investment from Y Combinator"
+      },
+      "funding_history": [
+        {
+          "note": "YC accelerator investment"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "No confirmed data. The voice AI agent market is growing to tens of billions of dollars, but Hopper's specialized approach's market share is uncertain.",
+      "market_trend": "As voice agent adoption accelerates, sensitivity to real-time inference cost and latency is increasing. Enterprises are trending toward specialized small models rather than general-purpose ones.",
+      "growth_potential": "If Hopper gains customers and proves performance alongside voice agent market growth, it has potential to grow quickly.",
+      "risks": [
+        "Possibility of large cloud providers (AWS, Google Cloud, etc.) launching voice-specific services",
+        "Risk of customers building their own inference infrastructure",
+        "Dependence on the pace of open-weight model advancement",
+        "Early stage lacking customer references"
+      ],
+      "risk_mitigation": "Differentiation through voice-specific optimization and post-training, credibility through founders' industry experience, and initial customer acquisition via the YC network"
+    },
+    "related_links": [
+      {
+        "title": "Hopper official website"
+      },
+      {
+        "title": "Y Combinator company profile"
+      }
+    ],
+    "editor_pick_comment": "It targets the narrow niche of voice agent infrastructure, but in competition with large clouds, the founders' technical prowess will be the key variable."
+  }
+}
