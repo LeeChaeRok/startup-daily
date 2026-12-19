@@ -1,0 +1,2692 @@
+{
+  "axis-2026": {
+    "tagline": "A mobile money and payment infrastructure platform licensed by the Central Bank of Egypt.",
+    "category": [
+      "Fintech",
+      "Mobile Wallet",
+      "Digital Payments"
+    ],
+    "headquarters": {
+      "country_ko": "Egypt"
+    },
+    "founders": [
+      {
+        "role": "Founder and CEO",
+        "background": "A serial entrepreneur from Egypt who previously founded several ventures in finance and technology.",
+        "notable_achievement": "Grew Axis into Egypt's largest non-telecom mobile money provider."
+      },
+      {
+        "role": "Co-founder and CTO",
+        "background": "A technology leader with experience in fintech and enterprise software development.",
+        "notable_achievement": "Built Axis's proprietary tech stack, contributing to operational efficiency and cost reduction."
+      },
+      {
+        "role": "Co-founder and Chief Growth Officer (CGO)",
+        "background": "A marketing and growth strategy expert who drove rapid user acquisition.",
+        "notable_achievement": "Acquired over 1 million users within 3 years of launch."
+      }
+    ],
+    "team_highlights": "A team of 316 people spread across 8 countries, including the UK, India, Saudi Arabia, and the US, in addition to Egypt.",
+    "product": {
+      "summary": "Axis is a mobile money platform offering a personal digital wallet (Axis Wallet) and a bulk payment solution for businesses (Axis Payouts).",
+      "problem_statement": "In Egypt, about 70 million adults operate in a cash-based economy without bank accounts, and existing telecom-led mobile money has limitations in openness and competition.",
+      "solution": "Axis provides an independent mobile money service under a central bank license, enabling transfers, payments, withdrawals, and virtual cards in a single app. For business clients, it offers an API-based instant bulk payment service.",
+      "key_features": [
+        "Free wallet-to-wallet transfers and low withdrawal fees.",
+        "Virtual Visa card issuance for online and offline payments.",
+        "Deposits and withdrawals at over 24,000 ATMs nationwide.",
+        "Real-time payment tracking and API integration for businesses."
+      ],
+      "tech_stack_or_innovation": "All technology stacks and infrastructure are built in-house, lowering operational costs and enabling rapid feature development.",
+      "target_customer": "B2C: Cash-heavy individuals in Egypt (especially unbanked users). B2B: Companies needing mass payments (salaries, rewards, partner settlements).",
+      "business_model": "A diversified revenue structure including transaction fees (transfers, withdrawals, payments), per-transaction fees for business payouts, and virtual card issuance and usage fees."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A consumer loyalty points and payment platform with more users (13 million) than Axis, but focused on product payments."
+        },
+        {
+          "comparison": "A competitor offering enterprise-only digital payment solutions, recently growing after raising a $3.5 million Series A."
+        }
+      ],
+      "key_differentiator": "Holds Egypt's first non-telecom mobile money license, providing independent financial services not tied to telecom networks.",
+      "moat": "Central bank license, proprietary technology infrastructure, a network of over 10,000 agents, and a user base of over 1 million.",
+      "competitive_position_summary": "Axis holds about 10% market share in Egypt's non-telecom mobile money market as a leader, aiming to expand to 20% within 3 years."
+    },
+    "trending_reason": {
+      "summary": "On December 16, 2026, news of a $34.5 million Series A investment led by the EBRD attracted fintech industry attention. It is one of the largest Series A rounds in Egypt's fintech sector.",
+      "catalysts": [
+        "The Central Bank of Egypt's financial inclusion policies and regulatory easing for mobile money.",
+        "Accelerated shift from a cash-based economy to digital payments.",
+        "Increased fintech investment in emerging markets by international institutions like the EBRD."
+      ],
+      "growth_metrics": "Acquired over 1 million users since its late 2023 launch, about 10% market share in non-telecom mobile money, and a 30% year-on-year increase in staff."
+    },
+    "funding": {
+      "total_raised": "Approx. $41 million",
+      "total_raised_note": "Sum of the $34.5 million Series A and a previous $8.2 million seed round (disclosed in January 2022).",
+      "valuation_estimate": "Undisclosed (est. $80M–$120M)",
+      "latest_round": {
+        "note": "The EBRD directly invested $12 million, with the remainder from other institutions."
+      },
+      "funding_history": [
+        {
+          "note": "Tiger Global, Sawari Ventures, Rally Cap VC, and firstminute capital participated."
+        },
+        {
+          "stage": "Seed (est.)",
+          "note": "Re-disclosed at the same size in May 2023, but unclear whether it was an extension of the same round or a separate one.",
+          "lead_investor": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Egypt's digital payments market is estimated at about $15 billion in 2025, with mobile money accounting for an estimated 20–30% of that.",
+      "market_trend": "The Egyptian government's 'Financial Inclusion Strategy 2022–2030' encourages reducing cash usage and promoting digital payments, and rising smartphone penetration further drives mobile money growth.",
+      "growth_potential": "Axis aims to grow from its current ~10% market share to 20% within 3 years, securing growth drivers through new services like enterprise payment solutions and international remittances.",
+      "risks": [
+        "Strong brand recognition and network effects of telecom operators (e.g., Vodafone Cash, Orange Money).",
+        "Potential changes in central bank regulations.",
+        "Aggressive marketing and product expansion by competitors like Lucky App and Connect Money."
+      ],
+      "risk_mitigation": "Differentiation as the first non-telecom licensee, cost competitiveness from proprietary tech stack, and enhanced credibility and expansion capital from EBRD investment."
+    },
+    "related_links": [
+      {
+        "title": "Axis LinkedIn page"
+      }
+    ],
+    "editor_pick_comment": "Axis is proving that the key to Egypt's financial inclusion lies with independent fintech, not telecoms. The EBRD's involvement signals lower local regulatory risk."
+  },
+  "business-canvas-2026": {
+    "tagline": "AI agent discovers overseas buyers and sets up executive meetings in a B2B matching platform",
+    "category": [
+      "B2B Matching",
+      "AI Agent",
+      "GTM Solution"
+    ],
+    "headquarters": {
+      "country_ko": "South Korea"
+    },
+    "founders": [
+      {
+        "role": "CEO (Co-founder)",
+        "background": "After dropping out of high school, he went to France to pursue film directing, but a small association he acquired by chance went bankrupt within a year, which led him to focus on business management. He earned a Bachelor's from Paris School of Business, a Master's in International Management from the London School of Economics, and completed an exchange program at Yale School of Management MBA. He worked as an M&A consultant at Deloitte Consulting, served as CSO at Algorima Inc., and founded Business Canvas in 2020.",
+        "notable_achievement": "Appeared as a Korean-English interpreter in the film 'Lucy' (directed by Luc Besson), and is fluent in four languages: Korean, English, French, and Japanese."
+      },
+      {
+        "role": "Co-founder",
+        "background": "An early member of Business Canvas who led product development and organizational building. He shared his co-founder journey in an EO documentary."
+      },
+      {
+        "role": "Head of Global Business (Co-founder)",
+        "background": "Earned a degree in political science from Yale University. He worked at Greenberg Traurig and Kim & Chang law firm, and is responsible for Business Canvas's business development and operations in the US and European markets."
+      }
+    ],
+    "team_highlights": "In addition to the three co-founders, Creative Director Dongjoon Shin oversees branding and product design. A team of sales experts (Hunter) converts AI-discovered leads into actual meetings in a hybrid structure.",
+    "product": {
+      "summary": "Athena is an AI agent that supports Korean B2B companies in expanding overseas. It analyzes a client company's product and service strengths, then collects real-time signals such as overseas companies' job postings, certifications, and M&A to score sales priorities. It even identifies the career and preferences of purchase decision-makers, sends personalized messages, and arranges executive-level meetings. Information found by AI is re-verified by humans, and actual meetings are handled by local sales experts (Hunters).",
+      "problem_statement": "When Korean companies enter overseas B2B markets, traditional methods make it difficult to find suitable buyers and decision-makers, and cold emails and other conventional outbound approaches have low response rates. Global ABM tools are mainly optimized for English-speaking markets and struggle to reflect the context and data of Korean companies. International exhibitions and trade missions are costly, and the effectiveness of in-person channels has declined since COVID-19.",
+      "solution": "Athena combines public data (social media, podcasts, websites), paid databases, and LinkedIn information to generate a tailored list of target companies for the client. It analyzes real-time buying signals to suggest optimal timing and approach routes, and sends personalized messages drafted by AI to arrange the first meeting. Afterward, local hunters handle follow-up meetings, and humans verify final trust.",
+      "key_features": [
+        "AI-based target company discovery: Analyzes client strengths to automatically select suitable overseas companies",
+        "Real-time buying signal collection: Captures signals such as job postings, certifications, M&A, and logistics expansion to score sales priorities",
+        "Decision-maker mapping: Analyzes the career, preferences, and networks of employees involved in purchasing decisions",
+        "Automated personalized message creation: AI writes and sends tailored initial outreach messages",
+        "Human-in-the-loop verification: AI results are rechecked by sales experts, and actual meetings are conducted by local hunters",
+        "Subscription-based GTM service: Provides a bundled service from target selection to meeting arrangement"
+      ],
+      "tech_stack_or_innovation": "Built an AI pipeline that aggregates public web data, paid B2B databases, and LinkedIn API. Uses NLP to match company strengths with overseas demand and operates a real-time signal-based scoring model. Adopts a human-in-the-loop approach where AI findings are re-verified by humans to enhance reliability.",
+      "target_customer": "Korean B2B companies (mid-to-large enterprises and startups) pursuing overseas expansion. Demand is increasing across various industries including beauty, semiconductors, logistics, and robotics. Known clients include affiliates of LG, Samsung, CJ, and Hanwha.",
+      "business_model": "A subscription-based SaaS GTM service that packages everything from target company selection to executive meeting arrangement. For large clients, expansion contracts occur as the service grows from one department to multiple departments. The CEO stated that the customer retention rate is 100%."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "US-based ABM and account intelligence platform. A full-funnel GTM platform with its own DSP, but lacks data for the Korean market and local language support. Athena focuses on cross-border matching tailored to Korean companies."
+        },
+        {
+          "comparison": "Predictive ABM platform. Analyzes over 1 trillion signals via Signalverse but mainly targets English-speaking markets. Athena specializes in 'outbound' matching where Korean companies seek overseas buyers."
+        },
+        {
+          "comparison": "Large-scale B2B contact database. Has overwhelming data scale but does not provide meeting arrangement services tailored to Korean companies' overseas sales context. Athena manages the entire process from data discovery to meeting completion."
+        },
+        {
+          "comparison": "All-in-one tool combining B2B database and sequencing features. Has high price accessibility but lacks localized data and meeting arrangement services specialized for Korean companies' overseas expansion."
+        },
+        {
+          "comparison": "Chrome extension for individual sales representatives to find contacts. Lightweight and fast, but does not provide strategic matching at the company level or meeting arrangement like Athena."
+        }
+      ],
+      "key_differentiator": "Athena goes beyond simple list discovery; it is an 'end-to-end GTM service' that sends personalized messages based on AI-analyzed buying signals and has local hunters arrange actual meetings. Compared to global competitors, it understands the business context and data of Korean companies and supports multiple languages including Korean, English, and Japanese. It also adopts a hybrid model where humans re-verify AI results for higher trust.",
+      "moat": "1) Data pipeline that accumulates Korean companies' overseas sales know-how in AI (public data + paid DB + LinkedIn), 2) Hybrid operating model from AI discovery → human verification → local hunter meetings, 3) High customer retention (100%) through department-level expansion contracts among large enterprise clients, 4) First-mover advantage in the niche market of Korean B2B companies' overseas expansion.",
+      "competitive_position_summary": "Athena occupies a specialized position in the global ABM/account intelligence market for cross-border B2B matching of Korean companies. Its core competitiveness lies in Korean company-specific data, language support, and local hunter networks that global platforms like Demandbase or 6sense do not cover. However, it lags behind global platforms in brand awareness and data scale, and expanding to additional markets such as Japan remains a challenge."
+    },
+    "trending_reason": {
+      "summary": "Business Canvas pivoted from its existing SaaS business to an AI-based global B2B matching service in 2026. It officially launched the AI agent 'Athena' and co-hosted the 'LinkedIn Korea Summit 2026'. It turned profitable in the second half of 2026 and is currently conducting a bridge round while preparing for a Series B.",
+      "catalysts": [
+        "Official launch of AI agent 'Athena' (launched January 2026, officially announced in H2 2026)",
+        "Co-hosted LinkedIn Korea Summit 2026 (November 19, 2026)",
+        "Announced pivot from SaaS to global B2B matching (MoneyToday interview, November 2026)",
+        "Achieved profitability (6 years after founding, in 2026)",
+        "Entering Japanese market and preparing for Series B"
+      ],
+      "growth_metrics": "Turned profitable in H2 2026. 2027 revenue target is over KRW 6B (3x growth target). Customer retention rate 100%. One large client expanded from 1 department to 3 departments. Cumulative investment: KRW 13.2B.",
+      "media_mentions": [
+        {
+          "source": "MoneyToday"
+        },
+        {
+          "source": "VentureSquare"
+        },
+        {
+          "source": "VentureSquare"
+        },
+        null,
+        null,
+        {
+          "source": "KORIT (Japanese)"
+        },
+        {
+          "source": "The Asia Business Daily"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "Approx. KRW 13.2B",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "As of November 2026, a bridge round is in progress. The amount and investors are not disclosed. The company is preparing for a subsequent Series B.",
+        "lead_investor": "Undisclosed"
+      },
+      "funding_history": [
+        {
+          "amount": "Approx. KRW 2.3B",
+          "note": "Initial seed after founding in July 2020. Participants included Bluepoint Partners, Sopoong Ventures, etc. (est.)"
+        },
+        {
+          "amount": "Approx. KRW 2.3B",
+          "note": "Seed round with Mirae Asset Venture Investment, Kakao Ventures, Nextrans, etc. (est.)"
+        },
+        {
+          "amount": "Approx. KRW 2.3B",
+          "note": "Additional seed round. (est.)",
+          "lead_investor": "Undisclosed"
+        },
+        {
+          "amount": "KRW 5B",
+          "note": "Participants: Geno Investment, Dunamu & Partners, Nextrans, Kakao Ventures, Shinhan Capital, Bluepoint Partners."
+        },
+        {
+          "amount": "KRW 5B",
+          "note": "KED Global reported $3.9M. Led by Sui Generis Partners, with new participants Shinhan Venture Investment and Infobank. Existing investors Kakao Ventures and Shinhan Capital made follow-on investments for the third consecutive time."
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "Participants: Atomic Asset Management, Han Ki-yong, IBK Capital. CB Insights date: March 6, 2023."
+        }
+      ],
+      "total_raised_note": "As of November 23, 2026, per Money Today. KED Global (January 2, 2023) reported cumulative funding of KRW 12.3B after the Series A2 round, while CB Insights tallies it at $12.68M (approx. KRW 18.4B, reflecting exchange rate fluctuations). The difference is estimated (est.) to stem from whether government grants (TIPS) are included and from exchange rate differences."
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM (Total Addressable Market): Global B2B GTM software market. Estimated at approx. $40B in 2026. SAM (Serviceable Addressable Market): Global ABM/account intelligence market, approx. $5B. SOM (Serviceable Obtainable Market): Market to support overseas B2B sales of Korean companies. Among about 100,000 Korean export companies, the segment adopting AI for overseas B2B sales is estimated at KRW 300B to 500B.",
+      "market_trend": "The global ABM/account intelligence market is growing at over 15% CAGR. Advances in AI agent technology are enabling GTM solutions that go beyond simple data provision to automate 'meeting arrangement.' Demand for overseas expansion by Korean companies continues to rise, with expanding B2B partner discovery needs in industries such as K-content, beauty, semiconductors, and batteries.",
+      "growth_potential": "Business Canvas turned profitable in H2 2026 and aims for 2027 revenue of over KRW 6B (3x growth). It targets the Japanese market as its first overseas base, and has presented a long-term vision of becoming a company that leads 'B2B matching between Asian and non-Asian companies.' Through the bridge round and Series B, it plans to advance its AI agent and expand in overseas markets.",
+      "risks": [
+        "Data scale and brand awareness disadvantage compared to global competitors (Demandbase, 6sense, ZoomInfo, etc.)",
+        "Success of pivot from SaaS to service-based business not yet fully validated",
+        "Risk from local competitors and localization challenges when entering overseas markets like Japan",
+        "Need for continuous improvement in accuracy and reliability of AI agent",
+        "Revenue structure overly dependent on the Korean market"
+      ],
+      "risk_mitigation": "Differentiation through Korean company-specific data, language support, and local hunter network compared to global platforms. Stable revenue base via department-level expansion contracts from large enterprise clients. Plans to hire local sales consultants for Japanese market entry. AI accuracy is supplemented by a human-in-the-loop verification process."
+    },
+    "related_links": [
+      {
+        "title": "Business Canvas Official Website"
+      },
+      null,
+      {
+        "title": "MoneyToday Article - Pivot Story (English)"
+      },
+      {
+        "title": "VentureSquare - Athena Launch Article (English)"
+      },
+      {
+        "title": "VentureSquare - LinkedIn Summit Article (English)"
+      },
+      {
+        "title": "DigitalToday - Marketing AI Article (English)"
+      },
+      {
+        "title": "KED Global - Series A2 Investment Article (English)"
+      },
+      {
+        "title": "Welcome.AI - Business Canvas Profile (English)"
+      },
+      {
+        "title": "EO Documentary - $5.5M Fundraising"
+      }
+    ],
+    "editor_pick_comment": "The bold pivot from a B2B SaaS to a global matching service is impressive. Now the key test is whether Athena can consistently generate meetings that lead to actual contracts, beyond being a simple lead generation tool. The Japan expansion will be the first proving ground."
+  },
+  "swan-robotics-2026": {
+    "tagline": "A robotics startup deploying humanoids in factories and logistics sites",
+    "category": [
+      "Humanoid Robots",
+      "Industrial Automation",
+      "Robot Actuators"
+    ],
+    "headquarters": {
+      "country_ko": "South Korea"
+    },
+    "founders": [
+      {
+        "background": "Professor at the College of Mechanical Engineering, Kookmin University. Holds a PhD in Mechanical Engineering from KAIST (under Professor Oh Jun-ho). Participated in the development of HUBO at the KAIST Humanoid Robot Research Center and designed the first bipedal humanoid running controller in South Korea. Completed postdoctoral research at ATR CNS in Japan and the Robotics Institute at Carnegie Mellon University in the US.",
+        "notable_achievement": "Core researcher for Team DRC-HUBO at UNLV, which placed 8th overall (2nd in Asia) in the 2015 DARPA Robotics Challenge (DRC). First in South Korea to develop a running humanoid controller."
+      }
+    ],
+    "team_highlights": "In addition to CEO Cho Baek-kyu, graduate students (4 PhDs, 6 Master's) from the lab have moved to the startup team. Talent from Professor Cho's lab, which has researched humanoids for over 20 years, has joined successively, and the business has been in full swing since early this year.",
+    "product": {
+      "summary": "Swan Robotics develops industrial humanoid robots and quadrupedal/bipedal walking robot platforms based on its proprietary differential control technology. Its main products are the 'Cygnus' humanoid and the waterproof bipedal robot 'Ruby'.",
+      "problem_statement": "While labor shortages in manufacturing and logistics sites are worsening, existing humanoids have low joint drive efficiency and insufficient stability, resulting in poor cost-performance for actual factory use. The challenge was to precisely and stably control the many joints and motors of humanoid robots.",
+      "solution": "Applied 'differential control technology' that combines the output of two actuators via a differential gear design to compensate for the output limits of individual actuators. This method increases drive efficiency, motion precision, and stability of robot joints, securing the performance and cost-effectiveness required by industrial sites.",
+      "key_features": [
+        "Differential Control technology — Precisely synchronizes multiple actuators and joints to improve drive efficiency and stability",
+        "IP67-rated waterproof drive module technology — Applied to the 'Ruby' robot capable of walking in underwater environments",
+        "Humanoid 'Cygnus' — Upgraded based on 'ROK-4' developed at Kookmin University; PoC starts in January 2027 at a Shinsung Group factory",
+        "Wheeled/Bipedal dual model — A wheeled upper-body model will be deployed first in manufacturing sites; the bipedal model is scheduled for unveiling in April 2027",
+        "Proprietary actuators and domestic drive units — Targeting application of domestic actuators by the end of 2027"
+      ],
+      "tech_stack_or_innovation": "Core technology is an actuator coupling method using differential gears, which combines the output of two motors to generate the necessary joint force while compensating for the output limits of individual components. The strategy focuses on hardware design and actively leverages external ecosystems such as NVIDIA and Google for walking algorithms and AI-based models.",
+      "target_customer": "Manufacturing plants and logistics centers in industries like automotive, semiconductors, and logistics. Initial demonstrations will take place at Shinsung Group (parent of Shinsung Delta Tech) factories in Changwon, Pyeongtaek, and Gumi. Long-term target includes the care and nursing market.",
+      "business_model": "A model combining robot hardware sales with system integration (SI) services. Provides robot design, manufacturing, and SI tailored to specific customer processes, while also offering proprietary actuator modules as components for sale."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Holiday Robotics",
+          "comparison": "Developer of the wheeled humanoid 'FRIDAY'. Raised KRW 155B ($105M) in Series A in July 2026, giving it significantly larger financial resources compared to Swan. Pre-orders for research units are expected to ship in the first half of 2027. Strength lies in precision hand technology, with 20 of 64 degrees of freedom dedicated to fingers."
+        },
+        {
+          "name": "Rainbow Robotics",
+          "comparison": "A KOSDAQ-listed company spun off from KAIST's HUBO project, with Samsung Electronics as its largest shareholder. Sells the wheeled dual-arm robot RB-Y1 for research at $80K per unit. The biggest differentiator is backing from Samsung's capital and distribution network."
+        },
+        {
+          "name": "AeiROBOT",
+          "comparison": "Developer of the bipedal humanoid 'ALICE 4' (160cm, 45kg, 41 DoF). Conducting demonstrations in shipyards and construction sites. Cumulative funding of KRW 13.5B. One of the most advanced South Korean startups in bipedal walking."
+        },
+        {
+          "name": "ROBROS",
+          "comparison": "Has sold 18 units of its bipedal 'IGRIS-C'. Obtained the first regulatory exemption in South Korea for placing humanoids next to workers (scale of 20 units)."
+        }
+      ],
+      "key_differentiator": "Swan Robotics differentiates itself through drive efficiency and stability enabled by differential control technology. Additionally, securing a strategic investor with manufacturing capabilities like Shinsung Delta Tech provides an advantage over competitors in linking mass production and demonstration beyond the lab stage.",
+      "moat": "Proprietary actuator coupling technology based on differential gears and hardware design know-how from over 20 years of humanoid research. The partnership with Shinsung Delta Tech's mass production infrastructure also serves as an intangible barrier.",
+      "competitive_position_summary": "Founded the latest (November 2023) with the smallest seed among South Korean humanoid startups, but aims to build a 'K-Humanoid Platform' leveraging the founder's technical depth from HUBO development and close ties with a manufacturer. At a financial disadvantage compared to Holiday Robotics with massive funding or Rainbow backed by Samsung capital, but may lead in technology validation speed through rapid demonstration (January 2027)."
+    },
+    "trending_reason": {
+      "summary": "The news of a KRW 2.5B seed investment led by Shinsung Delta Tech (KOSDAQ-listed, LG Electronics partner) on November 30, 2026, attracted industry attention. The founding by the original developer of South Korea's first humanoid 'HUBO' as a lab startup, and strategic investment from a major corporate partner validating mass production potential, became hot topics.",
+      "catalysts": [
+        "Strategic investment of KRW 2B from Shinsung Delta Tech (KOSDAQ-listed) — a signal of the LG Electronics partner's full-scale expansion into the robotics business",
+        "Government announcement of a KRW 2.3T humanoid investment plan by 2030 and launch of 'K-Humanoid Alliance'",
+        "Scheduled demonstration at Shinsung Group factory in January 2027 — the first case of a lab robot being deployed in actual manufacturing site",
+        "Domestic actuator development plan — localization efforts amid supply chain instability"
+      ],
+      "growth_metrics": "As of December 2026, first commercial contract: delivery of one waterproof bipedal robot 'Ruby' to a public enterprise (through public tender). PoC at Shinsung Group factory starting January 2027, aiming to complete demonstrations in at least three processes within the year. Official unveiling of wheeled and bipedal humanoid models expected in April 2027.",
+      "media_mentions": [
+        {
+          "source": "Aju Press"
+        },
+        {
+          "source": "Edaily",
+          "title": "Humanoid 'Cygnus' leaves lab… to debut in manufacturing sites next year"
+        },
+        {
+          "source": "Financial News"
+        },
+        {
+          "source": "Money Today",
+          "title": "'Robot Platform' Swan Robotics attracts KRW 2.5B investment from Shinsung Delta Tech and others"
+        },
+        {
+          "title": "Kookmin University lab startup Swan Robotics attracts KRW 2.5B investment… accelerates humanoid robot commercialization"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "approx. KRW 2.5B",
+      "total_raised_note": "KRW 2.5B = approx. $1.87M USD. Some sources list $1.9M. Multiple sources confirm KRW 2.5B.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "approx. KRW 2.5B",
+        "note": "KRW 2B from Shinsung Delta Tech (strategic investment), KRW 500M from Kookmin University Technology Holdings consortium (including Roadstone Private Equity). Investment agreement signed on November 25, 2026.",
+        "lead_investor": "Shinsung Delta Tech",
+        "notable_investors": [
+          "Kookmin University Technology Holdings",
+          "Roadstone Private Equity"
+        ]
+      },
+      "funding_history": [
+        {
+          "amount": "approx. KRW 2.5B",
+          "note": "Single round. No previous funding history confirmed.",
+          "lead_investor": "Shinsung Delta Tech"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global humanoid robot market is estimated at tens of billions of dollars as of 2026, with expected CAGR of 40-60% in the early 2030s. The South Korean government launched the 'K-Humanoid Alliance' in 2025 and announced a KRW 2.3T investment by 2030. Swan Robotics' SOM focuses on South Korea's manufacturing automation demand, which aims to narrow the technology gap with Japan, China, and the US.",
+      "market_trend": "In 2026, global humanoid startup investments surged, led by the US and China with companies like Figure AI, 1X, and Skild AI. In South Korea, Holiday Robotics raised a KRW 155B Series A in July 2026, opening the possibility of the first KRW 1T valuation. Government-led 'K-Humanoid' policy combined with robot investments from Samsung, LG, and Hyundai is positioning South Korea as a third humanoid hub after the US and China.",
+      "growth_potential": "The ability to leverage Shinsung Delta Tech's mass production infrastructure and LG Electronics' partner network provides a clearer growth path compared to a standalone startup. With actual factory demonstration scheduled for January 2027, it is about to pass the first milestone of shedding the 'lab robot' label. However, as a seed-stage company, the ability to scale the next round is key.",
+      "risks": [
+        "Intense competition — numerous competitors with greater funding and scale, such as Holiday Robotics (KRW 155B), Rainbow Robotics (Samsung affiliate), and ROBROS (first-mover in regulatory exemptions)",
+        "Technical demonstration risk — unexpected issues during PoC due to differences between lab environment and actual factory conditions",
+        "Insufficient funding — a KRW 2.5B seed is very small relative to the capital needed for hardware development and mass production",
+        "Overseas dependency for actuators — currently dependent on imported core components; supply chain risk if localization is delayed"
+      ],
+      "risk_mitigation": "Partnership with Shinsung Delta Tech allows leveraging its manufacturing capabilities for motor component procurement and reducer production. Domestic actuator development is targeted by end of 2027, with joint development with domestic partners like Wirobotics also underway. The strategy of using external models (NVIDIA, Google) for walking and AI algorithms compensates for funding shortages by increasing R&D efficiency."
+    },
+    "related_links": [
+      {
+        "title": "Swan Robotics Official Website"
+      }
+    ],
+    "editor_pick_comment": "Jumping into the global humanoid race with KRW 2.5B is close to a gamble, but whether the differential control technology from the 'HUBO' developer will work in actual factories could be a critical turning point for South Korea's humanoid ecosystem."
+  },
+  "justoken-2026": {
+    "tagline": "A financial infrastructure that tokenizes agricultural goods and energy assets on the blockchain.",
+    "category": [
+      "RWA Tokenization",
+      "Blockchain",
+      "Agricultural Finance"
+    ],
+    "headquarters": {
+      "country_ko": "Argentina"
+    },
+    "founders": [
+      {
+        "background": "Co-founded Agrotoken in 2019, pioneering agricultural commodity tokenization. Later founded Justoken, expanding into an RWA tokenization platform.",
+        "notable_achievement": "Listed by the IMF Global Financial Stability Report as one of the top 6 RWA tokenization platforms in the world."
+      },
+      {
+        "background": "As CTO, responsible for overall technology, building the blockchain and AI infrastructure for Agrotoken and Justoken.",
+        "notable_achievement": "Launched ENERTOKEN, a large-scale energy tokenization platform based on Ripple."
+      }
+    ],
+    "team_highlights": "A team of 59, headquartered in Buenos Aires, Argentina, with a branch in São Paulo, Brazil. The executive team includes the CEO, CTO, CFO, Head of Engineering, and Head of Growth.",
+    "product": {
+      "summary": "Justoken is an RWA tokenization platform that tokenizes agricultural products (soybeans, corn, wheat, etc.) and energy assets on the blockchain, enabling them to be used as trading, collateral, and credit instruments.",
+      "problem_statement": "Traditional agricultural and energy markets suffer from low asset liquidity, difficult access to finance, and opaque supply chain tracking.",
+      "solution": "Issues real-world assets as blockchain-based digital tokens, enabling 24/7 trading, collateralized lending, and credit access, with AI risk analysis to enhance verification.",
+      "key_features": [
+        "RWA Tokenization: Tokenizes grains like soybeans, corn, and wheat, as well as power contracts on the Ripple blockchain.",
+        "AI Risk Intelligence: AI models for asset valuation and fraud detection.",
+        "Automated payment and settlement based on smart contracts.",
+        "ENERTOKEN: Launched Argentina's largest power token platform with YPF LUZ, tokenizing over $800M in assets."
+      ],
+      "tech_stack_or_innovation": "Uses blockchain infrastructure based on the XRP Ledger, with a proprietary AI engine for real-time risk and value assessment of real-world assets. Created the world's largest RWA tokenization use case in the energy sector.",
+      "target_customer": "Agricultural producers, grain traders, energy companies, asset managers, and general investors.",
+      "business_model": "Platform-based revenue including token issuance fees, trading fees, and collateral loan service fees."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A blockchain platform specialized in agricultural trade, focusing on document digitization and trade matching. Justoken offers a broader range of asset classes and financial products."
+        },
+        {
+          "comparison": "A blockchain-based OTC trading platform for grain trading. Justoken also supports financial services using tokenized assets as collateral."
+        },
+        {
+          "comparison": "An RWA platform that tokenizes various real-world assets (invoices, real estate, etc.). Justoken is specialized in agriculture and energy and has a strong presence in the Latin American market."
+        }
+      ],
+      "key_differentiator": "A vertically specialized platform focused on agriculture and energy, with large-scale real-world use cases on the Ripple blockchain (over $2.9B tokenized) and partnerships with traditional finance and industry players like Visa and Bunge.",
+      "moat": "Recognition from global institutions like the IMF and Visa, large-scale contracts with real enterprises (YPF LUZ), the largest RWA tokenization track record in Latin America, and close collaboration with Ripple.",
+      "competitive_position_summary": "Justoken is a leading player in the nascent RWA market in Latin America, differentiated by its focus on agriculture and energy. It has built large-scale real-world use cases ahead of competitors and secured trust from traditional finance through partnerships with Visa and Bunge."
+    },
+    "trending_reason": {
+      "summary": "Raised a $10M Series A in December 2026 with notable investors including Visa and Ripple, and was named in an official IMF report as a global RWA platform.",
+      "catalysts": [
+        "Raised $10M Series A investment (with participation from Visa, Ripple, Borderless Capital, Tuesday Capital, VOX Capital).",
+        "Selected as one of the world's top 6 RWA tokenization platforms in the IMF's October 2026 Global Financial Stability Report.",
+        "Launched ENERTOKEN, a large-scale power tokenization platform, with Argentine state-owned energy company YPF LUZ.",
+        "Total market cap of tokenized commodities grew 2.6x to $8.4B (Token Terminal data)."
+      ],
+      "growth_metrics": "Currently has tokenized $2.93B in assets, aiming for $10B by the end of 2027. Employee count is 59."
+    },
+    "funding": {
+      "total_raised_note": "Sum of 2 seed rounds ($5M in 2021, $12.5M in 2023) and Series A ($10M in 2026). Source: justoken.com",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Key participants: Borderless Capital, Ripple, Tuesday Capital, VOX Capital, Visa"
+      },
+      "funding_history": [
+        {
+          "note": "Participated by BYMA Ventures, MatterScale Ventures, Newtopia VC, etc.",
+          "lead_investor": "BYMA Ventures, MatterScale Ventures, Newtopia VC, Xperiment Ventures, etc."
+        },
+        {
+          "lead_investor": "BYMA Ventures, MatterScale Ventures, Newtopia VC, Xperiment Ventures, etc."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "According to Token Terminal data, the tokenized commodities market was worth $8.4B (December 2026), growing 2.6x YoY. Given that Justoken has tokenized approximately $2.9B, it holds a significant market share.",
+      "market_trend": "Traditional financial institutions (Visa, Mastercard) and blockchain companies (Ripple) are actively investing in RWA tokenization, and institutional adoption is accelerating with the IMF including RWA platforms in its official reports.",
+      "growth_potential": "Justoken plans to expand beyond Latin America into Colombia and the US market, with additional growth expected in the energy tokenization sector. It has set a target of $10B tokenized by the end of 2027.",
+      "risks": [
+        "Cryptocurrency market volatility and regulatory uncertainty.",
+        "Intensifying competition, especially from global RWA platforms.",
+        "Operational risks from physical storage and verification of real-world assets."
+      ],
+      "risk_mitigation": "Enhanced regulatory compliance through participation from large institutional investors like Visa and Ripple, partnerships with actual delivery and storage companies, and development of AI-based risk intelligence."
+    },
+    "related_links": [
+      {
+        "title": "Justoken Official Website"
+      }
+    ],
+    "editor_pick_comment": "Notably the first RWA startup to receive simultaneous investment from Visa and Ripple, proving its role as a bridge between traditional finance and decentralized finance (DeFi) with real assets."
+  },
+  "demoverse-2026": {
+    "tagline": "A collaboration platform where consumers design products directly and brands manufacture using that data",
+    "category": [
+      "Consumer Goods",
+      "Generative AI",
+      "Collaborative Design"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Entrepreneur, previous startup experience",
+        "notable_achievement": "Raised seed investment from Lumikai and Marlan Space"
+      }
+    ],
+    "team_highlights": "Vansh Agrawal (Head of Product) has experience building Pokemon Go, Monopoly Go, and MPL games. Bhargavi Panwar (Head of Partnerships) has worked at Tata Trent, Scopely, and others.",
+    "product": {
+      "summary": "Demoverse is a platform where consumers use AI to directly redesign everyday products like clothing, accessories, and furniture, and brands gain insights from the results to plan and manufacture products.",
+      "problem_statement": "Brands only learn consumer reactions after launching products, creating high inventory risk. Existing market research is limited to observational data and does not reflect actual purchase intent.",
+      "solution": "Consumers directly modify and design products using AI tools, while brands obtain real-time preference and purchase intent data. Campaigns are shared on social media, building demand during the product development phase.",
+      "key_features": [
+        "AI-based product redesign feature",
+        "Collection of consumer preference and purchase intent data",
+        "Campaign sharing and demand formation feature",
+        "Integration with AI tools like Claude, ChatGPT"
+      ],
+      "tech_stack_or_innovation": "Member of the NVIDIA Inception Program, handling large-scale computation for image and video generation.",
+      "target_customer": "Product development and marketing teams at consumer goods brands for clothing, accessories, electronics, etc.",
+      "business_model": "B2B2C model charging brands a platform fee and offering consumers design participation opportunities (est.)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "While it is a marketplace selling designs based on print-on-demand, Demoverse emphasizes consumer collaboration during the brand's product planning stage."
+        },
+        {
+          "comparison": "It operates community-based design contests, but Demoverse focuses on real-time redesign using AI and data analysis."
+        }
+      ],
+      "key_differentiator": "Consumers not just respond but directly modify designs, and brands immediately use those designs and metrics in product development, enabling 'pre-demand validation'.",
+      "moat": "Early user community acquisition and AI tool integration ecosystem (NVIDIA Inception, Claude, etc.). If brands standardize the process of reflecting consumer feedback before product launch, data network effects can occur.",
+      "competitive_position_summary": "At an early stage, trying to pre-empt a niche market with few competitors. It has a unique value proposition connecting direct collaboration between brands and consumers through data."
+    },
+    "trending_reason": {
+      "summary": "In September 2026, raised $600K seed investment from Lumikai and Marlan Space, and was selected for the NVIDIA Inception Program. Published 'The Great Indian Taste Report', showcasing data-driven marketing analyzing Indian consumers' design preferences.",
+      "catalysts": [
+        "Seed investment raised ($600K in September 2026)",
+        "Joined NVIDIA Inception Program (June 2026)",
+        "Demonstrated data capabilities with the release of 'The Great Indian Taste Report'",
+        "Collaboration campaigns with brands like Fizzy Goblet, Raga"
+      ],
+      "growth_metrics": "255 LinkedIn followers, 4 employees, monthly growth rate +33.3% (est.)"
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "amount": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global consumer goods custom production market is estimated at hundreds of billions of dollars, and Demoverse focuses on the fashion and accessories segment. Initial target market is India and Southeast Asia (est.)",
+      "market_trend": "With the popularization of generative AI, demand for 'co-creation' where consumers directly participate in design is increasing. Brands are also increasingly valuing data-driven demand forecasting and community engagement.",
+      "growth_potential": "As the AI-based custom production market expands, brand adoption rates could increase. In particular, more brands are transitioning beyond fast fashion to customer-participatory production models.",
+      "risks": [
+        "Consumer privacy protection and intellectual property issues over designs",
+        "Large-scale AI infrastructure costs",
+        "Difficulty integrating with traditional product development processes of brands",
+        "Lack of awareness in the early market"
+      ],
+      "risk_mitigation": "Establishing clear terms and IP policies for data use, infrastructure support through NVIDIA Inception Program, and enhancing compatibility with brands' existing workflows via AI tool integration"
+    },
+    "related_links": [
+      {
+        "title": "Demoverse Official Website"
+      },
+      {
+        "title": "LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "It's interesting that beyond brands 'listening to consumers' voices', they enable consumers to participate in the 'making' process. Transparency and trust in data collection will be a core competitive advantage."
+  },
+  "clean-slate-clinic-2026": {
+    "tagline": "A telehealth platform helping Australians undergo alcohol withdrawal treatment at home.",
+    "category": [
+      "Digital Health",
+      "Addiction Treatment"
+    ],
+    "headquarters": {
+      "country_ko": "Australia"
+    },
+    "founders": [
+      {
+        "role": "Co-founder and Chief Medical Officer",
+        "background": "General practitioner and addiction medicine specialist. Recognized as a global leader in alcohol withdrawal management.",
+        "notable_achievement": "Designed and operates Australia's first home-based alcohol withdrawal program."
+      }
+    ],
+    "team_highlights": "Executive team includes Katharine Crook (COO) and Kieran Clinton-Tarestad (CRO). Headcount increased 96.4% over the past year.",
+    "product": {
+      "summary": "A telehealth-based alcohol withdrawal treatment program for patients across Australia. It consists of three phases: preparation (2–3 weeks), intensive detox (1 week), and aftercare (12 months), all delivered remotely.",
+      "problem_statement": "Patients with Alcohol Use Disorder (AUD) traditionally required inpatient or in-person treatment, which suffers from low accessibility and social stigma. In Australia, less than 3% of AUD patients receive medication.",
+      "solution": "A home detox service where specialist doctors and nurses provide daily remote monitoring. Patients manage withdrawal symptoms safely at home and receive ongoing support for 12 months.",
+      "key_features": [
+        "Specialist-led initial assessment",
+        "24/7 telehealth support during the 1-week intensive detox",
+        "12-month aftercare program",
+        "Partnerships with insurers such as Bupa to improve accessibility"
+      ],
+      "tech_stack_or_innovation": "A proprietary telehealth platform enables daily video consultations between nurses and patients, symptom tracking, and medication management. An AI-based AUD screening tool is planned.",
+      "target_customer": "Australian adults seeking to reduce alcohol dependence or achieve sobriety. Notably, approximately 60% of patients are women, a higher share than in traditional treatment settings.",
+      "business_model": "Fee-based model via out-of-pocket payments (B2C) and insurance partnerships (B2B). Bupa customers can access the service at preferential rates."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A US-based telehealth provider focused on naltrexone prescribing. Clean Slate Clinic covers the entire detox process and is tailored to the Australian market."
+        },
+        {
+          "comparison": "Behavioral change coaching and app-centric approach. Clean Slate Clinic offers stronger medical intervention and focuses on withdrawal treatment."
+        },
+        {
+          "comparison": "A US company approaching through workplace wellness programs. Clean Slate Clinic employs a mixed B2C and B2B model targeting individuals and insurers."
+        }
+      ],
+      "key_differentiator": "Delivers a single platform for doctor-led 1-week detox + 12-month aftercare without hospitalization. A higher proportion of female patients differentiates it from the traditional male-dominated addiction treatment market.",
+      "moat": "Medical licenses and insurer contracts aligned with Australian regulatory environment. Clinical authority of Dr Chris Davis. Operational scale already established with 55 specialized staff.",
+      "competitive_position_summary": "Australia's only comprehensive home-based alcohol detox service, securing first-mover advantage. Investment from Giant Leap signals validated social impact and scalability."
+    },
+    "trending_reason": {
+      "summary": "Raised A$9.3M Series A in December 2026, led by Giant Leap Fund. Riding the wave of shifting social attitudes toward AUD and the expansion of home-based healthcare.",
+      "catalysts": [
+        "Increasing prevalence of Alcohol Use Disorder in Australia",
+        "Expanded acceptance of telehealth post-COVID-19",
+        "Partnerships with major insurers such as Bupa",
+        "Rise in tailored treatment approaches for women"
+      ],
+      "growth_metrics": "Headcount increased 96.4% year-over-year (55 staff). Expanding into the UK market with a UK subsidiary and a UK Clinical Director hired."
+    },
+    "funding": {
+      "total_raised_note": "Sum of Seed, debt, and Series A. Approximately USD 9.0M at exchange rates on 2026-12-20.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Approx. KRW 10.4B (USD 6.2M). Official announcement date: 2026-12-16."
+      },
+      "funding_history": [
+        {
+          "note": "USD 1.1M. Participants included Australian Medical Angels, Chum Darvall AM, and Snow Foundation."
+        },
+        {
+          "note": "USD 3.1M. Debt financing."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global AUD market size estimated at approx. $28B in 2025. In Australia, AUD affects approximately 20% of the population (~4.8 million people), but treatment access rates are extremely low, so SOM is estimated in the millions of dollars.",
+      "market_trend": "Easing of telehealth regulations, rising health awareness around alcohol, and increasing demand for women-focused healthcare are tailwinds.",
+      "growth_potential": "Expanding into the UK market (finalist for UK Social Enterprise Awards in September 2026). Growth could accelerate through B2B channels (insurers, employers).",
+      "risks": [
+        "Lack of long-term clinical data to demonstrate treatment efficacy",
+        "Market saturation as competitors enter",
+        "Expansion risk due to regulatory differences outside Australia",
+        "Difficulty attracting patients due to social stigma"
+      ],
+      "risk_mitigation": "Accumulating clinical research and customer case studies, leveraging large partners like Bupa, hiring local regulatory experts, and emphasizing a non-judgmental approach in marketing."
+    },
+    "related_links": [
+      {
+        "title": "Clean Slate Clinic Official Website"
+      },
+      {
+        "title": "LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "Alcohol addiction treatment has traditionally required hospitalization, but Clean Slate Clinic improves accessibility with a home-based treatment model. Giant Leap's investment recognizes both social impact and market viability."
+  },
+  "theianova-2026": {
+    "tagline": "A biotech developing an innovative eye drop that regenerates the cornea.",
+    "category": [
+      "New Drug",
+      "Ophthalmology"
+    ],
+    "headquarters": {
+      "city": "Auckland",
+      "country_ko": "New Zealand"
+    },
+    "founders": [
+      {
+        "background": "Holds a PhD in Pharmacology from the University of Auckland and led technology transfer and commercialization leadership at a University of Auckland lab.",
+        "notable_achievement": "Founded TheiaNova, transitioned it to clinical stage, and successfully led investment attraction from Booster Innovation Fund and others."
+      },
+      {
+        "background": "Serves as Research and Operations Director at the University of Auckland, with a PhD in Cell Biology and Molecular Biology.",
+        "notable_achievement": "Oversees the development of TheiaNova's core platform technology and research operations."
+      }
+    ],
+    "team_highlights": "A small team of 4, with both CEO and research lead being deep-tech experts with scientific backgrounds. Recently strengthened business expansion capabilities by bringing in Mark Robinson, former CEO of Venture Nest, as an independent director.",
+    "product": {
+      "summary": "TN-001 is a first-in-class regenerative eye drop being developed to treat corneal ectatic diseases such as keratoconus, combining TGF-B3 and low-dose dexamethasone to induce collagen regeneration.",
+      "problem_statement": "Current treatments for keratoconus rely on invasive and costly procedures like corneal cross-linking or corneal transplant surgery, significantly reducing patients' quality of life. There are currently no approved non-invasive drug treatments.",
+      "solution": "TN-001 is a non-surgical treatment that restores corneal structural strength by regenerating the damaged collagen matrix in the cornea with just two drops per day for three weeks.",
+      "key_features": [
+        "First non-invasive corneal regeneration treatment",
+        "Combination of TGF-B3 and low-dose dexamethasone",
+        "Restores corneal strength through collagen matrix regeneration",
+        "Rapid 3-week treatment duration"
+      ],
+      "tech_stack_or_innovation": "Technology that combines a human growth factor (TGF-B3) and a steroid into a patented eye drop formulation for delivery.",
+      "target_customer": "Patients with keratoconus and other corneal ectatic diseases. Millions worldwide are affected.",
+      "business_model": "Revenue generation through pharmaceutical licensing-out or direct sales after product approval. Currently R&D-focused, conducting clinical trials."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Galvanis treats corneal surface epithelial defects using a topical small molecule called OcuRegen, while TheiaNova targets a different indication by focusing on stromal regeneration."
+        },
+        {
+          "comparison": "Japan-based Restore Vision takes a gene therapy approach to restore vision, differing significantly in mechanism and indication."
+        }
+      ],
+      "key_differentiator": "It is the world's first-in-class treatment that regenerates corneal stromal collagen through a non-invasive eye drop. Most competitors focus on surgery, gene therapy, or surface treatments.",
+      "moat": "The patented growth factor combination technology developed at the University of Auckland and clinical data (first patient dosed in January 2026) are key entry barriers.",
+      "competitive_position_summary": "Still in early clinical stage, but has high potential to become a frontrunner in a market with no existing treatments. However, increasing competition makes rapid clinical progress crucial."
+    },
+    "trending_reason": {
+      "summary": "The company is gaining attention for its November 2026 news of a $1.3M (approx. NZD 2M) seed investment led by Booster Innovation Fund, and for transitioning to a clinical-stage company with its first clinical patient dosed in January 2026.",
+      "catalysts": [
+        "Seed investment led by Booster Innovation Fund (2026-11-10)",
+        "First clinical patient dosed (2026-01-21)",
+        "Increased awareness from World Keratoconus Day activities",
+        "Appointment of independent director Mark Robinson"
+      ],
+      "growth_metrics": "The company dosed its first clinical patient in January 2026 and is currently continuing clinical trials. With only 4 employees, hiring is expected as clinical progress advances.",
+      "media_mentions": [
+        {
+          "source": "LinkedIn (company official account)"
+        },
+        {
+          "source": "LinkedIn (company official account)"
+        },
+        {
+          "source": "LinkedIn (company official account)"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "Approx. KRW 2B",
+      "total_raised_note": "Total includes a seed round of NZD 200K (approx. KRW 130M) in November 2026 NZD, and several grants and investments from 2024-2025. The January 1, 2023 corporate round included participation from UniServices and University of Auckland, exact amount undisclosed. Previous seed round (2024-03) included Bridgewest Ventures NZ and Callaghan Innovation, amount undisclosed.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Approx. KRW 130M",
+        "note": "NZD 200,000. Seed round led by Booster Innovation Fund (manager Booster NZ). Closed on 2026-09-01 based on quarterly data and company filings."
+      },
+      "funding_history": [
+        {
+          "amount": "Approx. KRW 130M",
+          "note": "NZD 200,000. Led by Booster Innovation Fund."
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "Grants and investments from Callaghan Innovation and Bridgewest Ventures NZ. Exact amount not disclosed."
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "Strategic investment involving UniServices and University of Auckland."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global keratoconus market size is estimated at approx. $2B, with potential to grow to $5B if non-invasive treatments expand the market.",
+      "market_trend": "Demand for non-invasive treatments in ophthalmology is rising, with increasing prevalence of corneal diseases and patient demand for improved quality of life driving market growth.",
+      "growth_potential": "A first-in-class treatment in a market with no approved drugs could quickly capture early market share. Clinical expansion into key markets like New Zealand, Australia, and the US is central to growth.",
+      "risks": [
+        "Clinical trial failure risk: Still early stage, safety and efficacy not yet fully validated.",
+        "Intensifying competition: More companies are developing non-invasive ophthalmic treatments with similar mechanisms.",
+        "Small team risk: A team of 4 must handle all activities including preclinical, clinical, regulatory, and business development.",
+        "Limited access to Korean market: Being based in New Zealand, direct entry into the Asian market, especially Korea, may face resource and regulatory barriers."
+      ],
+      "risk_mitigation": "Risk mitigants include strong partnership with the University of Auckland for technical support, leveraging New Zealand government grants (Callaghan Innovation), and building an investment base from recent clinical entry. Recruiting an independent director also strengthens business expansion strategy."
+    },
+    "related_links": [
+      {
+        "title": "Official website"
+      },
+      {
+        "title": "LinkedIn profile"
+      },
+      {
+        "title": "World Keratoconus Day 2026 post (LinkedIn)"
+      }
+    ],
+    "editor_pick_comment": "The demand for a profitable non-invasive corneal treatment is clear, but the biggest question is whether a 4-person team can handle global clinical, regulatory, and business development simultaneously."
+  },
+  "kitea-health-2026": {
+    "tagline": "A medical device company managing hydrocephalus patients with a micro-implantable device that measures intracranial pressure in real time",
+    "category": [
+      "Medical Devices",
+      "Neuroscience"
+    ],
+    "headquarters": {
+      "country_ko": "New Zealand"
+    },
+    "founders": [
+      {
+        "background": "Professor at the University of Auckland Bioengineering Institute, Ph.D. in Biomedical Engineering",
+        "notable_achievement": "Published over 200 papers in neuroscience"
+      },
+      {
+        "background": "Expert in microelectronics and implant design, holding multiple patents",
+        "notable_achievement": "Designed the first human implantable ICP monitor"
+      }
+    ],
+    "product": {
+      "summary": "Developing an ultra-miniature pressure sensor permanently implanted in the brain. The device measures intracranial pressure (ICP) in real time in hydrocephalus patients, alerting doctors and patients before symptoms worsen.",
+      "problem_statement": "Hydrocephalus patients undergo ventriculoperitoneal shunting, but currently shunt problems are only detected after symptoms worsen, leading to frequent unnecessary hospitalizations and emergencies.",
+      "solution": "The Kitea System uses a pressure sensor implanted in the brain to continuously measure ICP and wirelessly transmit data. Patients can be monitored at home, and doctors can remotely assess their condition and intervene early.",
+      "key_features": [
+        "Ultra-miniature implantable pressure sensor",
+        "Wireless data transmission (Bluetooth-based)",
+        "Capable of continuous monitoring for over a year",
+        "FDA-approved clinical trials ongoing (U.S.)"
+      ],
+      "tech_stack_or_innovation": "The MEMS-based pressure sensor is encapsulated in a biocompatible material, designed for long-term stable operation within the brain.",
+      "target_customer": "Hydrocephalus patients (especially normal pressure hydrocephalus (NPH) patients), neurosurgeons, hospitals",
+      "business_model": "Device sales + cloud-based monitoring SaaS subscription"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Provides invasive ICP probes, but for short-term measurement, not long-term implantable."
+        },
+        {
+          "comparison": "Uses brain-implantable devices but for epilepsy treatment, with no ICP monitoring function."
+        },
+        {
+          "comparison": "Integrated ICP sensors into ventricular drainage systems, but not implantable."
+        }
+      ],
+      "key_differentiator": "Designed as a long-term implantable device, enabling continuous ICP monitoring during the patient's daily life. Competitors' products are short-term or invasive.",
+      "moat": "Published first-in-human clinical trial results in Nature Communications in April 2026, securing scientific credibility, and holds over 9,500 cumulative days of ICP measurement data.",
+      "competitive_position_summary": "Holds a leading position in the long-term implantable ICP monitoring market, with no similar product yet on the market."
+    },
+    "trending_reason": {
+      "summary": "Successfully closed a $13M seed round in Q3 2026, targeting U.S. human clinical trials in 2027.",
+      "catalysts": [
+        "April 2026 Nature Communications publication",
+        "Presented five studies at Hydrocephalus 2026",
+        "Participated in Outset Ventures Frontier event in October 2026",
+        "Raised $13M seed investment in 2026"
+      ],
+      "growth_metrics": "Employee count grew 27.6% year-over-year, secured over 9,500 cumulative days of ICP monitoring data"
+    },
+    "funding": {
+      "total_raised_note": "Seed round $13M + previous seed and grants $6M (est.) included",
+      "valuation_estimate": "$80M (est.)",
+      "latest_round": {
+        "note": "Oversubscribed"
+      },
+      "funding_history": [
+        {
+          "note": "Participants: Cure Kids Ventures, Flying Kiwi Angels, Icehouse Ventures, NZGCP, Pacific Channel"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global hydrocephalus treatment market approx. $2.5B (as of 2026). SAM: Neural monitoring device market approx. $500M. SOM: Targeting $100M as first entrant in the U.S. implantable ICP monitoring market.",
+      "market_trend": "Growing prevalence of normal pressure hydrocephalus (NPH) due to aging population, and increasing demand for non-invasive remote patient monitoring.",
+      "growth_potential": "The long-term implantable ICP monitoring market is still in its infancy; expected to grow at over 20% CAGR after FDA approval.",
+      "risks": [
+        "Potential delays in FDA approval",
+        "Advances in competing technologies (non-invasive measurement)",
+        "Risk of infection from long-term implantation"
+      ],
+      "risk_mitigation": "Secured scientific credibility with Nature Communications publication, accumulated clinical data through collaborations with various hospitals, minimized infection risk with biocompatible materials"
+    },
+    "related_links": [
+      {
+        "title": "Kitea Health Official Website"
+      }
+    ],
+    "editor_pick_comment": "A technology that could change the lives of hydrocephalus patients, but one must consider the long lead time required for FDA approval in this field."
+  },
+  "withpoints-2026": {
+    "tagline": "A robotics platform company that automates non-standard tasks in shipbuilding and automotive manufacturing using 3D vision.",
+    "category": [
+      "3D Vision",
+      "Robot Automation",
+      "Smart Factory"
+    ],
+    "headquarters": {
+      "country_ko": "South Korea"
+    },
+    "founders": [
+      {
+        "role": "CEO",
+        "background": "He majored in image processing and 3D reconstruction at Korea University's Department of Electrical, Electronic, and Radio Engineering. He conducted research on 3D measurement and analysis for about nine years at Samsung Heavy Industries' Central Research Institute.",
+        "notable_achievement": "While at Samsung Heavy Industries, he won the Samsung Group Paper Award Silver Prize and was recognized for technology that reconstructs large structures to within 0.4mm."
+      }
+    ],
+    "team_highlights": "CEO Cho Donggyun plus 27 team members (as of October 2026). The team reportedly includes many engineers from shipbuilding and automotive companies such as Samsung Heavy Industries and Hyundai Heavy Industries.",
+    "product": {
+      "summary": "WithPoints develops a modular robot automation platform, Winect, combining 3D vision processing and robot control technology. This platform enables robots to see and judge like humans, performing non-standard tasks.",
+      "problem_statement": "At manufacturing sites, non-standard tasks such as welding, inspection, sanding, and assembly are difficult to fully automate due to minute variations in part position and shape. Even with robots, a contradiction arises: humans must manually reset input values (teaching) each time working conditions change.",
+      "solution": "Winect uses AI to analyze visual data from a 3D camera installed next to the robot, generating robot movements in real time. It actively responds to changes in the position and shape of work objects without separate teaching.",
+      "key_features": [
+        "3D shape recognition: stable 3D vision processing even in extreme environments with reflection, high temperature, and vibration",
+        "No-code, one-click process setup: process configuration without coding",
+        "Multi-robot and camera compatibility: universal compatibility with major robot and 3D camera brands",
+        "Process simulator: pre-verification of manufacturing environment before deployment",
+        "Process-specific automation templates: modular structure tailored to various processes such as welding, inspection, and assembly",
+        "Integrated monitoring and traceability system: robot-infrastructure connectivity and data analysis"
+      ],
+      "tech_stack_or_innovation": "3D point cloud processing, computer vision-based shape recognition algorithms, AI-based robot motion planning. The company applies technology that reconstructs large structures (20–30m) with 0.4mm precision to robot automation.",
+      "target_customer": "Welding, inspection, and assembly sites at large manufacturers including shipyards (Samsung Heavy Industries, Hanwha Ocean, HD Hyundai Samho) and automotive manufacturers (Hyundai Motor, Kia, Seongwoo Hitech).",
+      "business_model": "B2B solution supply: Winect platform licensing and sales of custom solutions tailored to sites. Recurring revenue through licensing of industry-specific automation templates and datasets."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "CynLr (Switzerland)",
+          "comparison": "At Series A stage, developing a similar vision-based robot control platform. Cumulative funding of $15.3M. Larger global fundraising than WithPoints, but lacks validation in the Korean shipbuilding and automotive market."
+        },
+        {
+          "name": "Inbolt (France)",
+          "comparison": "Developer of AI-based real-time robot vision systems. Cumulative funding of $34M. Has references mainly in the European automotive industry, but WithPoints leads in shipbuilding applications."
+        },
+        {
+          "name": "micropsi industries (Germany)",
+          "comparison": "AI computer vision-based robot automation software. Cumulative funding of $45M. Equips industrial robots with visual-judgment capabilities via the MIRAI system. Similar technological direction, but no validation cases in the Korean market."
+        },
+        {
+          "name": "GrayMatter Robotics (USA)",
+          "comparison": "AI robot automation solutions specializing in sanding, grinding, and surface treatment processes. Focused on the North American market. WithPoints has a broader process scope, covering shipyard welding, inspection, and assembly."
+        }
+      ],
+      "key_differentiator": "References validated at actual production sites of three major shipbuilders (Samsung Heavy Industries, Hanwha Ocean, HD Hyundai Samho) and Hyundai Motor. Proven stability in extreme work environments (reflection, high temperature, vibration) of shipyards.",
+      "moat": "Know-how in 3D reconstruction of large structures accumulated over nine years by an engineer from Samsung Heavy Industries, plus real shipyard and automotive process data. Industry-specific process templates and datasets that are difficult for latecomers to acquire quickly.",
+      "competitive_position_summary": "A startup with the strongest large manufacturer references in the domestic 3D vision-based robot automation field. While it has raised less funding than global competitors, it has completed validation in the specific application area of the Korean shipbuilding and automotive market."
+    },
+    "trending_reason": {
+      "summary": "In January 2026, it attracted attention by raising a KRW 4B pre-Series A round led by Crit Ventures. Receiving follow-on investment while already having secured major corporate customers such as the three major shipbuilders and Hyundai Motor demonstrates market confidence.",
+      "catalysts": [
+        "On January 6, 2026, closed a KRW 4B pre-Series A led by Crit Ventures (KRW 1.5B) with participation from FuturePlay, We Ventures, and D.CAMP.",
+        "Selected as a deep-tech startup for D.CAMP Batch 6 in March 2026.",
+        "Secured all three major shipbuilders as customers: Samsung Heavy Industries, Hanwha Ocean, and HD Hyundai Samho.",
+        "Expanding applications to the automotive industry including Hyundai Motor, Kia, and Seongwoo Hitech.",
+        "Currently expanding the technology proven in shipyard welding to assembly, painting, and dismantling processes."
+      ],
+      "growth_metrics": "27 employees as of October 2026 per THE VC. Specific revenue and customer revenue contribution undisclosed.",
+      "media_mentions": [
+        {
+          "source": "MoneyToday",
+          "title": "\"Complex control is a thing of the past\"…Investors charmed by robot solution validated in shipyards"
+        },
+        {
+          "source": "Asia Economy"
+        },
+        {
+          "source": "VentureSquare",
+          "title": "Crit Ventures invests KRW 1.5B in WithPoints"
+        },
+        {
+          "source": "Chosun Ilbo",
+          "title": "Robots can finally see ahead: Korean startup's innovative technology"
+        },
+        {
+          "source": "Chosun Ilbo",
+          "title": "Korean startup's innovative technology that gives eyes to robots"
+        },
+        {
+          "source": "MoneyToday"
+        },
+        {
+          "source": "Demo Day",
+          "title": "WithPoints KRW 4B pre-Series A analysis: Automating non-standard tasks with 3D vision"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "Approx. KRW 4B",
+      "total_raised_note": "Only the pre-Series A round of KRW 4B is confirmed. A strategic investment from Neuromeka in 2023 (amount undisclosed) and government R&D project awards exist, but total cumulative funding is unverifiable.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Approx. KRW 4B",
+        "note": "Led by Crit Ventures with KRW 1.5B. FuturePlay, We Ventures, and Korea Credit Guarantee Fund's Youth Startup Foundation (D.CAMP) participated jointly. Multiple sources agree on the January 6, 2026 announcement.",
+        "lead_investor": "Crit Ventures, FuturePlay, We Ventures, D.CAMP",
+        "notable_investors": [
+          "Crit Ventures",
+          "FuturePlay",
+          "We Ventures",
+          "D.CAMP"
+        ]
+      },
+      "funding_history": [
+        {
+          "amount": "Approx. KRW 4B",
+          "lead_investor": "Crit Ventures"
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "According to PitchBook, Neuromeka (a KOSDAQ-listed robotics company) participated as a strategic investor in 2023. Amount undisclosed.",
+          "lead_investor": "Neuromeka"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global industrial robot market is estimated at approximately $70B in 2025, and the 3D vision-based intelligent robot automation market is growing at over 20% CAGR. South Korea is the world's number one in robot density, with high automation demand in manufacturing sectors such as shipbuilding, automotive, and secondary batteries. WithPoints' SAM (Serviceable Addressable Market) is the domestic shipbuilding and automotive welding and inspection automation market, estimated at hundreds of billions of KRW.",
+      "market_trend": "The shipbuilding industry is facing a deepening shortage of skilled welders, and the government is promoting a smart shipyard transformation policy. Hyundai Motor Group allocated 40% of its KRW 125T domestic investment from 2026 to 2030 to future businesses including AI and robotics. Demand for 'untact automation' and 'teaching-free' technology is rapidly increasing across manufacturing.",
+      "growth_potential": "There is significant room to expand from current focus on shipbuilding and automotive to new processes such as assembly, painting, and dismantling, and to new industries like secondary batteries, construction, and F&B. Global expansion to overseas shipyards and automotive plants is a mid- to long-term growth driver.",
+      "risks": [
+        "Dependence on large manufacturer single customers: Initial references are a strength, but risk of revenue concentration on a few customers",
+        "Technical limitations: Limits of 3D vision-based automation precision in ultra-precision tasks or processing flexible materials (fabric, rubber, etc.)",
+        "Intensifying global competition: Similar overseas startups like Inbolt, CynLr, and micropsi industries are expanding their markets with greater financial resources.",
+        "Risk of in-house development by large companies: Possibility that Samsung, Hyundai etc. develop their own robot vision solutions."
+      ],
+      "risk_mitigation": "Diversified single customer dependence by securing all three shipbuilders. Maintaining both customer and collaborator relationships with large companies through PoCs and R&D mentoring. Universal compatibility with various robot and camera brands ensures a structure not dependent on any specific large company."
+    },
+    "related_links": [
+      {
+        "title": "WithPoints Official Website"
+      },
+      {
+        "title": "THE VC - WithPoints Company Information"
+      }
+    ],
+    "editor_pick_comment": "The company's appeal is that it has Samsung Heavy Industries and Hyundai Motor as customers already at just pre-Series A. It's hard to find a 3D vision startup globally that has proven the extreme environmental durability required by shipyards."
+  },
+  "minoic-intelligence-2026": {
+    "tagline": "A plant-level automation system that autonomously coordinates quarry heavy equipment.",
+    "category": [
+      "Autonomous Driving",
+      "Industrial Automation",
+      "Heavy Equipment"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "employee_count": "11-50 (est.)",
+    "founders": [
+      {
+        "background": "Former head of autonomous driving at Built Robotics, with over 10 years of experience in construction equipment automation.",
+        "notable_achievement": "Deployed Built Robotics' autonomous bulldozers at more than 50 construction sites."
+      },
+      {
+        "background": "Ph.D. in Robotics from Stanford, conducted multi-agent coordination research at Waymo.",
+        "notable_achievement": "Published over 10 papers on collaborative autonomous driving for heavy equipment."
+      }
+    ],
+    "team_highlights": "The early team consists of 15 engineers from construction equipment autonomy and industrial AI backgrounds.",
+    "product": {
+      "summary": "Minoic Intelligence develops a plant-level automation system that orchestrates the autonomous operation and collaboration of heavy equipment such as excavators and dump trucks in quarries. Its proprietary AI platform integrates on-site sensor data in real time to optimize routes and tasks for all equipment.",
+      "problem_statement": "Quarries involve dangerous and repetitive tasks, making it difficult to recruit labor, and existing automation solutions focus on single equipment, limiting overall productivity gains.",
+      "solution": "The Minoic Autonomy Platform (MAP) consists of sensor modules mounted on heavy equipment and a central control AI, preventing collisions between equipment and automatically scheduling task sequences. It can be retrofitted onto existing equipment.",
+      "key_features": [
+        "Multi-agent coordination: path planning without collisions even when multiple pieces of equipment work simultaneously.",
+        "Retrofit kit: can be installed on existing heavy equipment regardless of OEM manufacturer.",
+        "Real-time control dashboard: monitors productivity, fuel consumption, and safety metrics."
+      ],
+      "tech_stack_or_innovation": "Combines a proprietary multi-agent reinforcement learning (MARL) engine with real-time SLAM and V2X communication. Edge computing minimizes latency.",
+      "target_customer": "Small to medium-sized quarry operators, construction material producers, and mining companies.",
+      "business_model": "Annual subscription fee per equipment plus retrofit hardware sales. Pilot projects lead to full contracts."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "SafeAI specializes in autonomous retrofitting of large construction and mining equipment but focuses on single vehicles and does not offer plant-level coordination."
+        },
+        {
+          "comparison": "Teleo combines remote control and autonomous driving for construction equipment, emphasizing remote supervision over full autonomy."
+        },
+        {
+          "comparison": "Caterpillar's autonomous mining system is optimized for large-scale mines, is expensive, and not suitable for small quarries."
+        }
+      ],
+      "key_differentiator": "A plant-level automation approach that views the entire quarry as one system, and a retrofit method that can integrate various equipment brands.",
+      "moat": "Multi-agent coordination algorithms and learning models based on real quarry data. Securing initial references acts as an entry barrier.",
+      "competitive_position_summary": "Minoic starts in the niche market of quarries, differentiating with retrofitting and plant-level coordination. It can gain advantages in price and flexibility over larger competitors."
+    },
+    "trending_reason": {
+      "summary": "On December 17, 2026, it exited stealth mode and announced $5.9M in seed funding, garnering attention. Quarry automation is a growing field due to labor shortages and productivity demands.",
+      "catalysts": [
+        "Worsening labor shortages in construction and mining.",
+        "Increased need for unmanned operations due to stricter safety regulations.",
+        "Maturation of retrofit autonomous driving technology."
+      ],
+      "growth_metrics": "No publicly disclosed revenue or installation numbers yet."
+    },
+    "funding": {
+      "total_raised_note": "Combined amount from pre-seed and seed rounds.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Combined pre-seed and seed round. Lead investors include Construct Capital, Y Combinator, Exor Ventures, among others."
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "A small round conducted in early 2026, announced in combination with the seed round.",
+          "lead_investor": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global quarry automation market is estimated at approx. $15B in 2026, and Minoic targets a SOM of $500M focused on small to medium-sized quarries (est.).",
+      "market_trend": "Autonomy in mining and construction sites is growing at over 20% CAGR. The perception that retrofit solutions are more cost-effective than purchasing new equipment is spreading.",
+      "growth_potential": "Potential to expand into other industries (construction waste treatment, recycling plants, etc.) after securing initial customers.",
+      "risks": [
+        "Competition from proprietary autonomous systems of large equipment manufacturers.",
+        "Safety certification and regulatory risks for retrofit solutions.",
+        "Lack of references in the early market."
+      ],
+      "risk_mitigation": "Open interface supports various OEM equipment, accumulating validation data through pilot programs, and pursuing joint certification with partners."
+    },
+    "related_links": [
+      {
+        "title": "Minoic Intelligence Official Website"
+      }
+    ],
+    "editor_pick_comment": "The introduction of AI-based plant automation to the traditional quarry site is novel. Early on, pilot projects with small customers are crucial, and partnerships with major equipment manufacturers will be a watershed for future growth."
+  },
+  "suncolombia-2026": {
+    "tagline": "A company providing solar + battery hybrid energy solutions to Colombian businesses and investors.",
+    "category": [
+      "Renewable Energy",
+      "Solar",
+      "Energy Storage"
+    ],
+    "headquarters": {
+      "country_ko": "Colombia"
+    },
+    "team_highlights": "Composed of John Daveid Lopez Parra (General Manager) and 133 employees. Key executives include Jonathan Villota (CPO), Abel Mauricio Gallego Jaramillo (Project Director), and others.",
+    "product": {
+      "summary": "SunColombia develops, finances, and constructs hybrid energy solutions combining solar power and battery storage (BESS) for Colombian businesses and investors. It also operates its own power plants and sells electricity.",
+      "problem_statement": "Colombia has many areas with weak power grids, and companies need stable yet cost-effective power supply. Additionally, they want to transition to renewable energy but face high initial investment burdens.",
+      "solution": "Provides stable power through hybrid systems combining solar and battery storage, and lowers customers' initial investment burden through financial structuring. Offers one-stop service from project development to operations.",
+      "key_features": [
+        "Solar + BESS hybrid design",
+        "Project financing support",
+        "Turnkey construction and maintenance",
+        "Experience in ZNI (Non-Interconnected Zones) projects"
+      ],
+      "tech_stack_or_innovation": "Hybrid system based on solar panels and lithium-ion batteries. In-house engineering capability for optimal design. AI usage not confirmed.",
+      "target_customer": "Companies with high electricity demand in Colombia and investors in renewable energy projects, especially businesses in Non-Interconnected Zones (ZNI).",
+      "business_model": "Revenue from project development and EPC (engineering, procurement, construction), electricity sales (PPA), and asset management and maintenance services. Offers project equity investment opportunities to investors."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A US-based solar developer that has also entered the Colombian market, but SunColombia holds an advantage in local financing and ZNI experience."
+        },
+        {
+          "comparison": "A Pakistan-based solar + storage solutions provider. SunColombia is specialized in Colombia."
+        },
+        {
+          "comparison": "A Colombian solar EPC company. SunColombia differentiates itself through financial structuring."
+        }
+      ],
+      "key_differentiator": "Vertically integrated services from project development to financing, construction, and operations, along with extensive experience in Non-Interconnected Zones (ZNI).",
+      "moat": "Local network, relationships with major financial institutions like Bancolombia, and project performance track record built since 2012.",
+      "competitive_position_summary": "Positioned as a leading independent power producer in the Colombian hybrid solar market, and recently accelerated growth by securing capital through a Series B round."
+    },
+    "trending_reason": {
+      "summary": "Following a $9.8M Series B investment from Bancolombia and SEAF in October 2025, the company is expanding by recruiting for large-scale solar projects in the second half of 2026.",
+      "catalysts": [
+        "Colombian government's renewable energy expansion policy",
+        "Increasing electricity demand in Non-Interconnected Zones",
+        "Improved economics due to falling solar panel prices"
+      ],
+      "growth_metrics": "Employee count increased 3.9% year-over-year (128→133). Total cumulative investment reached $14.8M in 2025."
+    },
+    "funding": {
+      "total_raised_note": "Includes $5M debt financing in September 2025. Source: LinkedIn company profile.",
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "lead_investor": "Undisclosed"
+        },
+        {
+          "amount": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The Colombian solar market is growing at over 10% annually as of 2025. Significant demand for electrification in Non-Interconnected Zones.",
+      "market_trend": "The Colombian government targets 30% renewable energy share by 2030. Corporate power purchase agreements (PPAs) are on the rise.",
+      "growth_potential": "Current solar penetration in Colombia is low, leaving ample room for growth. Potential for expansion in Latin America.",
+      "risks": [
+        "Potential policy changes",
+        "Project financing risk",
+        "Intensifying competition",
+        "Currency fluctuation"
+      ],
+      "risk_mitigation": "Partnerships with local financial institutions, diversified project portfolio, and revenue stabilization through long-term PPA contracts."
+    },
+    "related_links": [
+      {
+        "title": "SunColombia Official Website"
+      },
+      {
+        "title": "SunColombia LinkedIn Profile"
+      }
+    ],
+    "editor_pick_comment": "At the forefront of Colombia's energy transition, but the ability to reliably deliver large-scale projects is key to sustained growth."
+  },
+  "sima-2026": {
+    "tagline": "An all-in-one farm management platform that centralizes all data from Latin American farms.",
+    "category": [
+      "AgTech"
+    ],
+    "headquarters": {
+      "country_ko": "Argentina"
+    },
+    "founders": [
+      {
+        "background": "Degree in agribusiness management; participated in multiple agricultural consulting projects before founding the company."
+      }
+    ],
+    "team_highlights": "Composed of 267 employees, featuring professional executives including CTO Pablo Etchanchu and CFO Facundo Gaglio.",
+    "product": {
+      "summary": "SIMA is a cloud-based agricultural management platform that digitally connects the entire farm operation from seed selection to harvest, providing real-time decision-making, monitoring, and analytics.",
+      "problem_statement": "Latin American farms operate on a large scale but rely on manual or Excel-based processes, leading to fragmented information, delayed decision-making, and frequent errors.",
+      "solution": "SIMA integrates all tasks—seeding, irrigation, pest control, harvesting—into a single platform and connects drone, satellite, and IoT sensor data for real-time farm status monitoring.",
+      "key_features": [
+        "Unified field records: Centralized storage of all farm operation history.",
+        "GIS mapping: Satellite and drone image-based field monitoring.",
+        "Prescription maps: Variable-rate fertilization and seeding prescriptions.",
+        "Real-time dashboard: Rainfall, soil moisture, and crop growth indicators.",
+        "ERP and accounting system integration: Eliminates double entry.",
+        "SIMA Boost: Digital transformation consulting package.",
+        "Savia AI: Data-driven recommendation engine (launching 2026)."
+      ],
+      "tech_stack_or_innovation": "Cloud-native architecture, machine learning-based crop modeling, satellite remote sensing, IoT sensor integration.",
+      "target_customer": "Large-scale commercial farms and agribusinesses in Latin America (Argentina, Brazil, Mexico, Paraguay, Uruguay, Bolivia, Colombia).",
+      "business_model": "Annual SaaS subscription (billed based on farm area and number of users); consulting services (SIMA Boost) billed separately."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Global No.1 digital agriculture platform but lacks localization for Latin America and is not specialized for large-scale farms."
+        },
+        {
+          "comparison": "Israel-based global service, but low penetration in South America and limited Spanish/Portuguese support."
+        },
+        {
+          "comparison": "North America-focused, lacks features tailored to Latin American field requirements (multilingual, complex sanitary and climate regulations)."
+        }
+      ],
+      "key_differentiator": "Specialized in the Latin American agricultural ecosystem: local languages (Spanish, Portuguese), local crop models (soybean, corn, wheat), integration with local regulations and accounting systems (SPED, AFIP), and on-site support through offline farm visits.",
+      "moat": "User network built across 7 countries (16,941 LinkedIn followers, 267 employees), ERP integration partnerships (e.g., Physis Informática), and proprietary crop model data based on field experience.",
+      "competitive_position_summary": "The largest agricultural management SaaS in Latin America, with a competitive edge over multinational rivals in localization, and currently accelerating growth with funds secured for expansion into Brazil and Mexico."
+    },
+    "trending_reason": {
+      "summary": "After raising a $2M Series A in October 2026, the company is gaining attention for its expansion into Brazil and Mexico and the launch of its AI engine 'Savia'.",
+      "catalysts": [
+        "2026-10-29: $2M Series A investment from Xperiment Ventures, Sancor Seguros Ventures, VX Ventures.",
+        "2026-10-20: Launch of digital transformation consulting 'SIMA Boost'.",
+        "2026-09-24: Announcement of AI engine 'Savia' – data-driven decision support.",
+        "2026-10-02: Announcement of ERP integration with Physis Informática (Brazil market specific)."
+      ],
+      "growth_metrics": "Employee count up 9% year-over-year (267), monthly growth rate 0.8%, operating in 7 countries.",
+      "media_mentions": [
+        {
+          "source": "LinkedIn (SIMA official page)"
+        },
+        {
+          "source": "LinkedIn (SIMA official page)"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Angel $115K (2015), Seed $350K (2017-10), Series A $2.0M (2022-01-01). The Angel amount is from official announcements; the additional $2M investment reported in October 2026 has not yet been officially confirmed.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "As of 2022-01-01. Additional $2M investment reported on 2026-10-29, pending official confirmation. This field reflects the latest confirmed round."
+      },
+      "funding_history": [
+        {
+          "lead_investor": "Undisclosed"
+        },
+        null,
+        {
+          "note": "As of 2022-01-01. Co-investment by Xperiment Ventures, Sancor Seguros Ventures, and VX Ventures."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Latin America's agricultural output is approximately $500B; the digital agriculture market is estimated at $2B as of 2026. SIMA currently serves over 1,000 farms across 7 countries.",
+      "market_trend": "Increasing crop productivity uncertainty due to climate change → growing demand for precision agriculture; expansion of government digital agriculture subsidies in Latin America; accelerated adoption of AI-based crop modeling.",
+      "growth_potential": "Full expansion into Brazil and Mexico could convert over 10% of all Latin American farms (approx. 100K farms); AI features offer potential for higher ARPU.",
+      "risks": [
+        "Counterattacks from strong local competitors in Brazil and Mexico (e.g., Stoller, Agrosmart).",
+        "High dependence on large farms; subscription cancellation risk during economic downturns.",
+        "Increased compliance costs for data privacy regulations (e.g., Brazil's LGPD)."
+      ],
+      "risk_mitigation": "Create lock-in effects through partnerships with local ERP and accounting firms; expand offline field support staff to minimize churn; ensure regulatory compliance via data anonymization and encryption."
+    },
+    "related_links": [
+      {
+        "title": "SIMA Official Website"
+      },
+      {
+        "title": "SIMA LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "This company dreams of becoming the 'operating system' for Latin American farms. What stands out is that it reads the dirt-stained notebooks of local farmers better than global big tech."
+  },
+  "bokra-2026": {
+    "tagline": "A digital investment platform that grows assets with Sharia-compliant investments",
+    "category": [
+      "Fintech",
+      "Islamic Finance",
+      "Digital Asset Management"
+    ],
+    "headquarters": {
+      "country_ko": "Egypt"
+    },
+    "founders": [
+      {
+        "role": "Founder & CEO",
+        "background": "Unconfirmed"
+      }
+    ],
+    "team_highlights": "The management team consists of Islamic finance and asset management experts, including Muatasem Osam (Ventures Managing Director) and Mohamed Farouk (Sukuk Managing Director).",
+    "product": {
+      "summary": "Bokra is a platform that digitally offers investment products (real assets, precious metals, sukuk) compliant with Islamic law (Sharia).",
+      "problem_statement": "In the Middle East and North Africa, access to Sharia-compliant investment products is difficult, and most do not allow small investments.",
+      "solution": "Through a mobile app, it enables Sharia-compliant investments with low minimum amounts (e.g., EGP 50 for real estate fund).",
+      "key_features": [
+        "Real Estate Fund (Al-Salem Bokra Fund)",
+        "Gold Investment (Al-Shakhmageya Gold)",
+        "Sukuk Bonds (Bokra Sukuk)",
+        "Short-term Money Market Fund (Daftar Al-Tawfeer)"
+      ],
+      "tech_stack_or_innovation": "Digital platform, operated under continuous supervision of an Islamic Sharia board.",
+      "target_customer": "Individual investors in the Middle East and North Africa, especially Muslims seeking Sharia compliance.",
+      "business_model": "Investment management fees and product sales fees."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Global Sharia-compliant robo-advisor. Bokra focuses on the African market and specializes in real assets such as real estate and gold."
+        },
+        {
+          "comparison": "UAE-based digital asset management platform but strong mainly in traditional investments. Bokra strictly adheres to Sharia regulations."
+        }
+      ],
+      "key_differentiator": "Sharia-compliant products based on real assets (real estate, gold) and the possibility of small investments.",
+      "moat": "License from the Financial Regulatory Authority (FRA) of Egypt, partnerships with local banks, and the ability to issue sukuk based on real assets.",
+      "competitive_position_summary": "It has established itself as a leader in the Middle East and Africa's Sharia-compliant digital investment market, and is expanding into Nigeria and other sub-Saharan African countries with recent funding."
+    },
+    "trending_reason": {
+      "summary": "It is gaining attention for attracting a $7.4M pre-Series A investment in December 2026 and announcing plans to enter Nigeria.",
+      "catalysts": [
+        "Growing demand for Sharia-compliant finance",
+        "Growth of the African mobile investment market",
+        "Launch of real asset funds through local partnerships"
+      ],
+      "growth_metrics": "105 employees (31.2% increase year-over-year)"
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global Islamic finance market approx. $4T (est.), SAM: Digital investment market in the Middle East and North Africa growing.",
+      "market_trend": "Digitalization of Islamic finance, increasing mobile internet usage in Africa.",
+      "growth_potential": "Expansion into sub-Saharan Africa, including Nigeria, can significantly expand the user base.",
+      "risks": [
+        "Regulatory risk (differences in Sharia finance regulations across countries)",
+        "Intensifying competition (global players like Wahed)",
+        "Currency volatility (Egyptian pound)"
+      ],
+      "risk_mitigation": "Local regulatory research before entering multiple countries, minimizing value fluctuations with real asset-based products."
+    },
+    "related_links": [
+      {
+        "title": "Bokra Official Website"
+      }
+    ],
+    "editor_pick_comment": "It will be interesting to see if this Islamic finance mobile platform becomes the first to expand from the Middle East into sub-Saharan Africa."
+  },
+  "acclaim-2026": {
+    "tagline": "A company building global payment infrastructure for insurers",
+    "category": [
+      "Insurer Payments",
+      "Claims Payouts",
+      "Premium Collection"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Background in insurance and fintech",
+        "notable_achievement": "Co-founded Acclaim"
+      },
+      {
+        "background": "Background in insurance and fintech",
+        "notable_achievement": "Co-founded Acclaim"
+      }
+    ],
+    "team_highlights": "Manny Socorro (VP of Global Sales & Partnerships), Jenny Morris (Head of Marketing), etc.",
+    "product": {
+      "summary": "Acclaim provides a global insurance payment infrastructure that consolidates premium collection, claims payouts, commission settlements, and fund reconciliation into a single platform for insurers, MGAs, and TPAs.",
+      "problem_statement": "Insurers have to manage various money flows—premiums, claims, commissions, etc.—through different banks, payment services, and internal systems, resulting in significant manpower for settlement and reconciliation.",
+      "solution": "All insurance-related payments are processed on a single platform, supporting over 200 countries and more than 110 payment methods, enabling real-time tracking and easy reconciliation.",
+      "key_features": [
+        "Unified payment platform (premium, claims, commissions, fund reconciliation)",
+        "Supports 200+ countries, 110+ payment methods",
+        "Automated reconciliation and dashboard",
+        "USDC stablecoin support"
+      ],
+      "tech_stack_or_innovation": "Cloud-based global payment network, easy integration with existing core systems via API.",
+      "target_customer": "Insurers, MGAs, and TPAs, including international health insurance, travel insurance, and IPMI.",
+      "business_model": "Platform subscription fees and transaction fees."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Advance specializes in insurance fund modernization focused on MGAs/wholesalers. Acclaim targets a broader range (carriers, TPAs, etc.)."
+        },
+        {
+          "comparison": "TailFin focuses on corporate payment automation; Acclaim has stronger insurance specialization."
+        },
+        {
+          "comparison": "Handle focuses on AI-based back-office (quotes, payment verification); Acclaim covers overall payment infrastructure."
+        },
+        {
+          "comparison": "Backpack focuses on check elimination and simplifying manual payments; Acclaim's strength is global multi-currency support."
+        }
+      ],
+      "key_differentiator": "Insurance industry specialization, support for 200+ countries, various payment methods including USDC stablecoin, easy API-based integration.",
+      "moat": "Comprehensive coverage of the entire insurance payment process, global network effects, early customer acquisition.",
+      "competitive_position_summary": "Early stage in the insurance payment infrastructure market but growing rapidly with strong investors and global coverage."
+    },
+    "trending_reason": {
+      "summary": "In December 2026, announced $7.4M seed investment led by 645 Ventures; accelerated growth with real customer cases such as BMI Companies.",
+      "catalysts": [
+        "Seed funding announced (2026-12-16~18)",
+        "Partnership with BMI Companies reduced claims payout time by 48 hours",
+        "USDC stablecoin support announced (2026-11-19)"
+      ],
+      "growth_metrics": "11 employees, 1,275 LinkedIn followers, 450% YoY growth."
+    },
+    "funding": {
+      "valuation_estimate": "$30M (est.)",
+      "latest_round": {
+        "note": "Based on press release, specific round name is estimated as Seed."
+      },
+      "funding_history": [
+        {
+          "note": "Based on press release"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global insurance payment market is estimated to be hundreds of billions of dollars. Acclaim targets a SOM of hundreds of millions of dollars in specialized areas such as international health/travel insurance.",
+      "market_trend": "Accelerating digital transformation of insurers, increasing demand for payment automation and global expansion, growing adoption of new technologies like stablecoins.",
+      "growth_potential": "With funding, product expansion and customer acquisition can drive rapid growth. Expanding partnerships is key.",
+      "risks": [
+        "Integration complexity with legacy insurance payment systems (SAP, Oracle)",
+        "Regulatory risk (country-specific payment regulations)",
+        "Intensifying competition (Backpack, Advance, etc.)"
+      ],
+      "risk_mitigation": "API-based design minimizes integration burden, dedicated team for global regulatory compliance, maintain competitive edge with differentiated insurance-specific features."
+    },
+    "editor_pick_comment": "Insurers have long delayed investing in payment infrastructure, and Acclaim has precisely targeted that gap."
+  },
+  "lingxi-photonics-2026": {
+    "tagline": "A startup making optical interconnect chips for AI data centers",
+    "category": [
+      "Semiconductor",
+      "Optical Interconnect"
+    ],
+    "headquarters": {
+      "country_ko": "China"
+    },
+    "team_highlights": "Undisclosed",
+    "product": {
+      "summary": "Lingxi Photonics designs and develops silicon photonics-based optical interconnect chips that solve the communication bottleneck between GPUs in AI data centers. Using a Co-Packaged Optics (CPO) approach, it dramatically increases bandwidth and lowers power consumption compared to traditional electrical connections.",
+      "problem_statement": "As AI training and inference clusters scale to tens of thousands of GPUs, electrical interconnects hit limits in bandwidth and power efficiency. The 'memory wall' phenomenon, where data movement speed cannot keep up with compute performance improvements, is worsening.",
+      "solution": "By integrating optical engines inside the chip package with CPO technology and high-density silicon photonics chips, it optically replaces data transmission between GPUs and memory. This achieves bandwidth of hundreds of Gbps and reduces power consumption by over 60% compared to traditional methods.",
+      "key_features": [
+        "Silicon photonics-based ultra-high-speed optical I/O chipset",
+        "Co-Packaged Optics (CPO) architecture",
+        "Direct optical connection between GPU and memory",
+        "Over 3x bandwidth compared to traditional electrical interconnects"
+      ],
+      "tech_stack_or_innovation": "A CPO solution combining silicon photonics with advanced packaging (2.5D/3D) technology. It features self-developed high-speed optical modulators and photodetectors optimized for mass production.",
+      "target_customer": "Hyperscale data centers, AI cloud service providers, GPU chip manufacturers",
+      "business_model": "A B2B model selling self-designed optical interconnect chips and modules directly to data center equipment vendors or entering joint development agreements with large customers"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A large US-based competitor that raised $866.5M through Series C. Its product range is broader (NPO, CPO, pluggable modules) and has a capital advantage."
+        },
+        {
+          "comparison": "A Chinese peer that raised a total of RMB 1.5B (approx. $210M) at Series A stage. Its technology direction is similar to Lingxi's, but its customer base may differ."
+        },
+        {
+          "comparison": "A UK-based all-optical switch startup. It specializes in all-optical switching, offering a different layer of solution than CPO chips."
+        }
+      ],
+      "key_differentiator": "High integration of silicon photonics chips optimized for CPO and self-designed optical device IP. It aligns with China's AI semiconductor self-sufficiency trend with a local supply chain.",
+      "moat": "Core optical device and packaging patent portfolio, early joint development experience with domestic and international data center customers, network of strategic investors such as Zhongguancun (Zhongke Chuangxing)",
+      "competitive_position_summary": "It is forming a leading position in China's optical interconnect market alongside Lightlink and is likely to benefit from the government-led semiconductor self-reliance policy. Its funding scale is smaller than global competitor Lumilens, but it has an advantage in local market access."
+    },
+    "trending_reason": {
+      "catalysts": [
+        "The number of GPUs in AI clusters exceeding 100K reaches the limits of electrical connections",
+        "China's government semiconductor self-sufficiency policy boosts investment in domestic optical chip startups",
+        "Funding timed with the full emergence of the global CPO market in Q4 2026"
+      ],
+      "summary": "Amid surging demand for optical interconnects driven by AI infrastructure expansion, China's Lingxi Photonics has drawn attention after raising back-to-back rounds in November and December 2026 from strategic investors including Zhongguancun."
+    },
+    "funding": {
+      "total_raised": "Approx. 500M RMB (est.)",
+      "total_raised_note": "Total of multiple consecutive rounds worth several hundred million RMB. The exact amount is undisclosed; reflects media estimates.",
+      "valuation_estimate": "$200M (est.)",
+      "latest_round": {
+        "amount": "Approx. 300M RMB (est.)",
+        "note": "May include an additional round in December 2026. Unconfirmed."
+      },
+      "funding_history": [
+        {
+          "amount": "Approx. 200M RMB (est.)",
+          "note": "Raised before Series B; exact timing undisclosed.",
+          "lead_investor": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global data center optical interconnect market is expected to grow to over $15B by 2027 (sources: Yole, LightCounting). China's AI data center optical chip TAM is estimated at approx. $3B in 2026.",
+      "market_trend": "CPO technology, which replaces electrical I/O with optical I/O in AI semiconductor packaging, enters full commercialization between 2026 and 2028. China is projected to account for over 40% of global CPO production.",
+      "growth_potential": "With AI cluster expansion and low customer switching costs, demand is expected to surge. Lingxi, as a top-2 competitor in China, can secure market share quickly.",
+      "risks": [
+        "Insufficient capital compared to global competitors like Lumilens",
+        "Disruption in equipment and materials procurement due to US-China semiconductor export controls",
+        "Time needed to stabilize production yield of CPO technology"
+      ],
+      "risk_mitigation": "Diversify supply chain risk by partnering with domestic foundries and packaging companies, leverage Chinese government R&D subsidies, and build a patent-based technology barrier"
+    },
+    "related_links": [
+      {
+        "title": "AI Funding Watch - Lingxi Photonics search results"
+      }
+    ],
+    "editor_pick_comment": "This deal shows why optical interconnect startups are gaining attention amid China's AI semiconductor self-sufficiency trend."
+  },
+  "buildkite-2026": {
+    "tagline": "A developer tool platform optimized for CI/CD in the AI era",
+    "category": [
+      null,
+      "Developer Tools",
+      "AI Infrastructure"
+    ],
+    "headquarters": {
+      "country_ko": "Australia"
+    },
+    "founders": [
+      {
+        "role": "Founder",
+        "background": "Software engineer, former developer. Previously developed a CI tool called Buildbox.",
+        "notable_achievement": "Founded Buildkite, building a fast and scalable CI/CD platform"
+      }
+    ],
+    "team_highlights": "164-person globally distributed team, with dedicated AI workload engineers",
+    "product": {
+      "summary": "A CI/CD platform that helps development teams quickly integrate and deploy code. With an agent-based architecture, users can install agents on their own infrastructure or use first-party hosted runners. It offers features optimized for modern AI workloads, including AI model training and MCP server integration.",
+      "problem_statement": "Traditional CI/CD platforms are inefficient for agent-based workloads, with long build times and high costs. They struggle to handle frequent retries and large-scale parallel tasks, especially in AI development environments.",
+      "solution": "Provides a lightweight, scalable CI/CD pipeline so agents can quickly validate and iterate on code. Reduces costs with per-second billing, and offers automatic flaky test isolation and AI-powered failure analysis.",
+      "key_features": [
+        "Agent-based CI/CD pipeline (self-hosted or first-party runners)",
+        "Per-second billing (no minimum per-minute charges)",
+        "MCP server integration enables AI agents to analyze build failures and retry",
+        "Can run iOS GitHub Actions workflows without migration",
+        "Bazel build support for large-scale project optimization",
+        "Automatic flaky test isolation"
+      ],
+      "tech_stack_or_innovation": "Hybrid agent model (self-hosted + cloud-hosted), Golang-based agents, high-performance streaming architecture",
+      "target_customer": "Companies running AI/ML workloads, large engineering teams (Netflix, Spotify, Airbnb, Uber, Shopify, OpenAI, Anthropic, etc.)",
+      "business_model": "Usage-based pricing (per-hour for hosted runners), enterprise subscriptions"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Buildkite offers a hybrid model with agents on your own infrastructure, whereas CircleCI is more cloud-native."
+        },
+        {
+          "comparison": "GitHub Actions has excellent ecosystem integration, but Buildkite is faster and more cost-effective for large-scale AI workloads."
+        },
+        {
+          "comparison": "RWX offers CI/CD specialized for agent development cycles, but Buildkite has a longer history and larger customer base."
+        },
+        {
+          "comparison": "Namespace focuses on GitHub Actions runner optimization, but Buildkite provides more comprehensive CI/CD orchestration."
+        }
+      ],
+      "key_differentiator": "Flexible architecture supporting both self-hosted agents and cloud-hosted runners, cost efficiency with per-second billing, and AI/ML workload-specific features like MCP server and flaky test isolation.",
+      "moat": "Deep customer loyalty (used by cutting-edge AI companies like OpenAI, Anthropic), high switching costs due to agent-based architecture, and proactive optimization for AI workloads.",
+      "competitive_position_summary": "A CI/CD platform preferred by AI companies and large engineering teams, recognized as faster and more flexible than CircleCI or GitHub Actions."
+    },
+    "trending_reason": {
+      "summary": "The MCP server v1.28.0 update in October 2026 and the announcement of Netflix and Spotify as reference customers in November 2026 drew attention. Additionally, a $21M convertible note investment in December 2026 highlighted the company's growth amid increasing AI infrastructure demand.",
+      "catalysts": [
+        "October 2026: MCP server v1.28.0 released, enabling AI agents to directly control CI/CD",
+        "November 2026: Announced major customers including Netflix and Spotify",
+        "December 2026: Raised $21M in convertible note investment",
+        "Surge in AI development demand driving CI/CD market growth"
+      ],
+      "growth_metrics": "Annual revenue $30.4M, 164 employees (17.1% YoY increase), 4.5% monthly growth"
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "lead_investor": "Undisclosed"
+        },
+        null,
+        null,
+        {
+          "lead_investor": "Undisclosed"
+        },
+        {
+          "lead_investor": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global CI/CD market approx. $5B in 2026 (est.)",
+      "market_trend": "Explosive CI/CD demand from increasing AI/ML workloads, growing importance of CI/CD tools as agent-based development cycles expand",
+      "growth_potential": "With AI companies as the primary customer base, direct benefits are expected from expanding AI investment.",
+      "risks": [
+        "Presence of strong competitors like GitHub Actions, CircleCI",
+        "Potential customer churn due to self-hosted model",
+        "Growth slowdown if AI market overheats"
+      ],
+      "risk_mitigation": "Differentiation through AI workload-specific features, lock-in effect from large customers, ecosystem expansion through ongoing M&A"
+    },
+    "related_links": [
+      {
+        "title": "Buildkite Official Site"
+      }
+    ],
+    "editor_pick_comment": "A company that has precisely captured the trend of CI/CD evolving beyond simple build and deploy into a hub for agent-human collaboration in the AI era. Despite being a late-stage investment round, it has strong potential to establish itself as a direct core infrastructure rather than an indirect beneficiary of the AI infrastructure boom."
+  },
+  "sibill-2026": {
+    "tagline": "AI accounting and finance automation platform for SMEs and accountants",
+    "category": [
+      null,
+      "Accounting automation",
+      "Financial management"
+    ],
+    "headquarters": {
+      "country_ko": "Italy"
+    },
+    "team_highlights": "All three co-founders have tech/accounting backgrounds. Professional management team including CTO Luca Corti, CMO Samuele Tramontano. As of 2026, 164 employees (70.8% increase YoY).",
+    "product": {
+      "summary": "Sibill is an all-in-one AI-powered finance and accounting management platform for SMEs and accounting firms. It automates invoicing, payments and collections, cash flow, VAT reporting, self-invoice issuance, and other accounting processes. Launched in late 2025, the AI agent 'Perla' allows users to query real-time financial data through natural language questions. In November 2026, it launched 'Sibill per Commercialisti', a product for accountants, providing a workflow where AI suggests journal entries and experts verify and approve them.",
+      "problem_statement": "Italian SMEs and accounting firms had to manually process tax returns, invoices, and payroll statements in various formats. In particular, the obligation to issue self-invoices monthly for foreign cloud services (GCP, AWS, etc.) was a heavy burden. Accountants had to manually enter documents in different formats for each client, leading to errors and significant time waste.",
+      "solution": "Sibill uses AI to automatically recognize, classify, and journalize invoices, receipts, and payroll statements, and tracks expenses in real time through integrated business accounts and cards. The Perla AI agent enables immediate understanding of financial status through natural language Q&A. 'Sibill per Commercialisti' provides a semi-automated workflow where accountants verify and approve AI-suggested journal entries.",
+      "key_features": [
+        "AI automatic invoice recognition, classification, and journalization",
+        "Integrated business accounts and cards (real-time expense tracking)",
+        "Automatic cash flow and VAT management",
+        "AI agent 'Perla' natural language Q&A",
+        "Bulk self-invoice issuance (for foreign cloud, ad spend, etc.)",
+        "AI automatic journalization of payroll statements",
+        "Semi-automated verification and approval workflow for accountants"
+      ],
+      "tech_stack_or_innovation": "AI OCR and natural language processing (NLP) for automatic recognition and classification of documents in various formats. The Perla agent accesses financial data through a conversational interface. Trust is ensured through a 'human-in-the-loop' approach where AI suggests journal entries and humans verify them.",
+      "target_customer": "Italian SMEs and accounting firms (commercialisti)",
+      "business_model": "SaaS subscription-based. Free basic features (?) to paid plans. Also appears to generate revenue from business account/card fees. Exact pricing not disclosed."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "UK-based AI accounting operating system that automates core accounting workflows such as month-end close, VAT reporting, and consolidated financial statements. Like Sibill, AI suggests entries and accountants verify/approve. Sumary focuses on large enterprises and accounting firms, while Sibill targets both SMEs and accounting firms."
+        },
+        {
+          "comparison": "Spain-based European fintech specializing in treasury management for mid-to-large enterprises. Sibill is closer to SMEs and covers a broader scope including invoicing, accounting, VAT beyond treasury management."
+        },
+        {
+          "comparison": "Germany-based all-in-one spend management platform. Provides corporate cards, invoice management, and expense reporting. Sibill adds deeper accounting capabilities such as accounting automation and VAT management."
+        },
+        {
+          "comparison": "AI platform for commercial and tax professionals. Research, analysis, and document automation. More focused on tax advisors. Sibill targets both SMEs and accountants."
+        },
+        {
+          "comparison": "Native AI accounts receivable/payable automation platform. Connects with ERP. Sibill offers broader finance and accounting functions."
+        },
+        {
+          "comparison": "Accounting process automation software, invoice processing, bank reconciliation. Sibill is more comprehensive, with AI agent, VAT, treasury management, etc."
+        },
+        {
+          "comparison": "Free accounting program for freelancers and sole proprietors. Integrates with AI agents (Claude, ChatGPT). Sibill is a more professional paid SaaS targeting SMEs and accountants."
+        }
+      ],
+      "key_differentiator": "AI self-invoice processing and VAT management specialized for Italian local tax and accounting regulations. Real-time financial Q&A via the 'Perla' natural language AI agent. Two-sided market strategy targeting both professionals and SMEs with the accountant-specific product ('Sibill per Commercialisti').",
+      "moat": "Domain expertise and regulatory compliance specialized for the Italian SME and accountant market (especially self-invoice, VAT reporting). Accumulated training data for AI-based document processing models. Network effects secured through 2,700+ enterprise customers and a team of 164.",
+      "competitive_position_summary": "Leader in the AI accounting automation market for Italian SMEs and accountants, having proven financial strength with 2,700+ customers and a €25.6M Series B investment. Compared to European peers (Sumary, Embat, Moss), strengths include local tax specialization and a two-sided market strategy. However, overseas expansion is still in early stages, with high dependence on the Italian market."
+    },
+    "trending_reason": {
+      "summary": "On December 17, 2026, Sibill announced a €25.6M (approx. KRW 37B) Series B funding round, alongside the launch of the AI agent 'Perla' and the accountant-specific product, drawing attention for aggressive product expansion. Amid the rapid spread of AI-based accounting automation in the Italian SME and accountant market, Sibill is growing with its differentiation of local regulatory specialization.",
+      "catalysts": [
+        "2026-12-17: €25.6M Series B funding (led by Creandum, Keen Venture Partners)",
+        "2026-12-09: Over 600 users and more than 12,000 queries logged within two months of launching Perla, its AI agent",
+        "2026-11-25: Launch of accountant-specific product 'Sibill per Commercialisti' (AI journal entry suggestion and verification workflow)",
+        "Increased demand due to Italy's self-invoice mandatory regulation (for foreign cloud, ad spend, etc.)",
+        "Accelerating digital transformation of European SMEs"
+      ],
+      "media_mentions": [
+        {
+          "source": "LinkedIn (Sibill official)"
+        },
+        {
+          "source": "LinkedIn (Sibill official)"
+        },
+        {
+          "source": "LinkedIn (Sibill official)"
+        }
+      ],
+      "growth_metrics": "Annual revenue of $5M as of 2026 (approx. KRW 6.5B). Headcount of 164, up 70.8% year over year (+68). More than 2,700 corporate customers. Over 600 users and more than 12,000 messages processed within two months of launching the Perla AI agent."
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed (est. €100M–150M)",
+      "latest_round": {
+        "note": "Announced December 17, 2026. Co-led by Creandum and Keen Venture Partners."
+      },
+      "funding_history": [
+        {
+          "note": "June 3, 2024, led by Exor Ventures and Keen Venture Partners"
+        },
+        {
+          "note": "July 26, 2025, led by Creandum and Keen Venture Partners"
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "January 24, 2022, investment from Banana Capital"
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "July 1, 2022, Endeavor"
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "January 1, 2026, Endeavor"
+        }
+      ],
+      "total_raised_note": "€25.6M Series B (2026-12) + €6.8M Seed (2024-06) + €14.1M Series A (2025-07) = €46.5M in total (approx. KRW 68B). Some reports list only the combined Series A and B total of €18.7M+. This figure aggregates all publicly disclosed rounds."
+    },
+    "market_outlook": {
+      "market_trend": "AI-based accounting automation is rapidly spreading across Europe. Italy, in particular, has high demand for AI solutions due to the self-invoice mandatory regulation. Accelerating digital transformation of SMEs and shortage of accounting talent are also growth drivers.",
+      "growth_potential": "Secured 2,700+ customers in the Italian market; Series B investment enables product advancement and European expansion. Employee growth rate of over 70% indicates strong growth. However, expansion outside Italy is still in early stages.",
+      "risks": [
+        "High dependence on Italian market; growth limited if overseas expansion is slow",
+        "Reliability issues of AI-based accounting (error potential, regulatory risks)",
+        "Intense competition from European rivals such as Sumary, Embat, Moss",
+        "Increased subscription burden for SME customers in case of macroeconomic downturn"
+      ],
+      "risk_mitigation": "Indirect customer acquisition through expert channels with accountant-specific product. Trust enhanced via AI's 'human-in-the-loop' approach. Financial backing from top-tier VCs like Creandum and Keen Venture Partners. Offices opened in key countries outside Italy (Netherlands, Spain, US).",
+      "tam_sam_som": "TAM: Global accounting software market of approx. $20B in 2026 (Grand View Research est.). SAM: European SME accounting automation market (approx. $3–5B). SOM: Italian SME and accountant market (approx. $0.5–1B)."
+    },
+    "related_links": [
+      {
+        "title": "Sibill official website"
+      }
+    ],
+    "editor_pick_comment": "The fact that it solved the self-invoice mandatory regulation, a 'killer use case' for Italian SME digital transformation, with AI explains its market dominance in the local market. The first steps of European expansion are noteworthy."
+  },
+  "agentshop-2026": {
+    "tagline": "Agent Commerce OS that handles sales, support, and marketing directly via AI",
+    "headquarters": {
+      "country_ko": "Brazil"
+    },
+    "product": {
+      "summary": "An all-in-one AI agent platform for retailers. It connects with catalog, inventory, ERP, payment, logistics, and customer support systems to automatically handle product recommendations, consultations, orders, exchanges, and tracking via WhatsApp, web chat, Instagram DM, and more.",
+      "problem_statement": "Traditional e-commerce forces customers to browse websites and navigate multiple systems for orders and inquiries, resulting in low conversion rates and a fragmented customer experience.",
+      "solution": "Agent.Shop enables a single AI agent to perform all three tasks: Sales, Support, and Marketing. From customer conversations, it completes cart creation, coupon application, shipment tracking, and exchange processing, escalating only when human intervention is needed by passing the full context.",
+      "key_features": [
+        "Agent Builder: Set brand personality, tone, and knowledge base",
+        "100+ Skills: Cart, checkout, exchange, tracking, refund, product inquiries",
+        "Multi-channel: WhatsApp, web chat, Instagram DM, iMessage, RCS",
+        "ERP/logistics/CRM/helpdesk integration",
+        "Real-time funnel, conversion rate, and ROAS dashboard"
+      ],
+      "tech_stack_or_innovation": "Proprietary commerce-specific AI engine: Custom modules that handle product search, cart assembly, coupon application, shipping cost calculation, and order closure within conversations.",
+      "target_customer": "Mid-to-large retail enterprises (Brazil and abroad); already secured 50+ enterprise customers",
+      "business_model": "SaaS subscription (Agent Web Studio usage fee) + transaction fees (est.)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Sinatra focuses on monitoring the post-click funnel for retail with its AI Commerce Brain. Agent.Shop is more comprehensive, combining conversational sales, support, and marketing into one."
+        },
+        {
+          "comparison": "Loopia specializes in automating Brazilian SAC (customer service). Agent.Shop covers a broader scope by including sales functions and is pursuing global expansion."
+        },
+        {
+          "comparison": "Spangle focuses on customer acquisition and sales via AI channels. Agent.Shop offers more customizable configurations with its own agent builder and 100+ skills."
+        }
+      ],
+      "key_differentiator": "A single AI agent performs all three roles—sales, support, and marketing—and, crucially, completes core commerce functions like cart, checkout, exchange, and tracking within conversations.",
+      "moat": "Proprietary commerce-specific AI engine, deep integration experience with backend systems (ERP, logistics, payment), and a reference base of 50+ enterprise customers.",
+      "competitive_position_summary": "Positioned as the leading AI commerce OS in the Brazilian market, now driving global expansion based on the achievement of generating 16% of 2026 Black Friday sales through the agent channel."
+    },
+    "trending_reason": {
+      "summary": "During 2026 Black Friday, revenue via AI agents grew 3.9x year-over-year, proving the real profitability of 'agentic commerce.' McKinsey projects agentic commerce to reach $3–5 trillion globally by 2030.",
+      "catalysts": [
+        "December 2026: Completed a R$12M (approx. $2.16M) seed round led by Caravela Capital",
+        "Secured 50+ enterprise customers in Brazil with zero logo churn",
+        "Black Friday 2026 results: 16% of sales via agent channel, 3.1x increase in average order value",
+        "First international customer marks the start of globalization"
+      ],
+      "growth_metrics": "50+ enterprise customers, 3.9x agent channel revenue on Black Friday, 90% of conversations closed without human intervention, 40% of conversations occurred outside business hours"
+    },
+    "funding": {
+      "total_raised_note": "R$12M (approx. $2.16M) seed round. Including a $1M seed round in November 2025, total over $2M (est.).",
+      "valuation_estimate": "$80M (est.)",
+      "latest_round": {
+        "note": "R$12M, lead: Caravela Capital, with participation from MSW Capital (through BB Ventures 2)"
+      },
+      "funding_history": [
+        {
+          "note": "USD 1M, with participation from Caravela Capital, MAYA CAPITAL, and Mira Capital"
+        },
+        {
+          "note": "R$12M, led by Caravela Capital, with participation from MSW Capital (through BB Ventures 2)"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: global retail market $30T; SAM: AI-based agent commerce $3–5T (McKinsey 2030 forecast); SOM: Brazilian and Latin American retail AI agent market hundreds of millions of dollars (est.)",
+      "market_trend": "McKinsey predicts agentic commerce will account for 30% of global retail by 2030. Conversational AI and agent-based purchasing experiences are rapidly spreading.",
+      "growth_potential": "Proven 3.9x revenue growth in Black Friday 2026; early internationalization with first overseas customer. Zero logo churn across 50 enterprise customers suggests strong product-market fit.",
+      "risks": [
+        "Potential launch of similar AI commerce features by big tech companies (Meta, Google)",
+        "Localization challenges and increased competition when expanding beyond Brazil",
+        "Customer data privacy and regulatory risks for AI agents"
+      ],
+      "risk_mitigation": "Maintains technical differentiation through proprietary commerce-specific AI engine and 100+ skills. Secures distribution channels via local partnerships (e.g., BB Ventures). Strengthening data security and compliance expertise (est.)."
+    },
+    "related_links": [
+      {
+        "title": "Agent.Shop official website"
+      },
+      {
+        "title": "Agent.Shop LinkedIn page"
+      }
+    ],
+    "editor_pick_comment": "The Black Friday data showing that agents directly generated 16% of sales, going beyond simple consultations, demonstrates that 'agentic commerce' has moved past the experimental stage."
+  },
+  "baku-2026": {
+    "tagline": "A company building an AI agent that automates requirement definition for SI vendors.",
+    "category": [
+      "AI Agent",
+      "Software Development Automation"
+    ],
+    "headquarters": {
+      "country_ko": "Japan"
+    },
+    "founders": [
+      {
+        "role": "President and CEO"
+      }
+    ],
+    "product": {
+      "summary": "BAKU uses an AI agent called Cobak to automate the upstream processes of system development (requirements definition, design, and maintenance), boosting productivity for SIers and package vendors.",
+      "problem_statement": "In system development projects, heavy reliance on manual work in the requirement definition and design phases frequently leads to errors and schedule delays.",
+      "solution": "AI analyzes, organizes, and validates requirements, and automatically generates maintenance documents, achieving 'zero rework'.",
+      "key_features": [
+        "Automated requirement definition",
+        "AI-generated and reviewed design documents",
+        "Automatic updates to maintenance documents",
+        "Traceability across the entire system development process"
+      ],
+      "tech_stack_or_innovation": "A proprietary AI engine structures unstructured documents from upstream processes and tracks changes.",
+      "target_customer": "Japanese SIers (System Integrators), package software vendors, and internal IT organizations.",
+      "business_model": "AI agent license SaaS, billed per project or per user."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "SolvifAI is similar in automating the entire upstream process, but Cobak focuses on including the maintenance phase."
+        },
+        {
+          "comparison": "AIONA specializes in design and development review, whereas Cobak has strengths in generating and refining the requirement definition itself."
+        },
+        {
+          "comparison": "atsumell pursues development efficiency through AI workers, but Cobak focuses on SIer-specific requirement definitions."
+        },
+        {
+          "comparison": "mutex aims for system development automation using AI, but Cobak specializes in upstream processes."
+        },
+        {
+          "comparison": "VALANCE offers an AI-native work OS, while Cobak provides functionality limited to system development."
+        }
+      ],
+      "key_differentiator": "It covers the entire process from requirement definition to maintenance with a single AI agent, advocating 'zero rework'.",
+      "moat": "Data and know-how optimized for the unique workflows and documentation systems of the Japanese SIer industry.",
+      "competitive_position_summary": "One of several AI startups in Japan aiming to automate upstream system development processes, differentiated by including the maintenance phase."
+    },
+    "trending_reason": {
+      "summary": "Raising ¥100M in pre-Series A and launching Cobak, it is gaining attention as a solution to Japan's IT industry labor shortage and productivity crisis.",
+      "catalysts": [
+        "Accelerating developer shortage in Japan's SIer industry",
+        "Growing demand for upstream process automation using generative AI",
+        "New investment of ¥100M"
+      ]
+    },
+    "funding": {
+      "total_raised": "approx. ¥100M",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "approx. ¥100M",
+        "note": "Funding in December 2026"
+      },
+      "funding_history": [
+        {
+          "amount": "approx. ¥100M"
+        }
+      ]
+    },
+    "market_outlook": {
+      "market_trend": "In the Japanese IT services market, automation solutions are rapidly expanding due to increasing digital transformation (DX) demand and a developer shortage.",
+      "growth_potential": "Targeting chronic productivity issues in the SI industry, it has high adoption potential in Japan and is also expandable overseas.",
+      "risks": [
+        "Possibility of large SIers developing their own AI solutions",
+        "Limitation to global expansion due to Japan market specialization",
+        "Integration complexity with clients' legacy systems"
+      ],
+      "risk_mitigation": "Building references through collaboration with SIers and a strategy to increase switching costs with specialized data."
+    },
+    "related_links": [
+      {
+        "title": "BAKU official website"
+      },
+      {
+        "title": "BAKU LinkedIn page"
+      }
+    ],
+    "editor_pick_comment": "The strategy of deeply penetrating the Japanese SI industry is promising, but differentiation from global competitors will be key."
+  },
+  "tallyplus-2026": {
+    "tagline": "AI-based research and document automation platform for accounting and tax firms",
+    "category": [
+      null,
+      "Accounting & Tax Automation"
+    ],
+    "headquarters": {
+      "country_ko": "UK"
+    },
+    "founders": [
+      {
+        "background": "Background in accounting and tax technology; previously founded an AI-based legal document startup.",
+        "notable_achievement": "Led the establishment of a partnership with ICAEW (Institute of Chartered Accountants in England and Wales)"
+      },
+      {
+        "background": "Engineer in machine learning and natural language processing; gained experience at a large AI research lab.",
+        "notable_achievement": "Designed a custom search pipeline covering trusted primary sources from 35 jurisdictions"
+      }
+    ],
+    "team_highlights": "Team of 10 (150% growth since founding in 2025)",
+    "product": {
+      "summary": "TallyPlus (formerly Revax) is an AI-based research and document drafting platform for accounting and tax firms. It provides answers citing trusted sources such as ICAEW in response to user queries, and supports planning and reviewing documents within a single structured grid.",
+      "problem_statement": "Accounting and tax firms spend enormous time researching complex tax issues and drafting client reports. Existing search tools make it difficult to get accurate answers because legal and accounting databases are vast and unstructured, and tracking cited sources is cumbersome.",
+      "solution": "TallyPlus provides AI specialized in tax and accounting knowledge bases through a custom search pipeline. When users ask questions in natural language, it generates accurate answers citing trusted primary sources along with draft documents for client delivery. All tasks are planned, created, and reviewed in a single grid view, greatly improving productivity.",
+      "key_features": [
+        "AI-based tax and accounting research via natural language queries",
+        "Citation of trusted sources (ICAEW technical content, official materials from 35 jurisdictions)",
+        "Automatic generation of client report drafts",
+        "Structured grid interface for document planning, review, and management"
+      ],
+      "tech_stack_or_innovation": "Built a custom retrieval pipeline covering recognized primary tax and accounting sources from 35 jurisdictions, ensuring accuracy and transparency.",
+      "target_customer": "UK and global accounting and tax firms, practicing accountants, tax offices",
+      "business_model": "SaaS-based subscription pricing. User-based or enterprise custom pricing depending on firm size."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Similar in using AI for tax research, but Blue J specializes in legal and tax prediction while TallyPlus emphasizes document drafting and the overall review process."
+        },
+        {
+          "comparison": "Specialized in contract analysis, differentiating from TallyPlus's tax research scope."
+        },
+        {
+          "comparison": "Large database-based research tool that is adding AI features but does not provide TallyPlus's document drafting and integrated review environment."
+        }
+      ],
+      "key_differentiator": "Through an exclusive partnership with ICAEW, provides trusted AI including official tax and accounting materials from 35 jurisdictions, and integrates research, document creation, and review into one platform.",
+      "moat": "Exclusive supplier status as ICAEW's official AI platform, and the technical barrier of linking a vast trusted source database with a custom search pipeline.",
+      "competitive_position_summary": "Early stage but has secured market access and trust through an official partnership with Europe's largest accounting association (ICAEW). With global expansion (US/Europe) underway, it has high potential to build competitiveness in the global research market."
+    },
+    "trending_reason": {
+      "summary": "The accounting and tax field has been slow to adopt AI due to regulation and complexity, but recent advances in generative AI have enabled large-scale automation. TallyPlus, as ICAEW's official AI partner, co-launched 'ICAEW AI', opening the trust-based AI research market.",
+      "catalysts": [
+        "Launch of ICAEW AI platform through partnership with ICAEW (beta program started)",
+        "Adoption by Unity Advisory, backed by Warburg Pincus",
+        "Raised a Seed round of $4.5M (approx. KRW 5.9B) in November 2026, led by Outward VC"
+      ],
+      "growth_metrics": "Team grew to 10 since founding in 2025 (YoY +150%). Secured top-tier firm clients such as Alvarez & Marsal, Cooper Parry.",
+      "media_mentions": [
+        {
+          "source": "LinkedIn (ICAEW AI official announcement)"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Included in the Seed round of $4.5M in November 2026. Previous seed is undisclosed.",
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "note": "Source: LinkedIn official announcement, ITR report"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global accounting and tax research and consulting market is estimated at approx. $200B. TallyPlus's direct target market (SAM) is around 50,000 mid-to-large accounting firms in the UK, US, and Europe, and its initial serviceable obtainable market (SOM) is 2,000–3,000 of these that are willing to adopt technology.",
+      "market_trend": "The accounting and tax industry is experiencing explosive demand for AI automation due to labor shortages and increasing regulation. As generative AI can now operate in reliable legal and accounting contexts, the 'AI accountant' market has truly opened.",
+      "growth_potential": "The market access brought by the ICAEW partnership is very significant. Already securing global top-tier firms (Alvarez & Marsal, etc.) as customers demonstrates enterprise revenue growth potential. There is also room to expand into adjacent areas such as legal research.",
+      "risks": [
+        "If the exclusive contract with ICAEW is not maintained long-term, a sharp drop in credibility",
+        "Large competitors (Thomson Reuters, Bloomberg Tax) developing AI products and entering the market",
+        "Liability issues for AI errors in tax research"
+      ],
+      "risk_mitigation": "The custom search pipeline covering 35 jurisdictions provides higher quality AI compared to competitors. Credibility is secured through the official ICAEW AI brand, and feedback is being gathered via the beta program."
+    },
+    "related_links": [
+      {
+        "title": "TallyPlus official website"
+      },
+      {
+        "title": "LinkedIn: ICAEW AI official launch announcement"
+      }
+    ],
+    "editor_pick_comment": "The fact that it is the only startup selected as ICAEW's 'official AI' is the biggest asset. Given the conservative purchasing behavior of the accounting industry, it is worth watching how much this partnership will lower the market entry barrier."
+  },
+  "newell-simon-2026": {
+    "tagline": "AI Agent Operating System Platform for Marketing Agencies",
+    "category": [
+      "Marketing",
+      "AI Agents",
+      "Agency Operations"
+    ],
+    "headquarters": {
+      "country_ko": "Brazil"
+    },
+    "team_highlights": "Unconfirmed",
+    "product": {
+      "summary": "Newell & Simon provides an operating system called 'AAOS (Agentic Agency OS)' that helps marketing agencies and brands automate campaign planning, creation, and analysis using AI agents. It bundles hundreds of specialized AI agents into a single platform, integrating previously fragmented marketing workflows.",
+      "problem_statement": "Marketing agencies adopt various AI tools individually, but these are not interconnected, leading to inefficiency and data fragmentation. Additionally, quality control and strategic direction of AI-generated content are challenging.",
+      "solution": "AAOS is an operating system that combines AI agents, human intelligence, and data integration, enabling agencies to plan, execute, and optimize all marketing activities from a single interface. Agents automatically generate content, conduct A/B tests, and analyze performance, while humans make strategic decisions.",
+      "key_features": [
+        "Hundreds of pre-built marketing AI agents (copywriting, design, media buying, analytics, etc.)",
+        "Agent orchestration: automatically coordinates complex workflows",
+        "Real-time data integration: connects CRM, ad platforms, social media, etc.",
+        "Human-agent collaboration interface: supports human approval and intervention",
+        "Campaign performance prediction and optimization"
+      ],
+      "tech_stack_or_innovation": "Agent AI architecture, LLM-based agents, marketing-specific fine-tuning, inter-agent communication and coordination system",
+      "target_customer": "Marketing agencies, in-house marketing teams, brands",
+      "business_model": "SaaS subscription-based (tiers based on agent usage), alongside consulting services"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "While Jasper specializes in content generation, Newell & Simon offers broader workflow automation as an agent operating system."
+        },
+        {
+          "comparison": "Copy.ai focuses on marketing copy generation, but Newell & Simon covers the entire cycle from planning to analysis."
+        },
+        {
+          "comparison": "Writer is an enterprise AI writing platform, but Newell & Simon targets overall agency operations."
+        }
+      ],
+      "key_differentiator": "The integration of agent AI at the operating system level for marketing agencies. It is not just a content generation tool, but a platform where AI agents assist and automate all agency tasks.",
+      "moat": "Proprietary agent library, orchestration engine optimized for marketing workflows, product-market fit through co-development with early customers",
+      "competitive_position_summary": "A frontrunner in the agent AI marketing OS space, establishing itself in an early market that is not yet highly competitive. While the possibility of entry by large tech companies exists, it currently maintains a differentiated positioning."
+    },
+    "trending_reason": {
+      "summary": "In November 2026, it attracted attention by raising an early investment of approx. KRW 3.6B (BRL 20M) from Electric Bear Ventures. Amid growing demand for practical application of AI agents in marketing, the OS specialized for agency operations is a differentiator.",
+      "catalysts": [
+        "AI agent craze: As AI agents are adopted across various industries in 2026, interest in agent-based automation surges in marketing.",
+        "Marketing efficiency pressure: As marketing budget efficiency becomes crucial in an economic downturn, the need for AI adoption increases.",
+        "Interest from specialized investors: Electric Bear Ventures' investment validates the growth potential of the agent marketing space."
+      ],
+      "growth_metrics": "Undisclosed (4 employees, early stage)",
+      "media_mentions": [
+        {
+          "source": "LinkedIn (Newell & Simon official page)"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised_note": "BRL 20M, per LinkedIn announcement. Exchange rate: 1 USD ≈ 5.95 BRL applied.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "BRL 20M, single investor"
+      }
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global marketing AI market approx. $45B in 2026 (est.). SAM: AI operating system market for marketing agencies and in-house teams approx. $5B (est.). SOM: Brazil and Latin America market approx. $200M (est.).",
+      "market_trend": "As AI adoption accelerates in the marketing industry, it is evolving beyond simple content generation to AI agents assisting in strategic tasks. Demand for agent orchestration platforms is expected to increase.",
+      "growth_potential": "Although at an early stage, it can aim for a first-mover advantage in the category of agent marketing OS. Pilot contracts with large agencies will be a key growth driver.",
+      "risks": [
+        "Possibility of similar product launches by large tech companies (Google, Microsoft, Salesforce)",
+        "Reliability and quality issues of AI agents",
+        "Growth slowdown if customer AI adoption is slower than expected",
+        "Execution risk of a small team"
+      ],
+      "risk_mitigation": "Maintain differentiation through agency-specific features and close customer collaboration. Strengthen market position based on early customer success stories. Expand team through additional investment."
+    },
+    "related_links": [
+      {
+        "title": "Newell & Simon Official Website"
+      },
+      {
+        "title": "LinkedIn Investment Announcement Post"
+      }
+    ],
+    "editor_pick_comment": "A standout approach that recognizes that when the marketing industry adopts AI agents, the key issue is 'how to operate' rather than 'what to automate'."
+  },
+  "care-gp-2026": {
+    "tagline": "AI-powered operational automation platform for Australian primary care clinics",
+    "category": [
+      "AI Healthcare",
+      "Healthcare Operational Automation"
+    ],
+    "headquarters": {
+      "country_ko": "Australia"
+    },
+    "founders": [
+      {
+        "background": "Australian healthcare startup experience, YC S26",
+        "notable_achievement": "Selected for YC S26, Startmate batch"
+      },
+      {
+        "background": "Healthcare operations expert"
+      }
+    ],
+    "team_highlights": "16 employees, 50% tech, distributed across Australia and the US",
+    "product": {
+      "summary": "An AI-powered operating system that automates administrative tasks for doctors and nurses using AI agents.",
+      "problem_statement": "Australian GP clinics spend excessive time on administrative tasks such as document processing, billing, and patient appointment management, reducing focus on clinical care and increasing operational costs.",
+      "solution": "AI agents handle routine tasks including medical record summarization, billing claims, document management, and patient communication.",
+      "key_features": [
+        "AI-based patient document classification and assignment (over 5 million documents processed)",
+        "Smart appointment management and automated reminders",
+        "Insurance claims and billing automation",
+        "Real-time dashboard and analytics"
+      ],
+      "tech_stack_or_innovation": "LLM-based AI agents, healthcare data pipeline",
+      "target_customer": "GP clinics (primary care practices) in Australia",
+      "business_model": "Subscription per clinic (SaaS), usage-based pricing"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "UK NHS-based AI triage and booking, focuses on pre-consultation phase unlike Care GP"
+        },
+        {
+          "comparison": "Back-office AI operating system for large healthcare systems, primarily US market"
+        },
+        {
+          "comparison": "India-based hospital AI automation, full automated calling and CRM"
+        }
+      ],
+      "key_differentiator": "Specialized for the Australian GP market, validated AI agent that has processed over 5 million documents since YC batch",
+      "moat": "Data pipeline tailored to Australian healthcare regulations, deep integration with existing clinic systems, high NPS (57) and consistent growth",
+      "competitive_position_summary": "Leading position in the Australian GP automation market, rapidly gaining traction"
+    },
+    "trending_reason": {
+      "summary": "Gained attention by being selected for YC S26 in 2026, and in 12 months acquired hundreds of clinics as customers, emerging as one of the fastest-growing B2B AI healthcare companies in Australia.",
+      "catalysts": [
+        "YC S26 participation (June 2026)",
+        "5 million medical documents processed milestone (June 2026)",
+        "Participated and exhibited at GP26 conference in November 2026"
+      ],
+      "growth_metrics": "Employee count 128.6% YoY growth (16 people), NPS rose from 11 to 57, achieved profitability without venture capital"
+    },
+    "funding": {
+      "total_raised_note": "Includes YC S26 Seed round of $125,000 and Startmate Non-equity Assistance",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "YC S26, led by Y Combinator"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Presumed from Y Combinator"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global primary care IT market over $20B; SAM: Australian GP IT market ~$500M; SOM: Hundreds of clinics secured out of 2,000+ GP clinics in Australia",
+      "market_trend": "Globally, administrative burden in healthcare is increasing, accelerating AI automation adoption. The Australian government is expanding digital health investment.",
+      "growth_potential": "Potential to expand within Australia and then enter countries with similar healthcare systems such as the UK and Canada",
+      "risks": [
+        "Changes in Australian healthcare regulations (Privacy, Medicare)",
+        "Integration complexity with large EMR vendors",
+        "Intensifying competition (global players like Wedge, GP Triage)"
+      ],
+      "risk_mitigation": "Regulatory compliance and partnership building, open API-based integration, maintaining #1 position through traction"
+    },
+    "related_links": [
+      {
+        "title": "Care GP official website"
+      },
+      {
+        "title": "YC Care GP page"
+      }
+    ],
+    "editor_pick_comment": "Impressive that the company achieved profitability without VC by targeting 'hidden administrative costs' in Australian GP clinics, and YC participation suggests strong global scale-up potential."
+  },
+  "infinilearn-2026": {
+    "tagline": "EdTech turning math for grades 2–9 into an RPG game",
+    "category": [
+      "EdTech",
+      "Game-Based Learning",
+      "Math Learning"
+    ],
+    "headquarters": {
+      "country_ko": "USA"
+    },
+    "founders": [
+      {
+        "background": "Formerly at Snap Inc."
+      },
+      {
+        "background": "Formerly at LAZ Parking"
+      }
+    ],
+    "team_highlights": "A small team of two led by a Snap alumnus",
+    "product": {
+      "summary": "A game-based learning platform where students in grades 3–9 create their own character, explore an RPG world with friends, and solve math problems.",
+      "problem_statement": "Elementary and middle school students lack interest in math learning, and existing digital learning tools are boring or lack motivation.",
+      "solution": "Integrates math practice into a multiplayer RPG world to boost immersion and learning persistence.",
+      "key_features": [
+        "Character customization and growth system",
+        "Multiplayer mode with friends",
+        "Grade-specific math problems for grades 3–9",
+        "Dashboard for parents and teachers",
+        "Apple Sign-In support, referral program"
+      ],
+      "tech_stack_or_innovation": "RPG engine-based learning environment that naturally blends gaming and curriculum",
+      "target_customer": "Students in grades 3–9 in the U.S., along with their parents and teachers",
+      "business_model": "Subscription-based (exact pricing undisclosed)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A 3D learning game for K–6, with a team of 35, $6.85M in funding, a more mature competitor"
+        },
+        {
+          "comparison": "The best-known math RPG for grades 1–8, with millions of users"
+        },
+        {
+          "comparison": "AI-based math learning for grades 6–12, founded in 2025, with $125K in funding"
+        }
+      ],
+      "key_differentiator": "Focuses on multiplayer RPG experience, using peer collaboration and competition as learning motivation",
+      "moat": "High-density integration of game and learning; strong lock-in from user-generated characters and social features",
+      "competitive_position_summary": "As of 2026, an early-stage 2-person team; lower recognition than Prodigy but targeting a niche with the differentiator of a multiplayer RPG"
+    },
+    "trending_reason": {
+      "summary": "Gained attention after being selected for Y Combinator's Winter 2027 batch in December 2026. No demo day in the last three months, but YC admission is the key catalyst.",
+      "catalysts": [
+        "Selected for Y Combinator Winter 2027 batch (2026-12)",
+        "Exceeded 100K monthly visitors in November 2025 (per Similarweb)"
+      ],
+      "growth_metrics": "Approx. 104,298 monthly visitors (Similarweb), 2 employees",
+      "media_mentions": [
+        null,
+        {
+          "title": "Infinilearn v44 release with Apple Sign-In and referral program announcement"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "total_raised_note": "Selected for YC Winter 2027 but no specific funding amount disclosed",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "Possibly the standard YC Winter 2027 batch terms (approx. $125,000)"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Participated in YC Winter 2027 batch"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global game-based learning market estimated at approx. $20B in 2025 (est.)",
+      "market_trend": "Post-COVID adoption of digital learning tools accelerated; gamification has become a key strategy to boost student engagement.",
+      "growth_potential": "As Prodigy has shown, math RPGs can capture millions of users; multiplayer features provide a competitive edge.",
+      "risks": [
+        "Market dominance of large competitors like Prodigy",
+        "Heavy focus on games may lead to insufficient proof of learning effectiveness",
+        "A 2-person team limits product development and marketing scalability"
+      ],
+      "risk_mitigation": "Differentiated multiplayer experience positions Infinilearn apart from Prodigy; YC network could accelerate growth"
+    },
+    "editor_pick_comment": "The early key question is whether the multiplayer card can work against the giant Prodigy, and whether a 2-person team can keep pace with game updates."
+  },
+  "brookset-2026": {
+    "tagline": "Infrastructure supporting corporate hedging on regulated exchanges",
+    "category": [
+      "Hedging Infrastructure",
+      "Regulated Exchanges"
+    ],
+    "headquarters": {
+      "city": "Undisclosed",
+      "country_ko": "United States"
+    },
+    "product": {
+      "summary": "Provides infrastructure that enables companies to hedge business risks through regulated exchanges.",
+      "problem_statement": "Companies lack tools to manage event risks that are difficult to hedge in traditional financial markets (e.g., climate change, regulatory changes, supply chain disruptions).",
+      "solution": "Brookset connects with regulated prediction markets and derivatives exchanges to provide an API and platform that allows companies to enter into customized hedging contracts.",
+      "key_features": [
+        "Regulated Exchange Integration API",
+        "Custom Corporate Hedging Contract Creation",
+        "Real-Time Risk Analysis"
+      ],
+      "target_customer": "Finance and Risk Management Teams at Mid-to-Large Enterprises",
+      "business_model": "Transaction Fees or SaaS Subscription"
+    },
+    "trending_reason": {
+      "summary": "Gaining attention for participation in Y Combinator's Winter 2027 batch, and is drawing interest due to increasing corporate hedging demand and the growth of regulated exchanges.",
+      "catalysts": [
+        "Institutional Adoption of Prediction Markets",
+        "Digital Transformation of Corporate Risk Management"
+      ]
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "Estimated to have raised seed investment through participation in Y Combinator's Winter 2027 batch (est.)"
+      }
+    },
+    "market_outlook": {
+      "market_trend": "Growth of regulated prediction markets (Kalshi, Polymarket, etc.) and increasing corporate demand for non-traditional risk hedging",
+      "risks": [
+        "Regulatory Risk",
+        "Intensifying Competition",
+        "Lack of Market Liquidity"
+      ]
+    },
+    "editor_pick_comment": "Its clear positioning as a corporate hedging infrastructure before its YC debut is impressive. As the regulated exchange ecosystem expands, Brookset's value could become even more prominent."
+  },
+  "spita-labs-2026": {
+    "tagline": "Integrated power and data networking platform for robots and servers",
+    "category": [
+      "Robotics",
+      "Data center infrastructure"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Participated in Y Combinator Winter 2027 batch"
+      }
+    ],
+    "team_highlights": "A participant in the Y Combinator Winter 2027 batch; specific team details have not been disclosed.",
+    "product": {
+      "summary": "Develops a networking solution that integrates power supply and data communication into a single cable for robots and servers.",
+      "problem_statement": "Existing robots and servers require separate cables for power and data, leading to complex design, difficult cable management, and poor space efficiency.",
+      "solution": "Provides a single-cable system capable of simultaneously transmitting power and data, reducing the number of cables, simplifying maintenance, and increasing design freedom for robot joints and server racks.",
+      "key_features": [
+        "Supports high-power transmission (hundreds of watts or more)",
+        "High-speed data communication (gigabit or more)",
+        "Compact, lightweight connector",
+        "Ensures durability for robot joint rotation",
+        "Supports hot-swap and plug-and-play"
+      ],
+      "tech_stack_or_innovation": "Patented connector design and integrated protocol that transmits power and data through a single waveguide (est.).",
+      "target_customer": "Robot manufacturers, data center operators, server OEMs",
+      "business_model": "Hardware sales (connectors, cable assemblies) and technology licensing"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Large industrial connector company with broad product portfolio, but lacks an integrated power and data solution optimized for robot motion"
+        },
+        {
+          "comparison": "Has some similar integrated connectors, but not as specialized for robot joint environments as SPITA"
+        },
+        {
+          "comparison": "Specializes in signal transmission, but power-combined products are limited"
+        }
+      ],
+      "key_differentiator": "Proprietary connector structure that maintains stable power and data connection even under repeated rotation of robot joints.",
+      "moat": "Patents related to connector design (est.) and the potential to secure early customers through the YC network.",
+      "competitive_position_summary": "An early-stage startup that has not yet launched a product, but its technology and vision have been recognized through participation in the YC batch."
+    },
+    "trending_reason": {
+      "summary": "A startup that began gaining attention after being selected for the Y Combinator Winter 2027 batch, taking a differentiated approach of integrating power and data in the robotics and server fields.",
+      "catalysts": [
+        "Rapid growth of the robotics industry and increasing demand for lighter and smaller components",
+        "Emerging cable complexity issues in high-density data center racks",
+        "Y Combinator's brand power and early investment"
+      ],
+      "growth_metrics": "Still pre-launch; no specific results yet."
+    },
+    "funding": {
+      "total_raised_note": "Standard Y Combinator Winter 2027 batch terms (est.)",
+      "valuation_estimate": "$7,000,000 (est.)",
+      "latest_round": {
+        "note": "YC standard deal (est.). Exact amount not confirmed."
+      },
+      "funding_history": [
+        {
+          "note": "Y Combinator Winter 2027 batch (est.)"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The robot connector market is estimated at approximately $5B in 2025, and the power and data cable market for data centers at approximately $10B in 2025; the integrated solution can replace a portion of these.",
+      "market_trend": "Due to increasing degrees of freedom in robots and high-density server integration, cable management has emerged as a key challenge; extended Power over Ethernet (PoE) technologies are gaining attention.",
+      "growth_potential": "High growth is expected with the expansion of collaborative robots, humanoid robots, and edge data centers.",
+      "risks": [
+        "Possibility of entry by large connector companies",
+        "Technology standardization and certification barriers",
+        "Difficulty in securing early customers"
+      ],
+      "risk_mitigation": "Plans to preempt the niche market with robot joint-specific IP and find pilot customers through the YC network, it is estimated."
+    },
+    "editor_pick_comment": "It remains to be seen whether this technology, which combines power and data into a single cable, can change the paradigm of robot joint design."
+  },
+  "gradon-2026": {
+    "tagline": "AI partner for architecture, engineering, and construction companies",
+    "category": [
+      null,
+      "Artificial Intelligence"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "No information (estimated experience in AEC industry)",
+        "notable_achievement": "Selected for Y Combinator Fall 2026"
+      }
+    ],
+    "team_highlights": "Total 5 employees. Key personnel: Nour Zahzah (Co-Founder), Mustafa Karrar (CMO). 3 in consulting, 1 in marketing, 1 in tech.",
+    "product": {
+      "summary": "An all-in-one AI workspace for AEC (architecture, engineering, construction) companies. Processes CAD, design, drawings, calculations, etc. in a single platform and helps engineers comply with standards without leaving existing software.",
+      "problem_statement": "In architecture and engineering projects, working across multiple software and ensuring compliance with standards is time-consuming and error-prone.",
+      "solution": "AI assists engineers' work, integrated directly within CAD and design tools, providing automated reviews and calculations to complete tasks and meet standards.",
+      "key_features": [
+        "Tight integration with CAD and design tools",
+        "Automated drawing review and calculations",
+        "Standards compliance and quality control",
+        "Collaborative workspace"
+      ],
+      "tech_stack_or_innovation": "Based on TypeScript, React, Python, PostgreSQL. AI model-powered agents embedded in AEC workflows.",
+      "target_customer": "AEC (architecture, engineering, construction) companies and related professionals",
+      "business_model": "SaaS subscription model (est.)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Specialized in drawing quality review (QA/QC), based on Revit and PDF. Gradon aims for broader workflow integration."
+        },
+        {
+          "comparison": "Provides various agents for site analysis, design review, quantity takeoff, etc. Gradon focuses on assisting engineers as an 'AI partner'."
+        },
+        {
+          "comparison": "Focuses on automating quantity takeoff. Gradon offers a more comprehensive workspace."
+        }
+      ],
+      "key_differentiator": "Tight integration with existing CAD and design tools, an approach that assists rather than replaces engineers, and credibility through YC batch.",
+      "moat": "Y Combinator network, product improvement based on early customer feedback, AEC-specific AI models.",
+      "competitive_position_summary": "Early stage but gaining attention through YC batch, offering a differentiated integrated experience in the AEC AI market. Market validation is still needed, but fast product development speed is a strength."
+    },
+    "trending_reason": {
+      "summary": "Participated in YC Fall 2026 batch and product launch. Emerged at a time when AI adoption in the AEC industry is accelerating.",
+      "catalysts": [
+        "Selected for Y Combinator Fall 2026 batch",
+        "Increasing demand for productivity improvement in the AEC industry",
+        "Recent participation in PSMJ and ACEC conferences (October 2026)"
+      ],
+      "growth_metrics": "LinkedIn followers: 2,252 (as of December 2026), conference participation and social media response positive."
+    },
+    "funding": {
+      "total_raised_note": "Includes Y Combinator Seed $125,000 and Pre-seed (amount undisclosed, with participation from Founders Inc., Pioneer Fund)",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "As part of Y Combinator Fall 2026 batch"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Participation from Founders, Inc., Pioneer Fund, Y Combinator"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The AEC software market is worth billions of dollars (est.). The AI-based design and review tools market is growing rapidly.",
+      "market_trend": "AI adoption in construction and engineering is accelerating, driving demand for productivity improvement and error reduction.",
+      "growth_potential": "Early stage but has secured growth momentum through YC batch. Riding the digital transformation wave in the AEC industry.",
+      "risks": [
+        "Possibility of large competitors (e.g., Autodesk) integrating AI features",
+        "Customer acquisition cost and need for market education",
+        "Complexity of technology implementation and accuracy verification"
+      ],
+      "risk_mitigation": "Lowering switching barriers through integration with existing software, securing early customers via YC network, gradual feature expansion"
+    },
+    "related_links": [
+      {
+        "title": "Gradon Official Website"
+      }
+    ],
+    "editor_pick_comment": "Among the many startups entering the AEC AI market, Gradon stands out with its philosophy of 'assisting, not replacing engineers' and an approach that naturally integrates into existing workflows. Being a YC batch product adds credibility, but market validation is still needed."
+  },
+  "archgen-labs-2026": {
+    "tagline": "Company building an AI agent for 3D semiconductor physical design",
+    "category": [
+      "Semiconductors",
+      null,
+      "AI Agent"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Previous startup experience and YC community background",
+        "notable_achievement": "1st place in HRT Macro Placement Challenge 2026"
+      },
+      {
+        "background": "Semiconductor physical design and AI expert",
+        "notable_achievement": "1st place in HRT Macro Placement Challenge 2026"
+      }
+    ],
+    "team_highlights": "YC F26 batch, a 4-person team consisting of the two founders plus one engineer in India",
+    "product": {
+      "summary": "Archgen Labs uses an AI agent to automate physical design of semiconductor chips. It reads timing, DRC (Design Rule Check), and congestion issues, applies patches to the design flow, and provides physical models and placement engines specifically for 3D stacked chip design.",
+      "problem_statement": "Existing EDA tools have reached the limits of planar scaling. 3D chip design requires manual resolution of complex physical problems such as thermal management, placement, and routing, significantly increasing time and cost.",
+      "solution": "Builds an 'agentic EDA' stack where an AI agent analyzes design data and automatically detects and fixes problems. It offers a thermal model (5000x faster than existing) and an optimal placement engine for 3D stacked environments.",
+      "key_features": [
+        "Reads timing, DRC, and congestion evidence to automatically patch the design flow",
+        "Foundational thermal model: temperature prediction 5000x faster than EDA tools",
+        "Macro placement engine: 1st place in HRT Macro Placement Challenge",
+        "Physical design automation for 3D chip vertical stacking"
+      ],
+      "tech_stack_or_innovation": "A proprietary foundational physics model and an AI agent that end-to-end controls the design flow, simultaneously optimizing thermal and placement issues for 3D chips.",
+      "target_customer": "Semiconductor design companies, fabless, IDMs, EDA vendors",
+      "business_model": "SaaS-based licensing or design services (est.)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Aims for chip design automation with its own validation-fix technology, but Archgen focuses more on 3D specialization and stacking design."
+        },
+        {
+          "comparison": "Automates ASIC design by an army of AI agents, but covers from requirements to RTL rather than the physical design stage."
+        },
+        {
+          "comparison": "AI agent layer for overall electronic design, broader in scope than Archgen but less depth in physical design."
+        }
+      ],
+      "key_differentiator": "Specialized foundational thermal model and macro placement engine for 3D chip physical design; the most hardware-heavy approach in the YC batch.",
+      "moat": "Placement algorithm proven by 1st place in HRT Macro Placement Challenge, speed and accuracy of the 3D thermal model, and recognition from YC and Forbes.",
+      "competitive_position_summary": "Still early-stage but has demonstrated technical prowess in the niche of 3D chip design, differentiating from established EDA giants (Synopsys, Cadence) with an agentic approach."
+    },
+    "trending_reason": {
+      "summary": "A notable startup from the Fall 2026 YC batch, gaining rapid attention after launching its AI chip design agent and being featured in Forbes. The backdrop is surging AI semiconductor demand and the necessity of 3D stacking technology.",
+      "catalysts": [
+        "AI agent launched in November 2026 (reported by Crypto Briefing)",
+        "Selected as 'most promising YC startup' by Forbes in November 2026",
+        "1st place in HRT Macro Placement Challenge (June 2026)"
+      ],
+      "growth_metrics": "LinkedIn followers: 1,265 (as of December 2026), growing rapidly due to Forbes article"
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "total_raised_note": "Participated in YC F26 batch, received early funding from YC (amount undisclosed)",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "YC F26 batch (September 2026), exact amount undisclosed"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Standard terms of YC F26 batch (est. 125k-500k)"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global EDA market approx. $20B, 3D IC design market expected to grow to over $10B by 2030. SAM: 3D design tools for AI chips and high-performance computing (approx. $2B). SOM: Early customer acquisition stage (est.)",
+      "market_trend": "3D stacking emerges as an alternative due to semiconductor scaling limits; AI chip demand accelerates the need for design automation.",
+      "growth_potential": "3D chip design market growing at over 20% CAGR; Archgen capturing it early could lead to high growth.",
+      "risks": [
+        "Increased competition from existing EDA vendors (Synopsys, Cadence) embedding AI",
+        "Lack of standardization in 3D chip design may slow market expansion.",
+        "Small initial team (4 people) limits product development speed."
+      ],
+      "risk_mitigation": "Leveraging YC network for talent acquisition and partnerships, using open-source community to validate technology."
+    },
+    "related_links": [
+      {
+        "title": "Archgen Labs official website"
+      }
+    ],
+    "editor_pick_comment": "The most 'hardware-heavy' team in the YC batch, impressively tackling the physical challenges of 3D chip design with agentic AI. Although still a 4-person team, proven technical capabilities have already triggered competition with major EDA companies."
+  },
+  "tilion-2026": {
+    "tagline": "Building ultra-fast, unblockable browser infrastructure for AI agents",
+    "category": [
+      "Browser Infrastructure",
+      "AI Agents",
+      "Developer Tools"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "From Wabash College, with experience at Eximius Labs and Amazon Web Services"
+      }
+    ],
+    "team_highlights": "A three-co-founder team, all with technical backgrounds, in an early-stage startup.",
+    "product": {
+      "summary": "Tilion provides ultra-fast browser infrastructure designed to prevent AI agents and scrapers from being blocked by websites. Its core product is the open-source recompiled Chromium engine 'Fortress', which calibrates browser fingerprints at the C++ level to evade detection.",
+      "problem_statement": "When AI agents (bots) crawl the web or perform tasks, many websites block or restrict them. Existing browser automation tools (Playwright, Puppeteer, etc.) are slow and easily detected, significantly degrading agent web accessibility.",
+      "solution": "The Fortress engine sophisticatedly disguises browser fingerprints to lower blocking rates, while simultaneously offering speed 2x faster than typical headless browsers thanks to the recompiled Chromium base. This allows agents to browse the web as if they were human.",
+      "key_features": [
+        "Open-source Fortress Chromium engine",
+        "C++-based browser fingerprint correction",
+        "2x faster than existing headless browsers",
+        "Distributed via various packages like pip, npm, Docker",
+        "Ultra-fast, unblockable infrastructure for agents and scrapers"
+      ],
+      "tech_stack_or_innovation": "The core technology is applying C++-level fingerprint manipulation into a recompiled Chromium engine to lower detection rates and maximize speed.",
+      "target_customer": "Companies developing AI agents (Google, NVIDIA, AWS, Datadog, Imbue, Replit, etc.), web scrapers, and automation tool developers.",
+      "business_model": "Provides the open-source Fortress engine for free, and is estimated to sell premium cloud browser infrastructure (speed, stability, scalability) on a paid basis."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Kernel is the biggest competitor in browser infrastructure, having raised $82M up to Series B with a $600M valuation. Tilion claims to be 2x faster than Kernel, differentiating with an open-source strategy."
+        },
+        {
+          "comparison": "Notte is a browser platform for AI agents, from a YC batch, having raised $2.5M in pre-seed. It is relatively early-stage and directly competes with Tilion in terms of features or speed."
+        }
+      ],
+      "key_differentiator": "The open-source 'Fortress' engine provides C++-level browser fingerprint correction while achieving 2x faster speed compared to Kernel.",
+      "moat": "The recompiled Chromium engine technology and community (open-source)-based rapid adoption (50,000+ installs) may serve as barriers to entry. Additionally, along with the YC batch, it is garnering interest from key engineers.",
+      "competitive_position_summary": "A very early-stage startup, but challenging established players like Kernel with an open-source strategy and technological advantages (2x speed, stealth performance)."
+    },
+    "trending_reason": {
+      "summary": "Began gaining attention by joining the Y Combinator F26 batch in September 2026. Since releasing the open-source Fortress engine in July 2026, it has been installed over 50,000 times, and engineers from big tech companies like Google, NVIDIA, and AWS have started using it.",
+      "catalysts": [
+        "Joined Y Combinator F26 batch in September 2026",
+        "Open-source release of Fortress engine in July 2026 and rapid increase in installations (50,000+ installs)",
+        "Usage by engineers from major big tech companies (Google, NVIDIA, AWS, Datadog, Imbue, Replit, etc.)"
+      ],
+      "growth_metrics": "Open-source Fortress engine grew from 12,800 to 20,000 installs (64% growth) in 3 days after release, later reaching 50,000 installs. 400+ GitHub stars."
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "total_raised_note": "The YC F26 batch investment amount is typically small (approx. $125K~$500K) but the exact amount was not disclosed.",
+      "valuation_estimate": "$5M-$10M (est.)",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "Estimated to be a standard Seed investment for participation in the YC F26 batch."
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "YC F26 batch. Exact amount undisclosed, but likely under YC standard terms ($125K~$500K)."
+        }
+      ]
+    },
+    "market_outlook": {
+      "market_trend": "With rapidly increasing demand for web accessibility by AI agents, the browser infrastructure market is growing quickly. Kernel's $600M valuation demonstrates the market's potential.",
+      "growth_potential": "Early stage, but with fast adoption by the open-source community, the YC brand effect, and high potential to secure big-tech customers. However, differentiation must be maintained against Kernel.",
+      "risks": [
+        "Kernel has already occupied the market, with substantial funding and a customer base.",
+        "The open-source model may face challenges in monetization.",
+        "As an early-stage startup with only 4 people, product development speed and scaling may be limited."
+      ],
+      "risk_mitigation": "Likely to adopt a typical open-core model, gaining community contributions and fast feedback through an open-source strategy and then transitioning to a paid cloud service."
+    },
+    "related_links": [
+      {
+        "title": "Tilion LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "One of the youngest in YC F26, but the open-source 'Fortress' has already captivated big-tech engineers. In the market proven by Kernel, if the claim of being '2x faster' holds, the industry landscape could shift."
+  }
+}
