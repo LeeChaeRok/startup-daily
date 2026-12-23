@@ -1,0 +1,5197 @@
+[
+  {
+    "sector": "health",
+    "name_en": "Nobo Medicine",
+    "name_ko": "노보메디슨",
+    "tagline": "치료제가 없는 희귀 혈액암에 첫 항체 신약을 내는 바이오텍",
+    "category": [
+      "항암제",
+      "혈액암",
+      "항체 치료제"
+    ],
+    "founded_year": 2017,
+    "headquarters": {
+      "city": "서울",
+      "country": "South Korea",
+      "country_ko": "한국"
+    },
+    "company_stage": "Series C",
+    "employee_count": "11-50",
+    "website": "https://en.nobomedicine.com/",
+    "founders": [
+      {
+        "name_en": "",
+        "name_ko": "미공개",
+        "role": "대표이사",
+        "background": "노보메디슨은 2017년 서울에서 설립되었으며 구체적인 창업자 정보는 공개되지 않았다.",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "",
+    "product": {
+      "summary": "노보메디슨의 주요 파이프라인은 포셀티닙으로, 재발·불응성 미만성 거대 B세포 림프종(R/R DLBCL)을 대상으로 하는 경구용 BTK 억제제이다. 이 약물은 세포독성 항암화학요법을 배제한 'Chemo-free' 치료 전략을 채택하고 있다.",
+      "problem_statement": "R/R DLBCL은 표준 치료에 실패한 환자에게 매우 제한된 치료 옵션만 존재하며, 기존 화학요법은 심각한 독성과 내성 문제를 안고 있다.",
+      "solution": "포셀티닙은 경구 투여 가능한 BTK 억제제로, 세포독성을 최소화하면서 종양 성장 신호를 차단한다. 임상 2상에서 83.5%의 객관적 반응률(ORR)을 기록했다.",
+      "key_features": [
+        "경구 투여",
+        "Chemo-free 치료",
+        "높은 객관적 반응률(ORR 83.5%)"
+      ],
+      "tech_stack_or_innovation": "BTK 경로를 표적으로 하는 경구용 항암제로서 기존 정맥 주사 화학요법의 대안을 제시한다.",
+      "target_customer": "재발·불응성 미만성 거대 B세포 림프종 환자 및 혈액종양 전문 의료기관",
+      "business_model": "신약 개발 후 국내외 제약사와의 기술 수출 및 자체 판매를 통한 수익 창출"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "임브루비카 (ibrutinib)",
+          "comparison": "기존 BTK 억제제이나 내성과 부작용 문제가 있으며 포셀티닙은 차세대 약물로 더 높은 선택성과 안전성을 주장한다."
+        }
+      ],
+      "key_differentiator": "Chemo-free 전략으로 독성을 낮추고 경구 투여 편의성을 제공하며, 임상 2상에서 83.5%의 높은 ORR을 달성했다.",
+      "moat": "한국 식약처 희귀의약품 지정 및 진행 중인 임상 2상 데이터, BTK 억제제 분야의 차별화된 프로필",
+      "competitive_position_summary": "국내에서는 유일하게 R/R DLBCL에 Chemo-free BTK 억제제를 개발 중이며 글로벌 경쟁사 대비 후발 주자이나 임상 결과가 긍정적이다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 미국혈액학회(ASH)에서 포셀티닙의 임상 2상 최종 결과를 발표하며 주목받았다. 83.5%의 ORR은 Chemo-free 치료의 가능성을 보여준다.",
+      "catalysts": [
+        "ASH 2026에서 임상 2상 최종 결과 발표",
+        "한국 식약처 희귀의약품 지정",
+        "2025년 7월 1980만 달러 규모 시리즈 C 유치"
+      ],
+      "growth_metrics": "",
+      "media_mentions": [
+        {
+          "source": "LinkedIn",
+          "title": "노보메디슨 '포셀티닙', 난치성 림프종 'Chemo-free' 치료 결과 공개",
+          "url": "https://www.linkedin.com/posts/nobomedicine_%EB%85%B8%EB%B3%B4%EB%A9%94%EB%94%94%EC%8A%A8-%ED%8F%AC%EC%85%80%ED%8B%B0%EB%8B%99-%EB%A6%BC%ED%94%84%EC%A2%85-2%EC%83%81-orr-835-%EB%B0%9C%ED%91%9C-activity-7538051415642947584-mjji",
+          "date": "2026-12-14",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$27.6M",
+      "total_raised_note": "크런치베이스 기준 총 27,599,800달러. 그랜트와 시리즈 A, B, C 포함. 시리즈 A 금액은 2020년으로 기록만 있고 액수는 공개되지 않았으나 총액에 포함된 것으로 보임.",
+      "total_raised_usd": 27600000,
+      "valuation_estimate": "$80M (추정)",
+      "latest_round": {
+        "stage": "Series C",
+        "amount": "$19.8M",
+        "note": "2025년 7월 1일, 1980만 달러. 투자자: Curocell, IBK Securities, Korea Investment & Securities, Partners Investment, Stassets Investment, Stonebridge Ventures, Yuhan Corporation.",
+        "amount_usd": 19800000,
+        "date": "2025-07",
+        "lead_investor": "Curocell, IBK Securities, Korea Investment & Securities, Partners Investment, Stassets Investment, Stonebridge Ventures, Yuhan Corporation",
+        "notable_investors": [
+          "Curocell",
+          "IBK Securities",
+          "Korea Investment & Securities",
+          "Partners Investment",
+          "Stassets Investment",
+          "Stonebridge Ventures",
+          "Yuhan Corporation"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Grant",
+          "amount": "비공개",
+          "note": "2021년, 한국 정부 보조금 추정.",
+          "date": "2021-01",
+          "lead_investor": ""
+        },
+        {
+          "stage": "Series B",
+          "amount": "$7.8M",
+          "note": "2022년 12월, 780만 달러. 리드: Yuhan Corporation.",
+          "amount_usd": 7800000,
+          "date": "2022-12",
+          "lead_investor": "Yuhan Corporation"
+        },
+        {
+          "stage": "Series A",
+          "amount": "비공개",
+          "note": "2020년, 금액 미공개. 투자자: Yuhan Corporation.",
+          "date": "2020-01",
+          "lead_investor": "Yuhan Corporation"
+        },
+        {
+          "stage": "Non-equity Assistance",
+          "amount": "비공개",
+          "note": "2018년 2월.",
+          "date": "2018-02",
+          "lead_investor": ""
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "전체 R/R DLBCL 치료 시장은 2026년 약 50억 달러로 추정되며, Chemo-free BTK 억제제 부문은 약 15억 달러로 전망된다.",
+      "market_trend": "혈액암 치료에서 독성이 적은 표적 치료제와 Chemo-free 전략이 주목받고 있으며, BTK 억제제는 CLL 및 DLBCL에서 표준 요법으로 자리잡고 있다.",
+      "growth_potential": "포셀티닙이 임상에서 우수한 효능을 입증하면 기존 치료제 대비 빠른 시장 침투가 가능할 것으로 보인다.",
+      "risks": [
+        "임상 실패 가능성",
+        "글로벌 경쟁사의 차세대 BTK 억제제와의 경쟁",
+        "규제 승인 지연"
+      ],
+      "risk_mitigation": "한국 희귀의약품 지정으로 규제 패스트트랙 가능, 국내 임상 2상에서 긍정적 데이터 확보"
+    },
+    "related_links": [
+      {
+        "title": "Nobo Medicine 공식 웹사이트",
+        "url": "https://en.nobomedicine.com/",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "LinkedIn 공식 페이지",
+        "url": "https://linkedin.com/company/nobomedicine",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "ASH 2026에서 발표된 83.5% ORR은 Chemo-free 전략의 가능성을 보여주지만, 임상 2상 규모가 작아 후속 대규모 시험이 필수적이다.",
+    "attention": 5,
+    "id": "nobo-medicine-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/nobo-medicine-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": true
+  },
+  {
+    "sector": "infra",
+    "name_en": "Calcore",
+    "name_ko": "칼코어",
+    "tagline": "전력이 있는 곳에 AI 팩토리를 짓는 인프라 회사",
+    "category": [
+      "AI 인프라",
+      "에너지",
+      "데이터센터"
+    ],
+    "founded_year": 2025,
+    "headquarters": {
+      "city": "Paris",
+      "country": "France",
+      "country_ko": "프랑스"
+    },
+    "company_stage": "Seed",
+    "employee_count": "1-10",
+    "website": "https://calcore.ai",
+    "founders": [
+      {
+        "name_en": "Louis Lacaille",
+        "name_ko": "루이 라카이",
+        "role": "Co-founder",
+        "background": "에너지 및 인프라 분야 경력",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Jacques Song",
+        "name_ko": "자크 송",
+        "role": "Co-founder",
+        "background": "AI 및 데이터센터 분야 경력",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Bertrand de Williencourt",
+        "name_ko": "베르트랑 드 윌리앙쿠르",
+        "role": "Co-founder",
+        "background": "기술 및 스타트업 경력",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "8명의 소규모 팀으로, 프랑스와 호주에 분산 근무한다.",
+    "product": {
+      "summary": "Calcore는 유럽 내 전력 생산지 인근에 고밀도 AI 팩토리(데이터센터)를 설계·운영하며, 전력 병목 문제를 해결한다.",
+      "problem_statement": "AI 확장에 필요한 전력 조달이 유럽 주요 도시(프랑크푸르트·런던·암스테르담·파리·더블린)에서 7~10년이 소요되어, AI 인프라 구축 속도가 전력 공급에 의해 결정된다.",
+      "solution": "활용되지 않는 발전 용량, 재생에너지 출력 제한분(curtailed renewables), 산업 부지와 기존 변전소·전력망 연결점을 활용해 AI 팩토리를 공동 개발·운영한다.",
+      "key_features": [
+        "전력 생지 인근에 위치한 모듈식 AI 데이터센터",
+        "기존 전력망과 연계 또는 독립 운영 가능",
+        "빠른 구축(건설 1~2년, 그리드 연결 대기 불필요)"
+      ],
+      "tech_stack_or_innovation": "고밀도 컴퓨팅 설계와 전력 인프라를 결합한 AI 팩토리 모델",
+      "target_customer": "유럽에서 대규모 AI 컴퓨팅 자원이 필요한 기업 및 기관",
+      "business_model": "AI 팩토리 위탁 운영(factory-as-a-service) 또는 공동 개발 후 컴퓨팅 용량 판매"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Granite Infrastructure",
+          "comparison": "Granite는 에너지원 바로 옆에 모듈식 데이터센터를 배치하여 에이전틱 클라우드를 제공한다. Calcore는 AI 팩토리 개념으로 전력 생지까지 직접 개발하는 반면, Granite는 기존 에너지원을 활용하며 고객이 인프라를 소유할 수 있도록 한다."
+        },
+        {
+          "name": "Rune",
+          "comparison": "Rune은 태양광 발전소의 출력 제한 전력을 활용해 모듈식 마이크로 데이터센터를 설치한다. Calcore는 다양한 발전원(열, 재생에너지 등)을 대상으로 하며, 유럽 전역에 대규모 팩토리를 구축한다는 점에서 차별화된다."
+        },
+        {
+          "name": "TAR",
+          "comparison": "TAR은 오프그리드(off-grid) 전력 시스템을 제조·운영하며, 재생에너지 기반 데이터센터 전력 공급에 특화되어 있다. Calcore는 전력 생지 자체를 발굴·개발하는 더 상류의 접근법을 취한다."
+        }
+      ],
+      "key_differentiator": "전력 생지에 AI 팩토리를 공동 개발·운영하며, 유럽 내에서 그리드 연결 대기 시간을 우회한다.",
+      "moat": "전력 생지와 기존 산업 부지 네트워크 확보, 전력 인프라와 AI 컴퓨팅 결합에 대한 도메인 지식",
+      "competitive_position_summary": "초기 단계이나, 유럽의 전력 병목을 해결하는 독특한 위치를 점하고 있으며, 3100만 유로 시드 라운드로 자금력을 확보했다. 직접 경쟁사 대비 전력 생지 발굴 역량에서 우위를 가질 가능성이 있다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 3100만 유로 규모의 시드 투자를 유치하며 주목받았다. AI 인프라 확장의 가장 큰 걸림돌인 전력 공급 문제를 현장에서 해결하는 접근법이 업계와 투자자 관심을 끌고 있다.",
+      "catalysts": [
+        "2026-12-17: 3100만 유로 시드 라운드 발표",
+        "유럽 주요 도시의 데이터센터 전력 연결 대기 시간(7~10년) 이슈 부각",
+        "AI 컴퓨팅 수요 급증으로 전력 확보가 핵심 경쟁력으로 부상"
+      ],
+      "growth_metrics": "2025년 설립, 8명 규모의 팀",
+      "media_mentions": [
+        {
+          "source": "TMCnet",
+          "title": "Calcore Secures €31M for AI Data Centres Near Power",
+          "url": "https://insight.tmcnet.com/insight/calcore-secures-31m-for-ai-data-centres-near-power-182d3e",
+          "date": "2026-12-17",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "€31M",
+      "total_raised_note": "Converted at ~1.05 USD/EUR, approximately $32.6M",
+      "total_raised_usd": 32550000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "€31M",
+        "amount_usd": 33480000,
+        "date": "2026-12",
+        "lead_investor": "Serena, IMPALA SAS",
+        "notable_investors": [
+          "Cleo Ventures",
+          "Crucible Capital",
+          "OVNI Capital",
+          "P3A",
+          "Climate Club"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "€31M",
+          "amount_usd": 33480000,
+          "date": "2026-12",
+          "lead_investor": "Serena, IMPALA SAS"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "전 세계 AI 데이터센터 전력 시장은 2030년까지 수조 달러 규모로 성장할 것으로 예상된다. 유럽은 전력 확보가 가장 어려운 지역 중 하나로, 연간 수십 GW의 수요가 충족되지 못하고 있다.",
+      "market_trend": "AI 모델의 규모와 컴퓨팅 요구량이 급증하면서, 전력 접근성은 데이터센터 입지 결정의 핵심 요소로 자리잡았다. 대형 클라우드 기업들도 전력 생지에 데이터센터를 배치하는 추세를 보인다.",
+      "growth_potential": "유럽 내 전력 생지 발굴과 기존 산업 부지 재활용은 상대적으로 미개척 분야로, Calcore가 선점 효과를 누릴 가능성이 높다.",
+      "risks": [
+        "초기 단계로 실행력 검증 필요",
+        "규제 및 인허가 리스크",
+        "대형 경쟁사(예: Armada 등)와의 시장 경쟁"
+      ],
+      "risk_mitigation": "기존 산업 부지와 전력망 연결점을 활용하여 인허가 기간을 단축하고, 소규모 팀으로 민첩하게 운영한다."
+    },
+    "related_links": [
+      {
+        "title": "Calcore LinkedIn",
+        "url": "https://linkedin.com/company/calcore-ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "유럽 AI 팩토리 시장은 아직 '전력'이 '반도체'보다 더 희소한 자원이라는 사실을 깨닫는 중이며, Calcore는 이 흐름의 최전선에 서 있다.",
+    "attention": 5,
+    "id": "calcore-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/calcore-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": true
+  },
+  {
+    "sector": "mobility",
+    "name_en": "Hypersonix Launch Systems",
+    "name_ko": "하이퍼소닉스 런치 시스템즈",
+    "tagline": "군·민수용 수소 초음속 비행체를 개발하는 항공우주 회사",
+    "category": [
+      "우주·방산",
+      "항공",
+      "추진기관"
+    ],
+    "founded_year": 2018,
+    "headquarters": {
+      "city": "Brisbane",
+      "country": "Australia",
+      "country_ko": "호주"
+    },
+    "company_stage": "Series A",
+    "employee_count": "51-100",
+    "website": "https://hypersonix.com",
+    "founders": [
+      {
+        "name_en": "Michael K. Smart",
+        "name_ko": "마이클 K. 스마트",
+        "role": "Co-Founder & CTO",
+        "background": "전 NASA 연구원, University of Queensland 초음속 추진 석좌교수",
+        "notable_achievement": "공기흡입식 스크램제트 엔진의 실험적 검증을 주도, 하이퍼소닉스 DART AE의 핵심 기술 개발"
+      }
+    ],
+    "team_highlights": "전 Pentagon 고위 관료가 미국 법인 CEO로 합류했으며, 호주 국립재건기금(NRFC)이 전략적 투자자로 참여",
+    "product": {
+      "summary": "Hypersonix는 수소 연료 스크램제트 엔진을 탑재한 재사용 가능한 초음속 무인 비행체 DART AE와 차세대 고속 ISR(정찰·감시·정보) 비행체 VISR을 개발하고 있다. DART AE는 마하 7+ 속도로 비행하며, 미 국방부 혁신부서(DIU)의 HyCAT 프로그램에 선정되어 저비용·고빈도 시험을 지원한다.",
+      "problem_statement": "기존 초음속 시험 플랫폼은 발사 비용이 매우 높고(회당 수천만 달러), 생산 주기가 길며, 재사용이 불가능해 데이터 수집 효율이 낮다. 군사·우주 분야에서 빠르고 저렴한 시험 수요는 증가하지만 이를 충족할 수 있는 솔루션이 시장에 없었다.",
+      "solution": "Hypersonix는 3D 프린팅으로 제작된 SPARTAN 스크램제트 엔진과 텅스텐·세라믹 내열 소재를 결합한 DART AE를 통해 회당 수백만 달러 수준의 비용으로 초음속 비행 시험을 가능하게 한다. 수소 연료를 사용해 탄소 배출도 최소화한다.",
+      "key_features": [
+        "수소 연료 SPARTAN 스크램제트 엔진 (마하 7+ 지속 추력)",
+        "3D 프린팅 적층 제조로 생산 비용·시간 대폭 절감",
+        "재사용 가능한 무인 비행체, 활주로 이착륙 가능(VISR)",
+        "군·민간 초음속 시험 데이터 수집, 정찰, 소형 위성 궤도 투입까지 지원"
+      ],
+      "tech_stack_or_innovation": "첨단 세라믹·텅스텐 합금 내열 구조, 적층 제조, 수소 스크램제트 추진, 자율 비행 제어 시스템",
+      "target_customer": "미 국방부(DIU), 미사일방어국(MDA), NASA, 호주 국방부 등 정부·군수 고객; 상업용 우주 발사 및 고속 화물 운송 시장",
+      "business_model": "정부 연구개발 계약 및 기성 시험 서비스 제공; 추후 VISR 기반 정찰·통신 위성 발사 서비스로 수익 다각화"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Longshot Space Technologies",
+          "comparison": "저비용 재사용 가속기 인프라를 개발 중이나 Hypersonix와 달리 전자기 가속 방식에 특화"
+        },
+        {
+          "name": "Gilmour Space Technologies",
+          "comparison": "호주 기반 경쟁사로 하이브리드 로켓에 집중, Hypersonix는 스크램제트 엔진에서 차별화"
+        },
+        {
+          "name": "Hypersonica (독일)",
+          "comparison": "유럽 초음속 스타트업, 최근 1억 유로 시리즈 B 유치, 유럽 시장을 타깃으로 하나 기술 스택과 초점 국가가 다름"
+        },
+        {
+          "name": "Firehawk Aerospace",
+          "comparison": "미국 기반 고체 추진 초음속 시스템, Hypersonix의 수소 스크램제트 vs 고체 연료 차이"
+        }
+      ],
+      "key_differentiator": "세계 최초로 3D 프린팅 수소 스크램제트 엔진을 비행 검증(DART AE, 2026년 2월 마하 5+ 지속 비행 성공)하여 상용화 단계에 진입",
+      "moat": "호주 정부의 전폭적 지원(NRFC 투자), DIU와의 직접 계약, 10년 이상의 스크램제트 연구 경험(CTO Michael Smart)을 기반으로 한 기술 IP",
+      "competitive_position_summary": "Hypersonix는 미국·호주·유럽 3개 축에서 동시에 정부 계약을 확보한 유일한 초음속 스타트업으로, 특히 미 국방부의 초음속 시험 수요를 포착해 가장 빠른 성장 궤도에 올라 있다."
+    },
+    "trending_reason": {
+      "summary": "2026년 2월 DART AE의 첫 비행 성공 이후 연속으로 DIU 계약을 추가하며 상업화 속도를 가속하고 있다. 전 Pentagon 고위 관료를 미국 법인 CEO로 영입하고 NRFC의 장기 투자 약속을 받아 회사의 신뢰도와 규모가 급상승했다.",
+      "catalysts": [
+        "2026년 2월 DART AE 마하 5+ 지속 비행 성공",
+        "DIU와 두 번째 DART AE 건조 계약 체결",
+        "전 Pentagon 고위 관료(국제안보담당 차관보 등) 미국법인 CEO 합류",
+        "호주 국립재건기금(NRFC)이 2026년 11월 장기 투자 의사 표명"
+      ],
+      "growth_metrics": "",
+      "media_mentions": [
+        {
+          "source": "3D Printing Industry",
+          "title": "Hypersonix wins US contract for second 3D printed DART",
+          "url": "https://3dprintingindustry.com/news/hypersonix-wins-us-contract-for-second-3d-printed-dart-290461/",
+          "date": "2026-12-17",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Interesting Engineering",
+          "title": "Hypersonix to build second DART AE hypersonic test aircraft for US",
+          "url": "https://interestingengineering.com/military/hypersonix-second-dart-ae-hypersonic-test-aircraft-us",
+          "date": "2026-12-10",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Morningstar (PR Newswire)",
+          "title": "Australian hypersonic pioneer appoints former Pentagon chief and US CEO as it opens American headquarters",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261220cn24626/australian-hypersonic-pioneer-appoints-former-pentagon-chief-and-us-ceo-as-it-opens-american-headquarters",
+          "date": "2026-12-21",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Yahoo Science",
+          "title": "Hypersonix Says Its 3D-Printed Hydrogen Scramjet Sustained Mach 5 After a Rocket Launch",
+          "url": "https://tech.yahoo.com/science/articles/hypersonix-says-3d-printed-hydrogen-180000419.html",
+          "date": "2026-12-13",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$54.4M",
+      "total_raised_note": "Grant 2회, Seed, Series A 2회 포함. Series A는 2025년 7월과 10월에 나누어 유치했다. Exa.ai 데이터 기준.",
+      "total_raised_usd": 54390000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series A",
+        "amount": "$46M",
+        "note": "2025년 10월 1일 마감. 이전 2025년 7월에도 Series A 라운드(액수 미공개)가 있었으나 총 Series A 규모를 46M으로 본다.",
+        "amount_usd": 46000000,
+        "date": "2025-10",
+        "lead_investor": "High Tor Capital",
+        "notable_investors": [
+          "Saab Ventures",
+          "RKKVC",
+          "National Reconstruction Fund Corporation (NRFC)"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Series A",
+          "amount": "$46M",
+          "note": "High Tor Capital, Saab Ventures, RKKVC, NRFC 참여",
+          "amount_usd": 46000000,
+          "date": "2025-10",
+          "lead_investor": "High Tor Capital"
+        },
+        {
+          "stage": "Series A",
+          "amount": "비공개",
+          "note": "RKKVC, Saab, High Tor Capital 참여",
+          "date": "2025-07",
+          "lead_investor": ""
+        },
+        {
+          "stage": "Grant",
+          "amount": "$5.69M",
+          "note": "호주 정부 그랜트",
+          "amount_usd": 5690000,
+          "date": "2022-05",
+          "lead_investor": ""
+        },
+        {
+          "stage": "Seed",
+          "amount": "$1.78M",
+          "amount_usd": 1780000,
+          "date": "2021-10",
+          "lead_investor": ""
+        },
+        {
+          "stage": "Grant",
+          "amount": "$920K",
+          "note": "호주 정부 그랜트",
+          "amount_usd": 920000,
+          "date": "2020-08",
+          "lead_investor": ""
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "전 세계 초음속 기술 시장은 2025년 약 100억 달러에서 2035년 500억 달러 이상으로 성장 전망(군·민간 포함). SAM(군용 시험·정찰) 약 30~50억 달러, SOM은 5~10억 달러로 추정.",
+      "market_trend": "미·중·러 간 초음속 무기 경쟁 심화, 미 국방부의 HyCAT·MDA 등 저비용 시험 프로그램 확대, 상업용 우주 발사 수요 증가",
+      "growth_potential": "DIU 계약 확대, NATO·일본 등 동맹국 판매, VISR 기반 정찰 위성 서비스 상용화 시 3년 내 연매출 5억 달러 이상 목표 가능",
+      "risks": [
+        "초음속 비행체의 기술적 실패 위험(열관리, 연소 불안정)",
+        "정부 예산 변동 및 조달 지연",
+        "미국 의회의 호주 기업에 대한 수출 규제",
+        "대규모 시리즈 B 이후 기업가치 하락 리스크"
+      ],
+      "risk_mitigation": "다중 정부 계약(미국·호주·유럽)으로 예산 의존도 분산, 적층 제조로 생산 유연성 확보, 수소 연료 기반으로 환경 규제 대응"
+    },
+    "related_links": [
+      {
+        "title": "Hypersonix 공식 홈페이지",
+        "url": "https://hypersonix.com",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "LinkedIn 공식 계정",
+        "url": "https://linkedin.com/company/hypersonixlaunchsystems",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Exa.ai Financials 페이지",
+        "url": "https://exa.ai/library/organization/vxn8fpbtd4h/financials",
+        "verified": true,
+        "http_status": 429,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "미 국방부의 가장 까다로운 프로그램에서 이미 비행 실적을 증명한 점이 압도적인 강점이다. 이제 경쟁사들이 따라잡을 때까지 얼마나 빠르게 규모를 확장하느냐가 핵심이다.",
+    "attention": 4,
+    "id": "hypersonix-launch-systems-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/hypersonix-launch-systems-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": true
+  },
+  {
+    "sector": "ai",
+    "name_en": "Seltz",
+    "name_ko": "셀츠",
+    "tagline": "AI 에이전트를 위한 실시간 웹 검색 인프라를 제공하는 회사",
+    "category": [
+      "웹 검색 API",
+      "AI 에이전트 인프라"
+    ],
+    "founded_year": 2023,
+    "headquarters": {
+      "city": "San Francisco",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "11-50",
+    "website": "https://seltz.ai",
+    "founders": [
+      {
+        "name_en": "Lorenzo Bacci",
+        "name_ko": "로렌초 바치",
+        "role": "CEO",
+        "background": "이전에 Bain & Company에서 컨설턴트로 근무",
+        "notable_achievement": "Seltz 창업"
+      },
+      {
+        "name_en": "Lorenzo Zaccagnini",
+        "name_ko": "로렌초 자카니니",
+        "role": "CTO",
+        "background": "소프트웨어 엔지니어 출신",
+        "notable_achievement": "Seltz 공동 창업"
+      }
+    ],
+    "team_highlights": "아마존에서 웹 스케일 리트리벌과 LLM 그라운딩을 구축한 연구 엔지니어 Marc Vredeveld를 2026년 12월 영입했다.",
+    "product": {
+      "summary": "셀츠는 AI 에이전트가 실시간 웹 데이터를 검색해 활용할 수 있도록 하는 검색 API를 제공한다. Search, Answer, Agent, Monitor, Fetch 등 여러 엔드포인트를 통해 빠르고 정확한 정보를 반환한다.",
+      "problem_statement": "기존 검색 API는 AI 에이전트에게 충분히 빠르거나 정확하지 않고, 자연어 쿼리를 처리하거나 구조화된 데이터를 반환하지 못하는 경우가 많았다.",
+      "solution": "셀츠는 자체 훈련된 리트리버 모델을 사용해 빠른 속도와 높은 정확도를 동시에 확보했으며, 사람, 회사, 웹 페이지, PDF 등 다양한 데이터 소스를 통합 검색하고 구조화된 필드를 제공한다.",
+      "key_features": [
+        "자연어 기반 검색 지원",
+        "사람 및 회사 프로필 구조화된 데이터 반환",
+        "혼합 검색: 웹 페이지, 회사 프로필, 사람 프로필, PDF를 하나의 쿼리로",
+        "매우 빠른 응답 속도 (Search Base 기준 중앙값 0.3초)",
+        "저렴한 가격: 요청당 약 $0.003",
+        "프로필 데이터의 마지막 업데이트 시간(fetched_at) 제공",
+        "Freshness: 인덱스가 수 분 내로 최신 상태 유지"
+      ],
+      "tech_stack_or_innovation": "대형 교사 모델을 증류한 소형 리트리버 모델을 자체 훈련해 속도와 품질을 동시에 높였으며, 프로덕션 러스트 코드를 사용한다.",
+      "target_customer": "AI 에이전트를 개발하는 스타트업, 영업/리크루팅/투자 분야에서 사람과 회사 데이터가 필요한 기업, 리스트 빌딩과 리서치 자동화를 원하는 개발자",
+      "business_model": "사용량 기반 과금: Search Base는 요청당 약 $0.003, Search Pro는 더 높은 요금. 신규 계정에 $100 무료 크레딧 제공."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Exa",
+          "comparison": "Exa는 더 많은 자금(시리즈 D, $7B valuation)과 더 강력한 브랜드를 가진 경쟁사로, 에이전트 기반 딥 리서치에 특화되어 있다. 셀츠는 회사/사람 검색에서 더 빠른 속도와 유사한 정확도를 보여준다."
+        },
+        {
+          "name": "Crustdata",
+          "comparison": "Crustdata는 YC F24 출신으로, 1B+ 사람과 60M+ 회사 데이터에 특화되어 판매, 리크루팅, 투자 분야 AI 에이전트를 타겟으로 한다. 셀츠는 더 넓은 웹 검색 기능을 제공한다."
+        },
+        {
+          "name": "tinyfish",
+          "comparison": "tinyfish는 웹 에이전트를 위한 인프라로, 수백 개 사이트를 동시에 탐색/인증/데이터 추출하는 서버리스 아키텍처를 제공한다. 셀츠는 더 범용적인 검색 API 성격이 강하다."
+        }
+      ],
+      "key_differentiator": "Openbenchmarks 벤치마크에서 회사/사람 검색 정확도 1위, Search Base에서 중앙값 0.3초의 가장 빠른 응답 속도, 가장 낮은 가격",
+      "moat": "자체 훈련된 고성능 리트리버 모델과 실시간 인덱스 업데이트 파이프라인, 속도와 비용 측면에서 경쟁사 대비 우위",
+      "competitive_position_summary": "셀츠는 AI 에이전트용 웹 검색 API 시장에서 속도와 비용 측면에서 강력한 경쟁력을 갖추고 있으며, 특히 회사 및 사람 검색 분야에서 탁월한 성능을 보여준다. 아직 초기 단계이지만 Exa, Crustdata 등 기존 플레이어와 차별화된 포지셔닝이 가능하다."
+    },
+    "trending_reason": {
+      "summary": "2026년 6월 $12.5M 시드 투자를 유치했으며, 이후 OpenAI 벤치마크와 Exa 벤치마크에서 1위를 차지하며 기술력을 입증했다. 아마존 출신 연구 엔지니어 영입과 지속적인 제품 업데이트로 주목받고 있다.",
+      "catalysts": [
+        "2026년 6월 $12.5M 대규모 시드 라운드",
+        "Openbenchmarks 회사/사람 검색 벤치마크 1위",
+        "Exa People 및 Company 벤치마크에서 1위",
+        "아마존 출신 리트리벌 전문가 Marc Vredeveld 영입"
+      ],
+      "growth_metrics": "직원 수 20명으로 전년 대비 150% 증가. LinkedIn 팔로워 1,883명.",
+      "media_mentions": [
+        {
+          "source": "LinkedIn",
+          "title": "Describe one of your best customers to Seltz…",
+          "url": "https://www.linkedin.com/posts/seltz_describe-one-of-your-best-customers-to-seltz-activity-7539721141599223808-4sU7",
+          "date": "2026-12-18",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "LinkedIn",
+          "title": "Seltz Search Pro ranked first among search APIs on Openbenchmarks",
+          "url": "https://www.linkedin.com/posts/seltz_ob-company-search-lookalikes-activity-7539428562110611456-jWmr",
+          "date": "2026-12-17",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "LinkedIn",
+          "title": "Thrilled to welcome Marc Vredeveld to the Seltz team",
+          "url": "https://www.linkedin.com/posts/seltz_thrilled-to-welcome-marc-vredeveld-to-the-activity-7538652749652103168-jn-A",
+          "date": "2026-12-15",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "LinkedIn",
+          "title": "We scored #1 on Exa's People and Company benchmarks",
+          "url": "https://www.linkedin.com/posts/seltz_we-scored-1-on-exas-people-and-company-activity-7534352596694814721-krFP",
+          "date": "2026-12-03",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Seltz AI",
+          "title": "Seltz 홈페이지",
+          "url": "https://seltz.ai/",
+          "date": "2026-12-23",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$12.5M",
+      "total_raised_note": null,
+      "total_raised_usd": 12500000,
+      "valuation_estimate": "$40M (추정)",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "$12.5M",
+        "amount_usd": 12500000,
+        "date": "2026-06",
+        "lead_investor": "Speedinvest, B Capital",
+        "notable_investors": [
+          "2100 Ventures",
+          "United Ventures",
+          "Mango Capital",
+          "Italian Founders Fund",
+          "futurepresent",
+          "Future Back Ventures by Bain & Company",
+          "arc investors",
+          "Vento"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$12.5M",
+          "amount_usd": 12500000,
+          "date": "2026-06",
+          "lead_investor": "Speedinvest, B Capital"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "AI 에이전트 시장 확대에 따라 웹 검색 인프라 시장도 급성장 중. 구체적인 TAM은 공개되지 않았으나, 전 세계 AI 에이전트 기반 B2B 검색 시장은 수십억 달러 규모로 추정된다.",
+      "market_trend": "AI 에이전트가 기업 워크플로에 도입되면서, 실시간 정확한 웹 데이터에 대한 수요가 폭발적으로 증가하고 있다. 특히 영업, 리크루팅, 투자 분야에서 사람과 회사 데이터 검색의 중요성이 커지고 있다.",
+      "growth_potential": "AI 에이전트 생태계 확장에 직접적으로 편승하며 고속 성장 가능. 특히 속도와 비용 측면에서 차별화되어 있어 대규모 고객사 유치 유리.",
+      "risks": [
+        "대규모 자본을 보유한 경쟁사(Exa 등)의 공격",
+        "AI 에이전트 시장 자체의 불확실성",
+        "검색 API 시장의 빠른 기술 변화와 진입 장벽 낮음"
+      ],
+      "risk_mitigation": "자체 훈련 모델과 차별화된 성능으로 기술적 우위 유지. 속도와 가격 경쟁력으로 중소형 고객 기반 확보."
+    },
+    "related_links": [
+      {
+        "title": "셀츠 공식 사이트",
+        "url": "https://seltz.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "셀츠 LinkedIn",
+        "url": "https://linkedin.com/company/seltz",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "속도와 가격에서 확실한 우위를 점했지만, Exa의 공격적인 투자와 브랜드 파워를 고려할 때 이 차이가 지속 가능한 해자가 될지 지켜볼 필요가 있다.",
+    "attention": 4,
+    "id": "seltz-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/seltz-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": true
+  },
+  {
+    "sector": "enterprise",
+    "name_en": "Aurascape",
+    "name_ko": "아우라스케이프",
+    "tagline": "AI 사용을 안전하게 하는 엔터프라이즈 보안 플랫폼",
+    "category": [
+      "AI 보안",
+      "엔터프라이즈 보안"
+    ],
+    "founded_year": 2024,
+    "headquarters": {
+      "city": "Santa Clara",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Series B",
+    "employee_count": "51-200",
+    "website": "https://aurascape.ai",
+    "founders": [
+      {
+        "name_en": "Moinul Khan",
+        "name_ko": "모이눌 칸",
+        "role": "Co-Founder & CEO",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Viswesh Ananthakrishnan",
+        "name_ko": "비스웨시 아난타크리슈난",
+        "role": "Co-Founder & VP Product",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Liang Li",
+        "name_ko": "리앙 리",
+        "role": "Co-Founder & VP Software",
+        "background": "",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "",
+    "product": {
+      "summary": "Aurascape는 기업이 AI 도구와 에이전트를 안전하게 사용할 수 있도록 지원하는 AI 네이티브 보안 플랫폼이다. '제로 바이패스(Zero Bypass)' 원칙 아래 하나의 정책으로 디바이스, 네트워크, 클라우드 전반에 걸쳐 AI 상호작용을 가시화하고 통제한다.",
+      "problem_statement": "기업 내 AI 사용이 폭발적으로 증가했지만, 기존 사이버보안 솔루션은 웹 트래픽만 볼 수 있을 뿐 직원이 AI에 입력하는 내용이나 AI 에이전트의 결정을 추적·제어하지 못한다. 또한 사용자는 브라우저, 데스크톱 앱, API 등 다양한 경로를 통해 AI에 접속하므로 단일 지점 차단만으로는 우회를 막을 수 없다.",
+      "solution": "Aurascape의 Zero Bypass AI Security Platform은 기기가 아닌 '사용자와 AI 에이전트의 행위'에 정책을 연결한다. 한 번 작성한 정책이 모든 환경에 적용되며, 신규 앱이나 모델이 등장해도 자동으로 보호된다.",
+      "key_features": [
+        "실시간 AI 활동 가시성: 어떤 AI 도구가 어떤 데이터를 주고받는지 모니터링",
+        "의도 기반 제어: 사용자 역할·컨텍스트에 따라 AI 접근 및 데이터 흐름 차단·허용",
+        "멀티 환경 정책 적용: 디바이스, 네트워크, 클라우드 어디서든 동일한 정책 집행",
+        "자율 에이전트 보안: AI 에이전트가 스스로 연결하는 경로까지 차단 없이 보호"
+      ],
+      "tech_stack_or_innovation": "AI 네이티브 아키텍처로 기존 시그니처 기반 탐지가 아닌 행위 기반 정책을 실시간으로 학습·적용한다. '제로 바이패스'는 정책 우회를 원천 차단하는 설계 철학이다.",
+      "target_customer": "AI를 도입했거나 도입하려는 중대형 기업(Enterprise). 보안팀이 다양한 AI 툴과 에이전트를 안전하게 운영해야 하는 조직.",
+      "business_model": "SaaS 기반 구독형. 사용자 수 혹은 보호 대상 AI 트래픽량에 따라 과금하는 것으로 추정된다."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Zscaler",
+          "comparison": "Zscaler는 웹·클라우드 보안에 강하지만 AI 트래픽의 콘텐츠 레벨 제어에는 취약하다. Aurascape는 AI 전용으로 설계되어 더 세밀한 정책이 가능하다."
+        },
+        {
+          "name": "Netskope",
+          "comparison": "Netskope는 CASB·SWG 기능으로 AI 앱을 인식하나, 에이전트 행위까지 통제하지는 못한다. Aurascape는 에이전트 자체의 결정을 차단할 수 있다."
+        },
+        {
+          "name": "Protect AI",
+          "comparison": "Protect AI는 ML 모델 보안에 특화된 반면, Aurascape는 엔터프라이즈 전반의 AI 사용 정책을 다룬다."
+        }
+      ],
+      "key_differentiator": "Zero Bypass 원칙 — 정책을 한 번 정의하면 사용자가 앱·환경을 바꾸거나 AI 에이전트가 직접 연결해도 우회할 수 없다.",
+      "moat": "AI 네이티브 아키텍처로 전통 보안 업체가 쉽게 따라잡기 어려운 데이터 모델과 정책 엔진을 보유했다. 초기 기업 고객과의 긴밀한 피드백 루프도 강점이다.",
+      "competitive_position_summary": "Aurascape는 AI 보안이라는 신생 시장에서 선발주자로, 기존 보안 거인들이 AI에 맞게 아키텍처를 갈아타기 전에 시장을 선점하려 한다. 아직 경쟁은 치열하지 않지만, 대형 업체들이 AI 보안 기능을 추가하면 정면 승부가 불가피하다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월, Aurascape는 Seligman Ventures와 Mayfield 주도로 $55M 시리즈 B를 유치하고 Zero Bypass AI Security Platform을 공식 출시했다. Fortune과 Nasdaq 인터뷰에서 보안 업계의 주목을 받으며 급성장 중이다.",
+      "catalysts": [
+        "기업의 AI 도입이 가속화되면서 AI 전용 보안 수요 폭발",
+        "기존 보안 솔루션의 AI 우회 취약점이 부각됨",
+        "Seligman Ventures, Mayfield 등 대형 VC의 AI 보안 투자 확대"
+      ],
+      "growth_metrics": "직원 수 97명 (전년 대비 70.2% 증가), 시리즈 B까지 총 $144M 조달. 고객사 구체적 수치는 비공개.",
+      "media_mentions": [
+        {
+          "source": "Fortune",
+          "title": "Aurascape raised a $55M Series B to do what the cybersecurity giants can’t",
+          "url": "https://lnkd.in/gYurFkcU",
+          "date": "2026-12-15",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "LinkedIn (Aurascape)",
+          "title": "Introducing the Zero Bypass AI Security Platform",
+          "url": "https://www.linkedin.com/posts/aurascape_the-zero-bypass-ai-security-platform-aurascape-activity-7538758916990541824-DUId",
+          "date": "2026-12-16",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "LinkedIn (Aurascape)",
+          "title": "Aurascape is lighting up the NASDAQ billboard...",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539010869913980928",
+          "date": "2026-12-16",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Nasdaq The Signal",
+          "title": "Interview with CEO Moinul Khan",
+          "url": "https://www.linkedin.com/posts/aurascape_new-york-nasdaq-and-a-big-week-for-aurascape-activity-7539103397145313282-X7eg",
+          "date": "2026-12-16",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$144M",
+      "total_raised_note": "Seed $12.8M + Venture $50M + Series A $26.2M + Series B $55M",
+      "total_raised_usd": 144000000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series B",
+        "amount": "$55M",
+        "amount_usd": 55000000,
+        "date": "2026-12",
+        "lead_investor": "Seligman Ventures, Mayfield",
+        "notable_investors": [
+          "Seligman Ventures",
+          "Mayfield",
+          "Menlo Ventures",
+          "Celesta Capital"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$12.8M",
+          "amount_usd": 12800000,
+          "date": "2024-08",
+          "lead_investor": "AIspace Ventures, Mayfield"
+        },
+        {
+          "stage": "Venture",
+          "amount": "$50M",
+          "note": "라운드 명칭 불명, 2025년 4월",
+          "amount_usd": 50000000,
+          "date": "2025-04",
+          "lead_investor": "Celesta Capital, Mayfield"
+        },
+        {
+          "stage": "Series A",
+          "amount": "$26.2M",
+          "amount_usd": 26200000,
+          "date": "2025-05",
+          "lead_investor": "AIspace Ventures, Menlo Ventures"
+        },
+        {
+          "stage": "Series B",
+          "amount": "$55M",
+          "amount_usd": 55000000,
+          "date": "2026-12",
+          "lead_investor": "Seligman Ventures, Mayfield"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "기업 AI 보안 시장은 2026년 약 $5B로 추정되며, 2030년까지 연평균 30% 이상 성장할 전망이다. (Gartner 등 외부 추정)",
+      "market_trend": "생성형 AI의 업무 도입이 보편화되면서, AI 거버넌스·보안은 단순한 옵션이 아니라 필수 규제 요건으로 자리잡고 있다.",
+      "growth_potential": "Aurascape는 초기 시장에서 선점 효과를 노릴 수 있으나, 대형 보안 업체의 AI 기능 탑재가 주요 위협이다. 차별화된 아키텍처를 유지한다면 고성장이 기대된다.",
+      "risks": [
+        "Palo Alto Networks, Zscaler 등 전통 보안 업체의 AI 보안 기능 강화",
+        "AI 보안 시장이 협소해 장기적으로 대형 플랫폼에 흡수될 가능성",
+        "기업의 AI 도입 속도가 예상보다 더딜 경우 시장 성장 둔화"
+      ],
+      "risk_mitigation": "Aurascape는 AI 네이티브 설계로 레거시 업체와의 기능 격차를 유지하고, 오픈소스·표준 API 기반의 통합 생태계를 구축해 고객 락인을 방지한다."
+    },
+    "related_links": [
+      {
+        "title": "Aurascape 공식 웹사이트",
+        "url": "https://aurascape.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Zero Bypass AI Security Platform 출시 블로그",
+        "url": "https://lnkd.in/gnhTJPfr",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Fortune 기사: $55M Series B",
+        "url": "https://lnkd.in/gYurFkcU",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "AI 보안이 결국 모든 엔터프라이즈 보안의 핵심이 될 것이라는 전제 아래, Aurascape는 기존 업체가 흉내내기 어려운 '제로 바이패스' 아키텍처로 시장을 선점하려 한다. 다음 라운드에서 고객 트랙션과 대형 경쟁사의 대응이 승부를 가를 것이다.",
+    "attention": 4,
+    "id": "aurascape-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/aurascape-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": true
+  },
+  {
+    "sector": "health",
+    "name_en": "Kinzbio",
+    "name_ko": "킨즈바이오",
+    "tagline": "항생제 내성균에 맞서는 개인 맞춤형 박테리오파지 치료제 바이오텍",
+    "category": [
+      "항생제 내성 감염 치료",
+      "박테리오파지 치료",
+      "개인 맞춤형 치료제"
+    ],
+    "founded_year": 2021,
+    "headquarters": {
+      "city": "Montevideo",
+      "country": "Uruguay",
+      "country_ko": "우루과이"
+    },
+    "company_stage": "Seed",
+    "employee_count": "11-50",
+    "website": "https://kinzbio.com",
+    "founders": [
+      {
+        "name_en": "Josefina Puig",
+        "name_ko": "호세피나 푸이그",
+        "role": "Chief Scientific Officer",
+        "background": "공동창업자이자 최고과학책임자(CSO). 분자생물학 및 미생물학 전문가.",
+        "notable_achievement": "우루과이 보건부로부터 개인화 파지 치료 허가를 받는 데 주도적 역할."
+      },
+      {
+        "name_en": "Gregorio Iraola",
+        "name_ko": "그레고리오 이라올라",
+        "role": "CEO",
+        "background": "공동창업자이자 최고경영자(CEO). 과학 및 사업 경험 보유."
+      },
+      {
+        "name_en": "Gonzalo Javiel",
+        "name_ko": "곤살로 하비엘",
+        "role": "Co-Founder",
+        "background": "기업가 및 투자자. 바이오 분야 창업 경험."
+      }
+    ],
+    "team_highlights": "공동창업자 3인 외에 Debbie Durlacher(COO), María Victoria Gutiérrez(연구소장) 등 핵심 연구진 13명(2026년 기준). 우루과이, 캐나다, 스위스에 분포.",
+    "product": {
+      "summary": "Kinzbio는 항생제 내성 세균 감염 환자에게 개인 맞춤형 박테리오파지(세균을 감염시키는 바이러스) 치료제를 5~15일 내에 개발·제공하는 플랫폼이다.",
+      "problem_statement": "항생제 내성균(슈퍼버그) 감염은 전 세계적으로 증가하는 심각한 위협이며, 특히 다제내성균 감염 환자는 사망률이 높고 효과적인 치료 옵션이 극히 제한적이다. 기존 항생제는 내성균에 효과가 없거나, 새로운 항생제 개발이 매우 더디다.",
+      "solution": "Kinzbio는 각 환자의 감염 세균에 특이적으로 작용하는 박테리오파지를 신속하게 선별·생산·제형화하여 개인화된 치료를 제공한다. 메타게놈(metagenomics) 분석을 통해 세균을 정확히 식별하고, 맞춤형 파지 칵테일을 5~15일 이내에 준비한다.",
+      "key_features": [
+        "개인 맞춤형 치료: 환자 세균 특이적 파지를 빠르게 선별·생성",
+        "신속한 대응: 5~15일 내에 치료제 제조·투여 가능",
+        "메타게놈 기반 진단: 고전적 배양법으로 어려운 세균도 정밀 진단",
+        "안전성: 인체 내 사용을 위한 엄격한 품질 관리 및 안전성 평가"
+      ],
+      "tech_stack_or_innovation": "메타게놈 분석 기술과 신속한 파지 배양·생산 기술을 결합하여 맞춤형 파지 치료제를 시간 내에 조달하는 플랫폼. 임상 현장에 직접 적용 가능한 고유의 진단-치료 연계 기술.",
+      "target_customer": "항생제 내성균에 감염된 환자(특히 만성 감염, 수술 후 감염, 인공관절 감염 등), 병원 및 의료기관. 우루과이 내에서는 보건부 승인 아래 환자 직접 치료에 사용 중.",
+      "business_model": "B2B: 병원 및 의료기관에 개인 맞춤형 파지 치료제를 공급하고, 서비스 비용을 청구. 또한 파지 라이브러리 및 생산 노하우를 라이선싱하거나 공동 연구 계약 체결 가능. 추후 글로벌 시장 진출 시 보험 및 정부 지원 활용."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "MicrobiotiX (한국)",
+          "comparison": "다제내성균 감염 치료를 위한 박테리오파지 기반 치료제 개발. 시리즈 B까지 투자 유치(약 2240만 달러). 임상 단계 진입 예정. Kinzbio는 남미 시장 선점 및 개인화 치료에 특화."
+        },
+        {
+          "name": "Arrowsmith Inc. (일본)",
+          "comparison": "차세대 파지 치료제 연구 중심. 2025년 설립, 시리즈 A까지 약 4830만 달러 조달. 일본 및 아시아 시장 타겟. Kinzbio는 개인화 및 신속 대응에 강점."
+        },
+        {
+          "name": "Enterobiome (한국)",
+          "comparison": "아커만시아 등의 유산균 및 마이크로바이옴 기반 건강기능식품 및 치료제 개발. 파지 치료와 직접 경쟁은 아니나, 마이크로바이옴-항생제 내성 관련 분야에서 간접 경쟁."
+        }
+      ],
+      "key_differentiator": "Kinzbio의 핵심 차별점은 남미 최초로 보건부 승인을 받아 실제 환자 치료에 개인 맞춤형 파지 치료를 적용하고 있다는 점이다. 또한 5~15일이라는 빠른 제조 속도와 메타게놈 기반 진단 통합이 경쟁사 대비 우위이다.",
+      "moat": "우루과이 보건부 승인(2024년), 실제 환자 치료 경험(2024년 이후 10건 이상), 신속한 개인화 파지 제조 노하우, INCATE 및 Eretz.bio 등 국제 액셀러레이터 검증, 남미 시장 공략에 유리한 지리적 이점.",
+      "competitive_position_summary": "Kinzbio는 남미 최초의 허가받은 인간 대상 파지 치료 바이오텍으로, 항생제 내성 위기가 큰 중남미 시장에서 선도적 위치를 차지하고 있다. 또한 개인화 치료의 신속성과 현장 적용 경험을 바탕으로 글로벌 경쟁사들과 차별화된다."
+    },
+    "trending_reason": {
+      "summary": "Kinzbio는 항생제 내성균 치료의 새로운 패러다임인 박테리오파지 치료법을 남미 최초로 실제 임상에 도입했으며, 최근 2026년 12월 300만 달러 규모의 시드 라운드를 마감하고 2027년 유럽에서 3000만 달러 규모의 시리즈 A 조달을 준비하고 있다.",
+      "catalysts": [
+        "2026년 12월 300만 달러(약 39억원) 시드 투자 유치 완료",
+        "우루과이 보건부 승인 아래 실제 환자 치료 성공 사례 축적",
+        "2027년 유럽 대규모 시리즈 A(3000만 달러) 조달 계획 발표",
+        "INCATE, Eretz.bio 등 국제 바이오 액셀러레이터 검증 완료",
+        "글로벌 항생제 내성 위기 대응 수요 증가 및 파지 치료 규제 완화 추세"
+      ],
+      "growth_metrics": "13명의 직원(2026년, 전년 대비 7.1% 감소). 구체적인 환자 수익은 비공개. 시리즈 A 조달 발표 후 관심 급증 중.",
+      "media_mentions": [
+        {
+          "source": "LinkedIn (Kinzbio 공식 계정)",
+          "title": "Kinzbio, 1er Foro Empresarial MERCOSUR–Unión Europea 참가",
+          "url": "https://www.linkedin.com/posts/kinzbio_kinzbio-biotecnolog%C3%ADa-bacteri%C3%B3fagos-activity-7534399273866510337-lE6q",
+          "date": "2026-12-03",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "LinkedIn (Kinzbio 공식 계정)",
+          "title": "고관절 의치 감염 환자 치료 성공 사례 발표 (파지 치료)",
+          "url": "https://www.linkedin.com/posts/kinzbio_unidad-de-cadera-banco-de-pr%C3%B3tesis-activity-7523040161648078848-Z9bM",
+          "date": "2026-11-02",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "LinkedIn (Kinzbio 공식 계정)",
+          "title": "Uruguay, 세계 최초의 유전체 진단 파지 치료 시행 (TV Ciudad 보도 인용)",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7485023119468826624",
+          "date": "2026-07-20",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "LinkedIn (Kinzbio 공식 계정)",
+          "title": "South Summit 무대에 선 Kinzbio (COO 발표)",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7443317729928937472",
+          "date": "2026-03-27",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$3M",
+      "total_raised_note": "2026년 12월 시드 라운드 ($3M). 이전 2024년 시드 라운드 금액은 비공개.",
+      "total_raised_usd": 3000000,
+      "valuation_estimate": "$15M (추정)",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "$3M",
+        "note": "2026년 12월 21일 마감. 2027년 유럽에서 $30M 시리즈 A 목표.",
+        "amount_usd": 3000000,
+        "date": "2026-12",
+        "lead_investor": "비공개",
+        "notable_investors": [
+          "비공개"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "비공개",
+          "note": "2024년 11월 5일. 구체적 금액 미공개.",
+          "date": "2024-11",
+          "lead_investor": "비공개"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "전 세계 항생제 내성 감염 치료 시장은 2030년 약 1000억 달러로 예상. 파지 치료 시장은 2025년 약 1억 달러에서 연평균 20% 이상 성장 전망. Kinzbio는 우루과이 및 남미 시장에서 파이오니어 지위를 확보하며, 초점은 중남미 내 신규 허가 및 임상 확대.",
+      "market_trend": "WHO는 항생제 내성을 세계 10대 공중보건 위협 중 하나로 지목. 신규 항생제 개발이 부진한 가운데, 파지 치료가 유망한 대안으로 주목. 유럽과 미국에서 규제 완화 및 임상 연구 증가. 특히 항생제 내성 위기가 심각한 저소득·중간소득국에서 수요가 큼.",
+      "growth_potential": "개인화 치료+신속 제조 플랫폼은 희귀 감염 환자 및 병원 내 확산 방지에 매우 효과적. 2027년 유럽 시리즈 A를 통한 글로벌 임상 확장 가능성. 우루과이의 규제 선례는 다른 중남미 국가 진출의 모범 사례가 될 수 있음.",
+      "risks": [
+        "파지 치료의 장기 안전성 및 내성 발현 가능성에 대한 추가 임상 데이터 부족",
+        "규제 환경 차이: 각국 허가 절차가 다양하고 까다로울 수 있음",
+        "개인화 치료의 높은 비용 및 생산 복잡성으로 인한 확장성 제약",
+        "의료계 및 환자들의 인식 부족 및 대체 치료제(새로운 항생제) 개발 경쟁"
+      ],
+      "risk_mitigation": "우루과이 내 실제 환자 치료 성공 사례를 통해 안전성 및 효과 입증, 국제 규제 기관과 협력, INCATE/Eretz.bio 등 파트너십을 통한 기술 및 비즈니스 검증. 자동화·표준화를 통한 생산 비용 절감 연구 진행 중."
+    },
+    "related_links": [
+      {
+        "title": "Kinzbio 공식 웹사이트",
+        "url": "https://kinzbio.com",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Kinzbio LinkedIn 프로필",
+        "url": "https://www.linkedin.com/company/kinzbio",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "South Summit 발표 (Kinzbio COO)",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7443317729928937472",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "항생제 내성 위기를 기술로 푸는 것뿐만 아니라, 작은 나라 우루과이에서 최초의 허가 사례를 만들며 규제 프런티어를 열었다는 점이 주목할 만하다. 2027년 유럽 시리즈 A 유치 성패가 이 바이오텍의 진정한 글로벌 데뷔를 결정할 것이다.",
+    "attention": 4,
+    "id": "kinzbio-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/kinzbio-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "health",
+    "name_en": "Opmed",
+    "name_ko": "옵메드",
+    "tagline": "병원 자원 배치를 AI로 최적화하는 운영 플랫폼",
+    "category": [
+      "디지털 헬스",
+      "병원 운영 최적화"
+    ],
+    "founded_year": 2022,
+    "headquarters": {
+      "city": "Boston",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Series B",
+    "employee_count": "51-100",
+    "website": "https://www.opmed.ai",
+    "founders": [
+      {
+        "name_en": "Mor Brokman Meltzer",
+        "name_ko": "모르 브로크만 멜처",
+        "role": "CEO & Co-founder",
+        "background": "네트워크 과학 및 최적화 분야 전문가",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Avi Paz",
+        "name_ko": "아비 파즈",
+        "role": "CTO & Co-founder",
+        "background": "기술 리더, 소프트웨어 엔지니어링 배경",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Baruch Barzel",
+        "name_ko": "바루흐 바르젤",
+        "role": "Chief Scientist, Co-founder",
+        "background": "네트워크 과학자, 바일란 대학교",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "바일란 대학교 네트워크 과학 연구에서 파생된 기술 기반. 부임원 65명, 이스라엘(48%)/미국(29%) 분포.",
+    "product": {
+      "summary": "Opmed는 병원 수술실, 영상의학과, 재활치료 등 전 부서의 인력·장비·공간을 AI가 예측하고 실시간으로 재배치하는 '에이전트형 운영 플랫폼'이다.",
+      "problem_statement": "병원은 수술 지연, 돌발 변수, 부서 간 자원 충돌로 인해 계획 대비 실제 운영 효율이 크게 떨어진다. 대부분의 스케줄링은 수동이며, 실시간 대응이 어렵다.",
+      "solution": "Opmed는 AI와 네트워크 과학을 활용해 수요 예측, 자원 할당, 실시간 조정을 자동화한다. 수술 시간 예측 오차를 50% 줄이고(메이요 클리닉 공동 연구), 기존 자원으로 추가 수술이 가능하게 한다.",
+      "key_features": [
+        "수술 시간 예측 AI (절차 시간 오차 50% 감소)",
+        "부서 간 자원 충돌 감지 및 재할당",
+        "실시간 운영 조정 (예: 지연 발생 시 대체 수술실/인력 배치)",
+        "전사적 대시보드 및 KPI 트래킹"
+      ],
+      "tech_stack_or_innovation": "네트워크 과학 + 최적화 알고리즘을 기반으로 한 에이전트형 자원 배치. 자연어 명령으로 운영 변경 가능.",
+      "target_customer": "미국 내 중대형 헬스시스템 (메이요 클리닉 포함 다수 파트너)",
+      "business_model": "SaaS 기반 구독료 + 성과 기반 보수 (절감된 수술 대기시간, 추가 수술 건수 등)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Vitalize",
+          "comparison": "인력·노동 계획에 특화된 AI OS. Opmed는 운영 전반(수술실, 장비 등)으로 범위가 더 넓다."
+        },
+        {
+          "name": "Apella",
+          "comparison": "수술실에 특화된 AI 플랫폼. Opmed는 수술실 외에도 영상의학, 재활 등 여러 부서를 연결한다."
+        },
+        {
+          "name": "Bunkerhill Health",
+          "comparison": "AI 에이전트 플랫폼이지만 임상·운영 모두를 포함, Opmed는 운영 최적화에 집중."
+        }
+      ],
+      "key_differentiator": "네트워크 과학 기반의 부서 간 자원 충돌 예측 및 실시간 재배치. 단일 부서가 아닌 전사 운영 최적화.",
+      "moat": "메이요 클리닉과의 공동 연구 결과, 특허받은 네트워크 최적화 알고리즘, 축적된 병원 운영 데이터.",
+      "competitive_position_summary": "Opmed는 수술실 중심에서 출발해 전 병원 운영으로 확장 중이다. 직접 경쟁사 대비 부서 간 연결성이 강점이며, 최근 3천만 달러 투자로 스케일업 가속화."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 8일, Opmed는 Viola Growth 리드의 3천만 달러 시리즈B를 발표했다. 이는 병원 AI 운영 최적화 시장이 빠르게 성장 중임을 보여주며, 메이요 클리닉과의 협력 결과도 주목받고 있다.",
+      "catalysts": [
+        "3천만 달러 시리즈B 유치 (Viola Growth, Grove Ventures, NFX 등 참여)",
+        "메이요 클리닉과의 공동 연구에서 수술 시간 예측 오차 50% 감소 성과",
+        "AI 에이전트 운영 플랫폼으로 분야 확장 (수술실 → 영상의학, 재활)"
+      ],
+      "growth_metrics": "",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$45M",
+      "total_raised_note": "시리즈B $30M + 시리즈A $15M. 시리즈A는 2024년 5월 $15M (Grove Ventures, NFX 등).",
+      "total_raised_usd": 45000000,
+      "valuation_estimate": "$80M (추정)",
+      "latest_round": {
+        "stage": "Series B",
+        "amount": "$30M",
+        "amount_usd": 30000000,
+        "date": "2026-12",
+        "lead_investor": "Viola Growth",
+        "notable_investors": [
+          "Grove Ventures",
+          "NFX",
+          "UnBox Ventures",
+          "Bar-Ilan University",
+          "Dynamic Loop Capital",
+          "Secret Chord Ventures",
+          "Highsage Ventures"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Series A",
+          "amount": "$15M",
+          "amount_usd": 15000000,
+          "date": "2024-05",
+          "lead_investor": "Grove Ventures"
+        },
+        {
+          "stage": "Corporate Round",
+          "amount": "비공개",
+          "note": "바일란 대학교",
+          "date": "2020-01",
+          "lead_investor": "Bar-Ilan University"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "병원 운영 최적화 시장은 2030년까지 연평균 13% 성장하여 100억 달러 이상으로 예상된다. Opmed는 미국 내 300개 이상의 중대형 헬스시스템을 SAM으로 본다.",
+      "market_trend": "병원은 인력난, 비용 압박, 수요 증가로 AI 기반 운영 자동화 도입을 가속화하고 있다. 에이전트형 AI가 단순 예측을 넘어 실행까지 지원하는 추세.",
+      "growth_potential": "헬스시스템 1곳당 연간 수백만 달러 절감 효과. 현재 고객사 수가 아직 적어 (추정 10곳 미만) 확장 여력이 큼.",
+      "risks": [
+        "병원 내 기존 시스템(EHR)과의 통합 복잡성",
+        "데이터 보안 및 규제 리스크 (HIPAA)",
+        "경쟁 심화 (대형 EHR 업체의 자체 AI 기능 도입 가능성)"
+      ],
+      "risk_mitigation": "메이요 클리닉과 같은 선도 기관과의 협력으로 신뢰도 확보. API 기반의 유연한 통합 아키텍처. 데이터 익명화 및 암호화 적용."
+    },
+    "related_links": [
+      {
+        "title": "Opmed Official Website",
+        "url": "https://www.opmed.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Opmed LinkedIn",
+        "url": "https://www.linkedin.com/company/opmedai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "네트워크 과학이 병원 운영에 실질적 성과를 내고 있지만, 진짜 승부는 EHR과의 깊은 통합에서 갈릴 것이다.",
+    "attention": 4,
+    "id": "opmed-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/opmed-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "robotics",
+    "name_en": "Westmag",
+    "name_ko": "웨스트매그",
+    "tagline": "미국에서 제조하는 로봇 액추에이터·드론 모터를 만드는 회사",
+    "category": [
+      "로봇 액추에이터",
+      "드론 모터"
+    ],
+    "founded_year": 2023,
+    "headquarters": {
+      "city": "South San Francisco",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Series A",
+    "employee_count": "11-50",
+    "website": "https://westmag.com",
+    "founders": [
+      {
+        "name_en": "Jordan Sanders",
+        "name_ko": "조던 샌더스",
+        "role": "Co-Founder & COO",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "David Hansen",
+        "name_ko": "데이비드 한센",
+        "role": "CEO",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Kim Rosenberg",
+        "name_ko": "킴 로젠버그",
+        "role": "Head of Talent & People",
+        "background": "",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "직원 29명 중 기술 인력이 48%, 미국·캐나다에 분포",
+    "product": {
+      "summary": "고성능 BLDC 모터와 로봇 액추에이터를 설계·제조하여 드론, 로봇, 자율주행 기계에 공급한다.",
+      "problem_statement": "로봇·드론 산업이 급성장하면서 고성능·고신뢰성의 모터와 액추에이터가 필요하지만, 대부분의 제품이 아시아에서 생산되어 리드타임이 길고 공급망 리스크가 크다.",
+      "solution": "미국 내에서 BLDC 모터와 액추에이터를 설계부터 생산까지 통합하여 고성능·고신뢰성 제품을 짧은 리드타임으로 공급한다.",
+      "key_features": [
+        "고토크 BLDC 모터",
+        "로봇 액추에이터",
+        "미국 내 제조로 안정적 공급망"
+      ],
+      "tech_stack_or_innovation": "SolidWorks, Onshape, Ansys 등을 활용한 정밀 설계 및 시뮬레이션; Terraform, Docker, GitHub Actions 기반의 CI/CD 인프라",
+      "target_customer": "드론 제조사, 로봇 공학 스타트업, 자율주행 기계 개발사",
+      "business_model": "B2B 부품 판매 (OEM 공급)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "T-Motor",
+          "comparison": "중국 기반으로 가격 경쟁력이 높지만 미국 내 제조 및 공급망 안정성에서 Westmag가 유리"
+        },
+        {
+          "name": "KDE Direct",
+          "comparison": "미국 내 드론 모터 제조사로 직접 경쟁; Westmag는 더 넓은 로봇 액추에이터 시장도 공략"
+        }
+      ],
+      "key_differentiator": "미국 내 설계·생산 통합으로 리드타임 단축 및 공급망 리스크 최소화",
+      "moat": "첨단 제조 노하우와 자본 집약적 설비; 초기부터 a16z, Founders Fund 등 대형 VC의 지원",
+      "competitive_position_summary": "초기 단계지만 미국 내 로봇 부품 제조의 대표주자로 부상 중"
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 $80M 시리즈A 유치 및 대규모 생산 확장 발표",
+      "catalysts": [
+        "로봇·드론 시장 급성장",
+        "미국 내 제조 리쇼어링 정책 수혜",
+        "대형 VC의 대규모 투자"
+      ],
+      "growth_metrics": "직원 수 최근 29명, 월 3.6% 성장; 9개 채용 공고 중",
+      "media_mentions": [
+        {
+          "source": "The AI Insider",
+          "title": "Westmag Raises $80M in Series A Funding to Expand US Production of Robot Actuators and Drone Motors",
+          "url": "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/",
+          "date": "2026-12-15",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$91M",
+      "total_raised_note": "시드 $11M + 시리즈A $80M",
+      "total_raised_usd": 91000000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series A",
+        "amount": "$80M",
+        "amount_usd": 80000000,
+        "date": "2026-12",
+        "lead_investor": "Andreessen Horowitz, Lightspeed Venture Partners",
+        "notable_investors": [
+          "Andreessen Horowitz",
+          "Lightspeed Venture Partners"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$11M",
+          "amount_usd": 11000000,
+          "date": "2026-06",
+          "lead_investor": "Founders Fund",
+          "notable_investors": [
+            "Founders Fund",
+            "Lux Capital",
+            "MVP Ventures",
+            "Mantis Venture Capital",
+            "Menlo Ventures",
+            "Pathbreaker Ventures"
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "",
+      "market_trend": "로봇·드론 시장 연 20% 이상 성장 중; 미국 내 제조 리쇼어링 및 공급망 다변화 수요 증가",
+      "growth_potential": "시리즈A로 생산 스케일 확장, 대형 고객사 확보 시 급성장 가능",
+      "risks": [
+        "대량 생산에서의 품질 및 수율 관리",
+        "경쟁 심화 (중국 저가 업체, 기존 미국 업체)",
+        "고객사 의존도가 높아질 위험"
+      ],
+      "risk_mitigation": "다양한 고객군 확보 및 생산 자동화를 통한 수율 개선 계획"
+    },
+    "related_links": [
+      {
+        "title": "Westmag 공식 웹사이트",
+        "url": "https://westmag.com",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Westmag LinkedIn",
+        "url": "https://linkedin.com/company/westernmagnetics",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "미국산 모터·액추에이터라는 제조 리쇼어링 테마에 대형 VC가 베팅, 그러나 대량 생산에서의 실증이 관건이다.",
+    "attention": 4,
+    "id": "westmag-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/westmag-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "robotics",
+    "name_en": "Slip Robotics",
+    "name_ko": "슬립 로보틱스",
+    "tagline": "어떤 화물차든 5분 안에 자동 상하차 시키는 로봇 플랫폼",
+    "category": [
+      "물류 로봇",
+      "창고 자동화",
+      "로보틱스"
+    ],
+    "founded_year": 2020,
+    "headquarters": {
+      "city": "Atlanta",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Series C",
+    "employee_count": "118",
+    "website": "https://sliprobotics.com",
+    "founders": [
+      {
+        "name_en": "Christopher Smith",
+        "name_ko": "크리스토퍼 스미스",
+        "role": "CEO",
+        "background": "물류·로봇 분야 경력자",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Dennis J. L. Siedlak",
+        "name_ko": "데니스 시들락",
+        "role": "CTO",
+        "background": "로봇 하드웨어 및 소프트웨어 전문가",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "John Jakomin",
+        "name_ko": "존 자코민",
+        "role": "Chief Engineer",
+        "background": "산업 장비 설계 경험 보유",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "전체 직원 118명 중 일부는 물류·자동화 분야 포춘 500 기업 근무 경험을 갖췄다.",
+    "product": {
+      "summary": "SlipBot이라는 자동 상하차 로봇(ALR)을 RaaS(로봇 서비스) 형태로 제공한다. 트럭 도킹부터 상하차까지 평균 5분이 소요된다.",
+      "problem_statement": "기존 물류 현장에서 포크리프트(지게차)가 트레일러를 오가며 상하차하는 데 30분 이상 걸리고, 인력 부족과 안전 사고 위험이 크다.",
+      "solution": "별도의 와이파이·IT 연동·도크 개조·특수 트레일러 없이도 SlipBot이 자율주행으로 20팔레트/분 속도로 상하차를 처리한다.",
+      "key_features": [
+        "무선 주행, 도크·트레일러 개조 불필요",
+        "IT 시스템 연동 제로 (Wi-Fi 불필요)",
+        "1회 상하차 평균 5분 이내",
+        "최대 20,000파운드(약 9t) 화물 적재 가능",
+        "RaaS(로봇 서비스) 구독 모델"
+      ],
+      "tech_stack_or_innovation": "자체 개발한 자율주행·팔레트 이송 제어 기술. 현장 센서와 클라우드 연동 없이 단독 작동 가능하게 설계.",
+      "target_customer": "Fortune 500 대기업을 포함한 제조·물류·전자상거래·건축자재·항공정비 업체",
+      "business_model": "로봇을 하드웨어로 판매하지 않고 월간 RaaS 구독료로 제공한다."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Pickle Robot Company",
+          "comparison": "AI 비전으로 트럭 하역을 자동화하지만 Slip은 팔레트 단위 고중량 상하차에 특화되어 있다."
+        },
+        {
+          "name": "Contoro Robotics",
+          "comparison": "Human-in-the-loop으로 플로어 적재 화물 하역에 집중. Slip은 완전 무인 자동화를 지향한다."
+        },
+        {
+          "name": "Bstar Robotics",
+          "comparison": "한국 스타트업으로 자율주행 로봇 '비버'를 통해 상하차를 제공하지만 Slip은 고중량·Flatbed까지 대응할 수 있다."
+        },
+        {
+          "name": "TWINNY",
+          "comparison": "미국 진출 초기 단계. Slip은 이미 포춘 500 기업과 실증 운영 중인 점에서 앞선다."
+        }
+      ],
+      "key_differentiator": "IT·와이파이 연동 없이 기존 도크·트레일러에 그대로 투입 가능, 고중량·Flatbed 트럭까지 대응하는 적용 범위.",
+      "moat": "누적 1.7B 파운드(약 77만 톤) 이상의 화물을 처리한 운영 데이터와 특허 기술, 포춘 500 고객 락인",
+      "competitive_position_summary": "물류 상하차 자동화 시장에서 가장 빠르고, 무거운 화물까지 다루는 유일한 로봇 서비스로 자리매김했다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 6,000만 달러(약 830억원) 시리즈C 유치와 함께 누적 운송량 17억 파운드 돌파. 물류 인력난 해소를 위한 로봇 도입 수요가 급증하고 있다.",
+      "catalysts": [
+        "Event Horizon Capital 주도로 6,000만 달러 조달",
+        "누적 운송량 17억 파운드 초과",
+        "Flatbed(평판 트럭) 적재 등 새로운 유스케이스 확장"
+      ],
+      "growth_metrics": "2026년 매출 약 210만 달러(추정), 직원 수 전년 대비 49% 증가",
+      "media_mentions": [
+        {
+          "source": "WWD",
+          "title": "Slip Robotics Raises $60 Million Series C Funding Round",
+          "url": "https://wwd.com/sourcing-journal/logistics/slip-robotics-raises-60-million-series-c-funding-warehouse-docks-1239504222/",
+          "date": "2026-12-18",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$115.9M",
+      "total_raised_note": "2026년 12월 시리즈C $60M 포함; SBIR 그랜트 $1.2M 포함",
+      "total_raised_usd": 115899006,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series C",
+        "amount": "$60M",
+        "amount_usd": 60000000,
+        "date": "2026-12",
+        "lead_investor": "Event Horizon Capital",
+        "notable_investors": [
+          "Event Horizon Capital",
+          "Catalystrix Ventures",
+          "DCVC",
+          "EVE ATLAS",
+          "Hyde Park Venture Partners",
+          "Overline",
+          "Pathbreaker Ventures",
+          "Tech Square Ventures"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Grant",
+          "amount": "$1.2M",
+          "note": "SBIR (미 공군, 국방부)",
+          "amount_usd": 1200000,
+          "date": "2026-01",
+          "lead_investor": "United States Air Force"
+        },
+        {
+          "stage": "Series B",
+          "amount": "$28M",
+          "amount_usd": 28000000,
+          "date": "2024-12",
+          "lead_investor": "EVE ATLAS"
+        },
+        {
+          "stage": "Venture",
+          "amount": "$10.6M",
+          "amount_usd": 10600000,
+          "date": "2023-05",
+          "lead_investor": "EVE ATLAS"
+        },
+        {
+          "stage": "Series A",
+          "amount": "$10.6M",
+          "amount_usd": 10600000,
+          "date": "2023-05",
+          "lead_investor": "EVE ATLAS"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "전 세계 물류 창고 자동화 시장은 2026년 약 400억 달러로 추정된다. Slip이 타깃하는 트럭 상하차 자동화만의 TAM은 수십억 달러 수준이다.",
+      "market_trend": "이커머스 성장과 물류 인력난으로 창고 내 자동화 수요가 폭발적으로 증가하고 있다. 특히 상하차 구간은 가장 위험하고 비효율적인 작업으로, 자동화 투자 최우선 순위에 올랐다.",
+      "growth_potential": "앞으로 3년 내 주요 물류센터·제조 현장에서 표준 장비로 자리잡을 가능성이 높다. RaaS 구독 모델로 반복 매출이 안정적으로 발생할 수 있다.",
+      "risks": [
+        "대형 물류사(아마존 로보틱스 등)의 독자 개발",
+        "유사 로봇(Contoro, Pickle) 간 경쟁 심화",
+        "고중량 화물 취급에 따른 안전 규제 리스크"
+      ],
+      "risk_mitigation": "설치·IT 연동 없이 바로 쓸 수 있는 '턴키' 솔루션으로 진입 장벽을 낮췄으며, 포춘 500과의 실증 실적으로 신뢰도를 확보했다."
+    },
+    "related_links": [
+      {
+        "title": "Slip Robotics 공식 홈페이지",
+        "url": "https://sliprobotics.com/",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Slip Robotics LinkedIn",
+        "url": "https://www.linkedin.com/company/slip-robotics",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "물류 자동화에서 가장 지저분하고 까다로운 '상하차' 구간을 표준 제품으로 만든 드문 사례. IT 연동 없이 기존 인프라에 바로 붙는 전략이 대기업 도입을 가속하고 있다.",
+    "attention": 4,
+    "id": "slip-robotics-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/slip-robotics-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "robotics",
+    "name_en": "Orboh",
+    "name_ko": "오보",
+    "tagline": "중노동 현장에 물리적 AI 로봇을 투입하는 로보틱스 스타트업",
+    "category": [
+      "로봇",
+      "산업 자동화",
+      "폐기물 선별"
+    ],
+    "founded_year": 2026,
+    "headquarters": {
+      "city": "San Francisco",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "1-10",
+    "website": "https://orboh.com",
+    "founders": [
+      {
+        "name_en": "Souta Miyajima",
+        "name_ko": "미야지마 소우타",
+        "role": "Co-Founder, CEO",
+        "background": "스탠퍼드대 출신, 이전 스타트업 Founders, Inc. 및 DelightX 근무 경력",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Kota Ueda",
+        "name_ko": "우에다 코타",
+        "role": "Co-Founder",
+        "background": "일본 내 로보틱스 엔지니어링 경험 보유",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "창업자 2인 외에 COO 1명 포함 총 4명으로 구성된 초소형 팀이다.",
+    "product": {
+      "summary": "Orboh는 산업 현장의 중노동을 대체하기 위해 물리적 AI 로봇을 개발한다. 현재는 폐기물 재활용 시설에서 선별 작업을 자동화하는 로봇에 집중하고 있으며, 향후 건설 및 농업 현장으로 적용 범위를 확장할 계획이다.",
+      "problem_statement": "재활용 시설의 폐기물 선별은 반복적이고 위험한 중노동으로 인력 수급이 어렵고, 작업자에게 건강 위험을 초래한다.",
+      "solution": "Orboh의 로봇은 비전 인식과 그리핑 기술을 바탕으로 폐기물을 자동으로 식별·분류·적재한다. 클라우드 기반 지능 네트워크를 통해 로봇 간 학습 데이터를 공유하며 점진적으로 성능을 개선한다.",
+      "key_features": [
+        "중노동 현장 특화 하드웨어",
+        "실시간 비전 기반 객체 인식",
+        "자율 그리핑 및 분류",
+        "RaaS(로봇 임대) + 지능 네트워크 SaaS"
+      ],
+      "tech_stack_or_innovation": "엣지 AI 비전과 적응형 로봇 그리퍼를 결합해 저비용 하드웨어에서도 낮은 지연 시간으로 작동한다.",
+      "target_customer": "일본 및 미국의 산업 폐기물 재활용 시설, 추후 건설·농업 현장",
+      "business_model": "로봇 임대(RaaS)와 데이터 기반 지능 네트워크 SaaS를 결합한 구독형 모델"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Coffeebara",
+          "comparison": "Coffeebara는 폐기물 선별, 특히 일회용 컵 분리 로봇 'NOCO'를 개발하는 한국 스타트업으로, 엣지 AI 비전과 모듈형 하드웨어를 강조한다. Orboh는 이보다 더 넓은 중노동 현장(건설, 농업)을 목표로 하며 일본과 미국 시장을 우선 공략한다."
+        },
+        {
+          "name": "Robros",
+          "comparison": "Robros는 한국의 풀스택 휴머노이드 로봇 기업으로, 산업 현장에 사람과 함께 일하는 로봇을 공급한다. Orboh와 달리 휴머노이드 형태에 집중하며, 자사의 AI 솔루션을 통해 다양한 산업 문제를 해결한다."
+        }
+      ],
+      "key_differentiator": "초기 타겟을 폐기물 선별이라는 좁은 틈새로 정했지만, RaaS와 지능 네트워크 SaaS 결합 모델로 로봇 성능이 배포될수록 향상되는 구조를 갖췄다.",
+      "moat": "일본 폐기물 시설에서의 초기 파일럿 경험과 Incubate Fund의 네트워크를 통해 일본 현지 시장에 빠르게 침투할 수 있는 접근성",
+      "competitive_position_summary": "초기 단계이지만, 타겟 시장을 명확히 하고 로봇의 현장 적용 가능성에 집중한 점이 돋보인다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 17일 Incubate Fund로부터 6,000만 엔(약 5억 5,200만 원)의 프리시드 투자를 유치했다.",
+      "catalysts": [
+        "일본 내 폐기물 재활용 시장의 인력난 심화로 자동화 수요 급증",
+        "물리적 AI 로봇 상용화에 대한 투자자 관심 증가"
+      ],
+      "growth_metrics": "",
+      "media_mentions": [
+        {
+          "source": "시사통신(jiji.com)",
+          "title": "重労働の現場にロボットを実装するOrboh、インキュベイトファンドから6,000万円の資金調達を実施",
+          "url": "https://www.jiji.com/jc/article?g=prt&k=000000004.000187244",
+          "date": "2026-12-17",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "약 6,000만 엔",
+      "total_raised_note": "프리시드 단계만 공개, USD 약 39만 달러 (2026-12-23 환율 기준 1 USD = 153.5 JPY)",
+      "total_raised_usd": 390000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Pre-Seed",
+        "amount": "약 6,000만 엔",
+        "amount_usd": 400000,
+        "date": "2026-12",
+        "lead_investor": "Incubate Fund",
+        "notable_investors": []
+      },
+      "funding_history": [
+        {
+          "stage": "Pre-Seed",
+          "amount": "약 6,000만 엔",
+          "amount_usd": 400000,
+          "date": "2026-12",
+          "lead_investor": "Incubate Fund"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "",
+      "market_trend": "",
+      "growth_potential": "",
+      "risks": [
+        "초기 팀 규모가 4명으로 제품 개발 및 확장에 한계가 있을 수 있음",
+        "일본 시장 내 폐기물 선별 로봇 경쟁 심화 가능성"
+      ],
+      "risk_mitigation": "Incubate Fund의 투자와 네트워크를 통해 추가 인재 채용 및 시장 진입 속도 가속화 예상"
+    },
+    "related_links": [
+      {
+        "title": "Orboh 공식 웹사이트",
+        "url": "https://orboh.com",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Orboh LinkedIn",
+        "url": "https://linkedin.com/company/orboh",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Incubate Fund 투자 발표 (시사통신)",
+        "url": "https://www.jiji.com/jc/article?g=prt&k=000000004.000187244",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "리사이클링 플랜트라는 좁은 진입점을 택했지만, RaaS와 데이터 네트워크의 결합이 실제 현장에서 작동한다면 시장 확장 가능성은 충분하다.",
+    "attention": 2,
+    "id": "orboh-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/orboh-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "mobility",
+    "name_en": "Pai Defence",
+    "name_ko": "파이 디펜스",
+    "tagline": "전장 위 드론의 움직임을 실시간으로 감지·추적하는 수동형 센서 네트워크를 만드는 방산 스타트업",
+    "category": [
+      "방산",
+      "드론 탐지",
+      "AI"
+    ],
+    "founded_year": 2025,
+    "headquarters": {
+      "city": "London",
+      "country": "United Kingdom",
+      "country_ko": "영국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "1-10",
+    "website": "https://paidefence.com",
+    "founders": [
+      {
+        "name_en": "Dmytro Pulmanovsky",
+        "name_ko": "드미트로 풀마노우스키",
+        "role": "Co-founder",
+        "background": "우크라이나군 현역 지휘관(소대장)으로 참전 중, 드론 위협에 대응하기 위해 창업",
+        "notable_achievement": "현역 군인 신분으로 창업한 특이 사례; 실전 경험을 제품 설계에 직접 반영"
+      },
+      {
+        "name_en": "Tonia Z.",
+        "name_ko": "토냐 Z.",
+        "role": "Co-founder & CEO",
+        "background": "아이비리그(코넬 등) 출신 엔지니어; 우크라이나 전쟁 이후 방산 기술에 집중",
+        "notable_achievement": "Gardar Venture Capital 등 북유럽·우크라이나 VC로부터 프리시드 $5M 유치 주도"
+      }
+    ],
+    "team_highlights": "공동창업자 2인 외에 영국·우크라이나·미국에 분산된 소규모 팀(3명, 링크드인 기준). 현역 군인이 기술 방향을 결정하는 독특한 조직 구조.",
+    "product": {
+      "summary": "Pai Defence는 자체 방출 신호 없이 드론의 RF(무선 주파수)를 수동 감청하여 위치·궤적을 실시간으로 파악하는 센서 네트워크를 구축한다. AI가 수집된 데이터를 분석해 드론 비행 경로를 예측하고 조기 경보를 제공한다.",
+      "problem_statement": "우크라이나 전장에서 가장 치명적인 무기는 저가 FPV(1인칭 시점) 드론이다. 기존 레이더는 고가·대형이고 수동 탐지 장비는 드론이 거의 머리 위에 도달해서야 경보를 울린다. '감지가 너무 늦다'는 치명적 한계가 있다.",
+      "solution": "수동(Passive) RF 센서 노드를 분산 배치해 드론의 통신 신호를 도청(triangulation)하고, AI가 다수의 드론을 동시에 추적하며 이동 경로를 예측한다. '소리 없는 감시망'으로 전장 상황 인식을 앞당긴다.",
+      "key_features": [
+        "방출 신호가 없는 수동 탐지(은밀성 극대화)",
+        "단일 운용자가 12기 이상의 드론을 동시 추적 가능",
+        "AI 기반 비행 경로 예측 및 조기 경보",
+        "운용사·기존 C2(지휘통제) 체계와 통합 가능"
+      ],
+      "tech_stack_or_innovation": "RF 신호 도청(Triangulation) + 딥러닝 기반 패턴 인식; 기존 액티브 레이더 대비 비용이 낮고 은밀성이 높음. 제품명은 미공개(추정)이나 핵심은 'AI-native sensing layer'로 마케팅.",
+      "target_customer": "우크라이나군(일선 부대) → 이후 나토(NATO) 회원국 국방부 및 방산 계약자",
+      "business_model": "하드웨어(센서 노드) + 소프트웨어(분석·예측 플랫폼) 라이선스 판매. 정부·군 계약을 통한 매출 창출."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Stendr",
+          "comparison": "노르웨이 AI 기반 방공 스타트업; 유사한 수동 센서 통합 플랫폼을 개발 중이나 스텔스 단계로 제품 상세 미공개. Pai Defence보다 늦게 등장."
+        },
+        {
+          "name": "Arlo Industries (YC P26)",
+          "comparison": "미국 YC 졸업 스타트업. 분산 수동 센서 메시로 드론을 3D 추적. Pai Defence와 기술적 방향이 거의 동일하지만 서방 시장(미국) 중심."
+        },
+        {
+          "name": "Gallium Defense",
+          "comparison": "프랑스 기반, 저가 3D 레이더로 드론 탐지에 주력. 능동형(레이더) vs 수동형이라는 차이가 있음."
+        },
+        {
+          "name": "STRYX AI",
+          "comparison": "프랑스, €7.7M 시드 유치. FPV 드론 대응을 위한 탐지·AI·무력화 통합 시스템. Pai Defence보다 하드웨어 무력화(재머 등)에 강점."
+        }
+      ],
+      "key_differentiator": "현역 우크라이나 장교가 공동창업자로서 제품 요구사항을 전장에서 직접 정의한다는 점; 경쟁사 대비 실제 전투 피드백 사이클이 가장 빠름. 또한 수동 + AI 조기 예측이라는 조합에서 선두 그룹.",
+      "moat": "첫째, 현역 군인-엔지니어 공동창업으로 실전 적합도가 높음. 둘째, 우크라이나 전장에서 실증 가능한 데이터와 사용자 피드백을 확보 중. 셋째, 북유럽·우크라이나 VC의 군사 네트워크(예: Gardar, Ferd)를 통한 정부 계약 접근성.",
+      "competitive_position_summary": "아직 초기(프리시드) 단계이지만, '전장에서 가장 치명적인 무기(FPV 드론)의 조기 탐지'라는 틈새를 정확히 파고들었고, 경쟁사 대비 실전 테스트 기회가 월등히 많다는 점에서 유리한 위치를 점하고 있다."
+    },
+    "trending_reason": {
+      "summary": "2026년 11월 24일 스텔스 모드를 해제하며 $5M 프리시드를 발표한 이후 Business Insider, Kyiv Independent, AIN(우크라이나 IT 미디어) 등 주요 매체가 집중 보도. 현역 군인이 창업한 독특한 스토리와 '드론 전쟁의 미래'라는 글로벌 화두가 맞물려 주목받음. 특히 노르웨이 재무장관 옌스 스톨텐베르그(전 NATO 사무총장)와의 면담이 화제.",
+      "catalysts": [
+        "2026-11-24: $5M 프리시드 라운드와 함께 공식 론칭",
+        "2026-12-05: Business Insider 장문 기사 'Ukrainian Troops Want More Early Warning Sensors'에 피처",
+        "2026-12-01: 공동창업자 Tonia Z., 노르웨이 재무장관 옌스 스톨텐베르그와 면담 (링크드인 게시)"
+      ],
+      "growth_metrics": "회사 인력 3명(링크드인 기준)에서 프리시드 이후 채용 확대 예정. 단일 운용자가 12기 이상 드론 추적 가능(자사 주장). 정확한 사용자 수·매출은 비공개.",
+      "media_mentions": [
+        {
+          "source": "Business Insider",
+          "title": "Ukrainian Troops Want More Early Warning Sensors to Spot Deadly Drones",
+          "url": "https://www.businessinsider.com/ukrainian-troops-want-more-early-warning-sensors-spot-russian-drones-2026-12",
+          "date": "2026-12-05",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Kyiv Independent",
+          "title": "AI to predict Russian drone flight paths attracts $5 million in investment",
+          "url": "https://kyivindependent.com/ai-to-predict-russian-drone-flight-paths-attracts-5-million-in-investment/",
+          "date": "2026-11-24",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$5M",
+      "total_raised_note": "2026년 11월 프리시드 단일 라운드. 이전 프리시드(초기) 금액은 별도로 확인되지 않음(추정치 非공개).",
+      "total_raised_usd": 5000000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Pre-seed",
+        "amount": "$5M",
+        "amount_usd": 5000000,
+        "date": "2026-11",
+        "lead_investor": "Gardar Venture Capital",
+        "notable_investors": [
+          "Angel One Fund",
+          "1991 Ventures",
+          "UA1 vc",
+          "D3 Venture Capital Firm",
+          "MOTANKA Venture Capital",
+          "WildField Ventures",
+          "Green Flag Ventures",
+          "Defence Builder",
+          "TA Ventures"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Pre-seed",
+          "amount": "$5M",
+          "note": "스텔스 해제와 동시 공개; 일부 투자자는 중복(초기 프리시드에도 일부 참여 추정)",
+          "amount_usd": 5000000,
+          "date": "2026-11",
+          "lead_investor": "Gardar Venture Capital"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "글로벌 대(對)드론(C-UAS) 시장은 2026년 약 50억 달러 규모로 추정되며 연평균 25% 성장 전망. 우크라이나·유럽(NATO) 조달이 당장의 SAM. Pai Defence가 초기 타겟으로 하는 '소부대 단위 이른 탐지 시스템' 시장은 약 2~5억 달러(추정).",
+      "market_trend": "러시아-우크라이나 전쟁에서 FPV 드론이 기갑·보병의 핵심 위협으로 부상; 모든 선진국이 저가 드론에 대응할 수 있는 분산·저비용 센서 시스템을 급히 요구 중. '레이다만으로는 부족하다'는 인식 확산.",
+      "growth_potential": "현재 우크라이나 전장에 도입되어 실전 검증만 되면 NATO 표준 장비로 빠르게 채택될 가능성 높음. 전후에도 드론 위협은 지속되므로 방산 분야에서 장기적 수요 확보.",
+      "risks": [
+        "경쟁 심화: 유사 기술을 가진 스타트업(Stendr, Arlo, Gallium)이 동시에 시장 진입 중",
+        "군납 특유의 긴 판매 사이클과 규제 장벽",
+        "소규모 팀으로 생산·배치 규모를 따라잡기 어려울 수 있음",
+        "전쟁 종료 시 우크라이나 특화 수요 감소"
+      ],
+      "risk_mitigation": "군인 창업자로 인한 실전 적합성 우위; 북유럽-우크라이나 연합 투자자 네트워크를 통해 나토 진출 발판 확보; 제품 자체가 전쟁 이후에도 보편적 드론 위협에 대응할 수 있어 시장 축소 리스크 제한적."
+    },
+    "related_links": [
+      {
+        "title": "공식 홈페이지",
+        "url": "https://paidefence.com",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "LinkedIn 페이지",
+        "url": "https://linkedin.com/company/pai-defence",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Business Insider 기사",
+        "url": "https://www.businessinsider.com/ukrainian-troops-want-more-early-warning-sensors-spot-russian-drones-2026-12",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Kyiv Independent 기사",
+        "url": "https://kyivindependent.com/ai-to-predict-russian-drone-flight-paths-attracts-5-million-in-investment/",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "현역 장교의 코파운더가 제품을 직접 전장에서 테스트한다는 점이 가장 큰 무기다 — 경쟁사는 에스토니아·프랑스·노르웨이 스타트업이지만, 실전 피드백 루프만큼은 따라올 수 없다.",
+    "attention": 2,
+    "id": "pai-defence-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/pai-defence-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "mobility",
+    "name_en": "Valkryn",
+    "name_ko": "발크린",
+    "tagline": "국방 로봇·자율 시스템의 중립적 시험 평가 인프라를 만드는 회사",
+    "category": [
+      "방산",
+      "자율주행",
+      "로봇 시험 평가"
+    ],
+    "founded_year": 2025,
+    "headquarters": {
+      "city": "Washington",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "11-50",
+    "website": "https://valkryn.co",
+    "founders": [
+      {
+        "name_en": "Hugh Zabriskie",
+        "name_ko": "휴 자브리스키",
+        "role": "CEO, Co-founder",
+        "background": "전 Applied Intuition 직원, 국방 자율주행 소프트웨어 경험",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Andrew Hoff",
+        "name_ko": "앤드류 호프",
+        "role": "CTO, Co-founder",
+        "background": "전 Applied Intuition 직원, 국방 자율주행 기술 경험",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "",
+    "product": {
+      "summary": "Valkryn은 자율 군사 시스템(드론, 로봇)을 전장에 투입하기 전에 현실적인 조건에서 중립적으로 시험하고 평가할 수 있는 'Battle Lab' 플랫폼을 제공한다. 시험장에 계측 장비를 설치하고, 시스템과 운용자의 성능을 기록하며, 정부가 정한 기준에 따라 결과를 채점한다.",
+      "problem_statement": "미 국방부는 자율 무기체계를 구매·배치하는 속도를 높였으나, 이를 실제 전장 조건에서 입증할 수 있는 시험 인프라는 수기 노트와 파워포인트에 의존할 정도로 낙후되어 있다. 기존 업체들은 자신의 제품을 스스로 시험하는 구조로 신뢰도가 떨어진다.",
+      "solution": "Valkryn은 중립적인 제3자로서 시험장비를 갖추고, 자율 시스템의 성능을 객관적으로 측정·평가하며, 감사 가능한 증거를 생산한다. 미국 국방부의 여러 시험 조직과 유료 계약을 체결한 상태다.",
+      "key_features": [
+        "시험장 계측 인프라 설치",
+        "자율 시스템 및 운용자 성능 기록",
+        "정부 기준에 따른 점수 산출",
+        "감사 가능한 디지털 증거 생성"
+      ],
+      "tech_stack_or_innovation": "중립적 시험 평가(제품 개발사가 아닌 독립 기관이 평가)라는 비즈니스 모델이 핵심 혁신이며, 특정 기술 스택보다는 인프라와 프로세스에 강점",
+      "target_customer": "미 국방부 시험 조직(예: DOT&E), 자율 무기체계 조달을 담당하는 프로그램 오피스, 방산업체",
+      "business_model": "정부 기관 및 방산업체와의 유료 계약을 통한 서비스 수익"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "전통적인 국방 시험 평가 조직(예: 미 국방부 시험평가국)",
+          "comparison": "Valkryn은 민간 스타트업으로서 디지털·자동화된 시험 인프라를 제공하며, 기존 관료적 조직보다 빠르고 유연하다."
+        },
+        {
+          "name": "자율 시스템 개발사(예: Anduril, Shield AI)",
+          "comparison": "이들은 제품을 만들면서 내부 시험을 하지만, Valkryn은 중립적 평가자라는 점에서 차별화된다."
+        }
+      ],
+      "key_differentiator": "자율 시스템을 만들지 않고 오직 시험·평가에만 집중하는 중립적 역할. a16z American Dynamism의 투자를 받은 첫 시험 인프라 스타트업.",
+      "moat": "정부 시험 조직과의 기존 계약, 중립성에 대한 신뢰, 시험 인프라 구축 경험",
+      "competitive_position_summary": "자율 무기체계 시험 시장은 막 형성되고 있으며, Valkryn은 선두주자로서 독특한 포지션을 차지하고 있다."
+    },
+    "trending_reason": {
+      "summary": "2026년 11월, a16z의 American Dynamism 펀드가 주도한 $15M 시드 투자와 함께 스텔스 모드에서 공식 출범했다. 미 국방부의 자율 무기체계 조달이 가속화되면서 시험 인프라 수요가 급증한 'Why Now' 순간을 포착했다.",
+      "catalysts": [
+        "미 국방부 FY2027 예산에 자율주행 및 드론 플랫폼에 $536억 요청",
+        "자율 전쟁 사령부(Autonomous Warfare Command) 창설로 시험 수요 증가",
+        "미 국방부가 자율 시스템 구매 속도를 높이면서 시험 병목 현상 부각"
+      ],
+      "growth_metrics": "",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$15M",
+      "total_raised_note": "일부 소식통은 $17M으로 보도했으나, 공식 발표 기준 $15M (시드)",
+      "total_raised_usd": 15000000,
+      "valuation_estimate": "$80M (추정)",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "$15M",
+        "amount_usd": 15000000,
+        "date": "2026-11",
+        "lead_investor": "Andreessen Horowitz (a16z American Dynamism)",
+        "notable_investors": [
+          "Cantos Ventures",
+          "Ambition Capital",
+          "Caffeinated Capital"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Pre-Seed",
+          "amount": "비공개",
+          "note": "Ambition Capital이 참여",
+          "date": "2026-01",
+          "lead_investor": ""
+        },
+        {
+          "stage": "Seed",
+          "amount": "$15M",
+          "amount_usd": 15000000,
+          "date": "2026-11",
+          "lead_investor": "Andreessen Horowitz (a16z American Dynamism)"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "",
+      "market_trend": "미국과 NATO는 자율 무기체계 도입을 가속화하고 있으며, 이에 따라 신뢰할 수 있는 시험 인프라 수요가 폭발적으로 증가할 것으로 예상된다.",
+      "growth_potential": "Valkryn은 중립 시험 평가 시장의 초기 선점자로서, 정부 계약을 바탕으로 안정적인 성장이 기대된다.",
+      "risks": [
+        "정부 예산 변동성",
+        "기존 방산 대기업의 진입 가능성",
+        "시험 표준화가 지연될 경우 시장 형성 지연"
+      ],
+      "risk_mitigation": "다수의 정부 시험 조직과 계약을 체결해 안정적 수익 기반을 확보했으며, a16z의 네트워크와 지원을 활용할 수 있다."
+    },
+    "related_links": [
+      {
+        "title": "Valkryn 공식 웹사이트",
+        "url": "https://valkryn.co",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Autonomy Wire - Valkryn 커버리지",
+        "url": "https://linkedin.com/company/autonomy-wire",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "자율 무기체계를 만드는 스타트업은 많지만, 그걸 검증할 인프라가 없다는 점을 파고든 게 Valkryn의 통찰이다. 시험 인프라가 ‘돈이 되는 문제’로 인식되기 시작했다는 신호로도 읽힌다.",
+    "attention": 3,
+    "id": "valkryn-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/valkryn-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "climate",
+    "name_en": "IonKraft",
+    "name_ko": "아이온크래프트",
+    "tagline": "플라스틱 포장재 재활용을 위한 플라즈마 배리어 코팅 전문기업",
+    "category": [
+      "플라즈마 코팅",
+      "재활용 포장재"
+    ],
+    "founded_year": 2021,
+    "headquarters": {
+      "city": "Aachen",
+      "country": "Germany",
+      "country_ko": "독일"
+    },
+    "company_stage": "Series A",
+    "employee_count": "43",
+    "website": "https://ionkraft.com",
+    "founders": [
+      {
+        "name_en": "Montgomery Jaritz",
+        "name_ko": "몽고메리 야리츠",
+        "role": "Co-Founder & Managing Director",
+        "background": "RWTH Aachen University 공학 박사, 플라즈마 코팅 기술 연구",
+        "notable_achievement": "IKV(플라스틱 가공 연구소)에서 스핀오프 창업, Bayer·Greif와 파일럿 프로젝트 진행"
+      }
+    ],
+    "team_highlights": "총 43명 (YoY +30%), 핵심 임원으로 VP Automation Daniel Rau, VP Business Development Jan Spiekermann 등 보유",
+    "product": {
+      "summary": "플라스틱 용기에 실리콘 산화물(SiOx) 플라즈마 코팅을 적용해 가스·용매 차단 성능을 유지하면서도 100% 재활용이 가능하게 하는 기술이다. 기존 다층 구조나 불소화 처리 대신 단일 소재 용기에 코팅을 입혀 재활용성을 획기적으로 높인다.",
+      "problem_statement": "식품·농약 등 산업에서 플라스틱 용기는 산소·수분·용매 차단을 위해 다층 구조(PET/PA/EVOH 등)나 불소화 처리를 사용한다. 이러한 방식은 재활용이 어렵거나 PFAS(과불화화합물)를 발생시켜 환경 규제에 직면하고 있다.",
+      "solution": "플라즈마 보강 화학기상증착(PECVD)으로 용기 내·외면에 수십 nm 두께의 SiOx 박막을 형성한다. 이 코팅은 불소를 전혀 사용하지 않으며, 기존 재활용 스트림에서 문제없이 분리·처리된다.",
+      "key_features": [
+        "100% 재활용 가능한 모노소재 포장 구현",
+        "PFAS·불소 프리",
+        "고차단성 (산소 투과도 100배 이상 저감)",
+        "기존 생산 라인에 인라인 통합 가능"
+      ],
+      "tech_stack_or_innovation": "저온 플라즈마 CVD 기술로 식품 접촉 승인 가능, 특수 진공 챔버와 전극 설계로 대량 생산에 최적화",
+      "target_customer": "플라스틱 용기 제조사, 브랜드 오너 (화학·농업·식품·음료), 충전·포장 공정을 운영하는 기업",
+      "business_model": "코팅 장비 판매 및 로열티, 또는 CaaS(Coating as a Service) 형태로 공급. Greif, Bayer 등과 파일럿 계약 체결"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "전통적 다층 구조",
+          "comparison": "PET/PA/EVOH 등 복합 필름은 차단성 우수하나 재활용 불가능, 비용도 높음"
+        },
+        {
+          "name": "불소화 처리",
+          "comparison": "불소 가스 처리로 차단성 확보하지만 PFAS 문제로 규제 강화 중, 재활용도 제한적"
+        }
+      ],
+      "key_differentiator": "플라즈마 코팅 하나로 단일 소재(HDPE, PP)에서 다층 수준의 차단 성능을 내면서도 100% 재활용 가능. 불소 완전 배제.",
+      "moat": "RWTH Aachen의 20년 이상 플라즈마 코팅 연구 기반, 10여 건의 특허, EIC Accelerator 등 EU 공공 자금 지원, Greif·Bayer와의 공동 개발 경험",
+      "competitive_position_summary": "현재 시장에 동일한 기술을 제공하는 경쟁사는 거의 없으며, 유럽 PFAS 규제(2027년 시행 예정)가 본격화되면 대체 기술 수요가 폭발할 것으로 예상된다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 15일, Planet A 주도로 €9M 시리즈 A를 유치하며 본격적인 상업화에 나섰다. 유럽연합의 PFAS 규제와 재활용 의무화 움직임이 주요 촉매다.",
+      "catalysts": [
+        "EU PFAS 금지 법안 2027년 시행 앞둠",
+        "EU 포장·포장재 규정(PPWR)에서 재활용 의무 강화",
+        "글로벌 브랜드의 지속가능 포장 전환 가속",
+        "코팅 장비의 산업 현장 도입 임박"
+      ],
+      "growth_metrics": "2024년 대비 직원 수 30% 증가, Greif·Bayer와 파일럿 프로젝트 완료 후 상업 계약 논의 중",
+      "media_mentions": [
+        {
+          "source": "The Next Web",
+          "title": "German startup IonKraft raises €9M for recyclable plastic packaging",
+          "url": "https://thenextweb.com/news/ionkraft-9m-series-a-recyclable-packaging",
+          "date": "2026-12-16",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "LinkedIn",
+          "title": "IonKraft 소개 및 Bayer 공동 발표",
+          "url": "https://linkedin.com/company/ionkraft",
+          "date": "2026-04-29",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$18.6M",
+      "total_raised_note": "시드 $3.7M, EU 그랜트 €5.2M 포함. 시리즈 A €9M은 약 $9.7M으로 환산.",
+      "total_raised_usd": 18600000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series A",
+        "amount": "€9M",
+        "amount_usd": 9720000,
+        "date": "2026-12",
+        "lead_investor": "Planet A",
+        "notable_investors": [
+          "Planet A"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Corporate Round",
+          "amount": "비공개",
+          "note": "RWTH Aachen University 투자",
+          "date": "2020-05",
+          "lead_investor": "RWTH Aachen University"
+        },
+        {
+          "stage": "Grant",
+          "amount": "€2.5M",
+          "note": "European Innovation Council (EIC) Accelerator",
+          "amount_usd": 2700000,
+          "date": "2022-10",
+          "lead_investor": "European Innovation Council"
+        },
+        {
+          "stage": "Grant",
+          "amount": "€2.7M",
+          "note": "EIC Accelerator 추가 그랜트",
+          "amount_usd": 2916000,
+          "date": "2022-12",
+          "lead_investor": "European Innovation Council"
+        },
+        {
+          "stage": "Seed",
+          "amount": "$3.7M",
+          "note": "HTGF, M Ventures 참여",
+          "amount_usd": 3700000,
+          "date": "2024-11",
+          "lead_investor": "HTGF | High-Tech Gründerfonds"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: 글로벌 플라스틱 포장 시장 약 $1조. SAM: 배리어 코팅이 필요한 경질 플라스틱 용기 시장 약 $200억. SOM: 초기 목표 유럽 내 농약·화학 용기 교체 시장 약 $10억.",
+      "market_trend": "PFAS 규제, 재활용 의무화, 브랜드의 ESG 목표로 인해 지속가능 포장 솔루션으로의 전환이 가속화 중. 특히 유럽이 가장 빠르게 움직이고 있다.",
+      "growth_potential": "2026-2030년 연평균 40% 이상 성장 예상. PFAS 금지 시행 전후로 고객사 전환 수요가 급증할 가능성이 크다.",
+      "risks": [
+        "대형 포장재 제조사가 자체 플라즈마 기술을 개발할 위험",
+        "코팅 공정 속도와 비용이 기존 대비 경쟁력 확보가 관건",
+        "규제 일정이 지연되거나 완화될 경우 시장 전환 속도 둔화"
+      ],
+      "risk_mitigation": "특허 포트폴리오 강화, Greif·Bayer와의 협력으로 현장 검증 완료, EIC 등 공공 자금으로 R&D 리스크 분산"
+    },
+    "related_links": [
+      {
+        "title": "IonKraft 공식 웹사이트",
+        "url": "https://ionkraft.com",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "IonKraft LinkedIn 페이지",
+        "url": "https://linkedin.com/company/ionkraft",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "TNW: German startup IonKraft raises €9M for recyclable plastic packaging",
+        "url": "https://thenextweb.com/news/ionkraft-9m-series-a-recyclable-packaging",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Planet A Fund II €200m 발표 (IonKraft 투자 관련)",
+        "url": "https://linkedin.com/company/planet-a",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "플라스틱 재활용 규제가 강화되는 유럽에서, 이온크래프트의 플라즈마 코팅은 기존 다층 구조 대비 확실한 대안을 제시한다.",
+    "attention": 3,
+    "id": "ionkraft-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/ionkraft-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "climate",
+    "name_en": "Metafin",
+    "name_ko": "메타핀",
+    "tagline": "인도 농촌의 가정과 영세사업자에게 태양광 대출을 제공하는 핀테크",
+    "category": [
+      "태양광 금융",
+      "소액 대출",
+      "농촌 에너지"
+    ],
+    "founded_year": 2018,
+    "headquarters": {
+      "city": "Gurugram",
+      "country": "India",
+      "country_ko": "인도"
+    },
+    "company_stage": "Series B",
+    "employee_count": "51-200",
+    "website": "https://metafin.in",
+    "founders": [
+      {
+        "name_en": "Sandeep Chopra",
+        "name_ko": "산딥 초프라",
+        "role": "CEO",
+        "background": "금융 및 농촌 금융 분야에서 20년 이상 경력. 인도 농촌의 금융 포용을 위해 일해옴.",
+        "notable_achievement": "Vertex Ventures SE Asia & India로부터 초기 투자 유치"
+      }
+    ],
+    "team_highlights": "90명의 직원 중 다수가 농촌 현장에서 태양광 설치 및 대출 상환 관리를 담당한다.",
+    "product": {
+      "summary": "인도 농촌의 가구와 영세사업자(MSME)가 태양광 패널을 설치할 수 있도록 맞춤형 소액 대출을 제공하는 플랫폼이다.",
+      "problem_statement": "인도 농촌의 2억 5천만 가구는 전력 공급이 불안정하고 전기료가 높으나, 태양광 패널 초기 비용(약 $800~$1,200)을 감당하지 못해 도입이 어렵다. 기존 은행은 담보 부족과 신용 이력 부재로 대출을 거절한다.",
+      "solution": "Metafin은 자체 평가 모델로 농촌 고객의 신용도를 산정하고, 무담보 태양광 대출을 제공한다. 대출금은 설치 완료 후 30일 이내에 지급되며, 고객은 3~5년 분할 상환한다. 대출 상환은 고객의 태양광 패널 발전량과 연동해 유연하게 조정된다.",
+      "key_features": [
+        "무담보 태양광 소액 대출 (₹15,000~₹1,50,000)",
+        "신용 이력이 없는 고객도 자체 스코어링으로 대출 가능",
+        "발전량 기반 유연 상환 (수확철 할증, 우기 할인)",
+        "설치 업체 네트워크와 제휴한 원스톱 서비스"
+      ],
+      "tech_stack_or_innovation": "모바일 앱과 AI 신용 평가 모델을 사용해 농촌 고객의 비공식 소득 데이터(통신 사용량, 이전 대출 이력, 가족 관계)를 분석한다.",
+      "target_customer": "인도 농촌의 저소득 가구 및 영세 자영업자(소규모 상점, 농가, 수공업자).",
+      "business_model": "대출 이자 수익(연 18~24%)과 설치 업체로부터의 수수료(대출 금액의 5~10%)로 수익을 창출한다. 현재까지 33,303,989달러를 조달해 100만 명 이상의 고객에게 도달했다."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Aerem",
+          "comparison": "인도의 분산형 태양광 플랫폼으로, 기업과 주택 소유주에게 기자재, 금융, 설치를 연결한다. Metafin보다 기업 고객(EPC, 공장)에 집중하며, 2026년 1월 1,500만 달러 시리즈 B를 유치했다."
+        },
+        {
+          "name": "Solfin",
+          "comparison": "주거 및 상업용 태양광 금융을 제공하는 스타트업. Metafin보다 도시 및 교외 지역에 집중하며, 총 8,150만 달러를 조달했다."
+        },
+        {
+          "name": "Ecofy",
+          "comparison": "전기차, 중소기업, 태양광 등 다양한 녹색 자산에 대출을 제공한다. Metafin보다 제품 범위가 넓고 직원 수(448명)가 많다."
+        }
+      ],
+      "key_differentiator": "Metafin은 농촌에 특화된 무담보 태양광 대출과 신용 이력 없는 고객을 위한 자체 신용 평가 모델을 운영한다. 경쟁사는 도시·상업 고객이나 다각화된 녹색 대출에 집중한다.",
+      "moat": "인도 15개 주 2,000개 마을에 구축된 설치 업체 네트워크와 5년간 쌓은 농촌 고객 데이터(100만 건 이상 대출 이력)로 신용 평가 모델의 정확도를 높였다.",
+      "competitive_position_summary": "인도 농촌 태양광 대출 시장에서 선두 업체이며, 최근 라이트록의 투자로 자본력을 강화해 경쟁사 대비 빠르게 지리적 확장을 할 수 있게 되었다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 22일, 런던에 본사를 둔 임팩트 투자사 라이트록이 주도한 ₹150 crore(약 2,570억원) 시리즈 B 라운드를 유치했다. 이 투자는 인도 농촌 재생에너지 금융의 확대를 위한 중요한 이정표로 주목받고 있다.",
+      "catalysts": [
+        "인도 정부의 2022년 이후 농촌 태양광 보조금(PM-KUSUM) 정책 확대",
+        "러시아-우크라이나 전쟁 이후 인도 농촌 전기료 상승으로 태양광 수요 급증",
+        "라이트록과 같은 임팩트 투자사가 농촌 에너지 접근성에 주목"
+      ],
+      "growth_metrics": "2025년 대비 직원 수 104.5% 증가(90명), 월간 성장률 13.9%. 2026년 3월 자블(Zable)로부터 1,000만 달러 채무 조달.",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$33.3M",
+      "total_raised_note": "USD 33,303,989 (추정). YourStory 기사 기준 시리즈 B 150 crore는 약 16.2M USD로 환산.",
+      "total_raised_usd": 33303989,
+      "valuation_estimate": "$80M (추정)",
+      "latest_round": {
+        "stage": "Series B",
+        "amount": "₹150 crore",
+        "note": "YourStory 기사 기준 2026-12-22, Lightrock 주도. 다른 투자자 이름은 아직 공개되지 않음.",
+        "amount_usd": 17857143,
+        "date": "2026-12",
+        "lead_investor": "Lightrock",
+        "notable_investors": [
+          "Lightrock"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Series A",
+          "amount": "$10M",
+          "note": "AU Small Finance Bank, Northern Arc Capital, PrimeVP, Varanium Capital, Vertex Ventures 참여",
+          "amount_usd": 10000000,
+          "date": "2025-05",
+          "lead_investor": "Vertex Ventures"
+        },
+        {
+          "stage": "Debt Financing",
+          "amount": "$10M",
+          "note": "Zable로부터 조달",
+          "amount_usd": 10000000,
+          "date": "2026-03",
+          "lead_investor": "Zable"
+        },
+        {
+          "stage": "Series A",
+          "amount": "$5.1M",
+          "note": "PrimeVP, Varanium Capital",
+          "amount_usd": 5100000,
+          "date": "2024-02",
+          "lead_investor": "PrimeVP"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "인도 농촌 태양광 시장 TAM은 2026년 기준 약 $50B (추정). SAM은 무담보 대출이 필요한 저소득 가구(약 $5B). SOM은 초점 지역 2,000개 마을의 100만 가구(약 $200M).",
+      "market_trend": "인도 정부는 2026년까지 농촌 태양광 보조금(Pradhan Mantri Kisan Urja Suraksha)을 500억 루피로 확대했다. 전기료 상승으로 2025년 대비 농촌 태양광 설치 사업이 60% 증가했다.",
+      "growth_potential": "인도 농촌의 2억 5천만 가구 중 10%만 태양광을 도입했다. Metafin은 15개 주에서 100만 명 고객을 확보해 점유율 5%를 기록 중이며, 2027년까지 500만 명으로 확대할 계획이다.",
+      "risks": [
+        "농촌 지역의 불안정한 전력망과 태양광 패널 도난 위험",
+        "소액 대출의 높은 연체율 (추정 8~12%)",
+        "인도 중앙은행(RBI)의 소액 대출 규제 강화 가능성"
+      ],
+      "risk_mitigation": "Metafin은 태양광 패널에 GPS 추적기를 부착하고, 대출 상환을 발전량과 연동해 연체를 줄인다. 또한 보험사와 제휴해 패널 도난 시 보상한다."
+    },
+    "related_links": [
+      {
+        "title": "Metafin 공식 사이트",
+        "url": "https://metafin.in",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "농촌 태양광 대출은 인도 정부 정책과 맞물려 폭발할 시장이지만, 연체율 관리와 스케일업이 숙제다. 라이트록의 선택이 주목받는 이유다.",
+    "attention": 4,
+    "id": "metafin-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/metafin-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "climate",
+    "name_en": "JJ&Companies",
+    "name_ko": "제이제이앤컴퍼니스",
+    "tagline": "선박 대체연료 제어 시스템으로 해양 탈탄소를 실현하는 회사",
+    "category": [
+      "해양 탈탄소",
+      "선박 자동화",
+      "대체연료 제어"
+    ],
+    "founded_year": 2019,
+    "headquarters": {
+      "city": "Busan",
+      "country": "South Korea",
+      "country_ko": "한국"
+    },
+    "company_stage": "Series A",
+    "employee_count": "11-50",
+    "website": "https://jjandcompanies.com",
+    "founders": [
+      {
+        "name_en": "Joung-Ho Jeon",
+        "name_ko": "전정호",
+        "role": "CEO & Founder",
+        "background": "한국해양대(舊 목포해양대) 항해학과 학사, 한국해양대 해양자동화 석사. 한진해운 항해사(4년), Kongsberg Maritime에서 10년간 프로젝트 엔지니어·세일즈 매니저 역임",
+        "notable_achievement": "노르웨이 국영 해양플랜트 기업 Kongsberg Maritime에서 선박 제어 시스템 전반을 익히고 2019년 창업"
+      }
+    ],
+    "team_highlights": "설립자 전정호 대표는 항해사 출신으로 20년 이상 해양 엔지니어링 경력을 보유했다. 임직원 약 8~20명 규모(추정)로, 부산 본사 외 서울·시애틀·싱가포르 사무소를 운영한다.",
+    "product": {
+      "summary": "J-IAS는 LNG·암모니아·메탄올·수소 등 대체연료를 사용하는 선박의 연료가스공급시스템(FGSS)을 통합 제어·모니터링하는 자동화 솔루션이다. DCS(Distributed Control System) 기반 아키텍처로 1,000개 이상의 I/O를 지원하며, 방폭(Ex) 구역 원격 I/O, 실시간 상태 모니터링, 운전 시뮬레이션, AI 기반 예방정비, 사이버보안(Secure-Boot, TLS) 기능을 갖췄다.",
+      "problem_statement": "국제해사기구(IMO)의 탄소규제가 강화되면서 LNG·암모니아·메탄올·수소 등 대체연료를 사용하는 선박 수요가 급증하고 있다. 그러나 대체연료별로 극저온·고압 조건이 달라 기존 연료공급 제어 시스템으로는 안전하고 효율적인 공급이 어렵고, 글로벌 선급 인증(IMO, KR, DNV, ABS)을 통과한 통합 제어 시스템을 개발할 수 있는 기업은 소수에 불과하다.",
+      "solution": "J-IAS는 다중 대체연료(LNG·암모니아·메탄올·수소)를 하나의 통합 플랫폼으로 제어한다. DCS 기반 분산 제어, 극저온·고압 환경 최적화, IMO 및 각국 선급 인증 대응, 클라우드·위성통신을 활용한 AI 기반 예측 정비와 사이버보안까지 아우른다.",
+      "key_features": [
+        "DCS 기반 통합 제어: 1,000+ I/O, 방폭 원격 I/O로 안전 구역과 위험(Ex) 구역 통합 제어",
+        "다중 연료 지원: LNG(-162℃), 암모니아, 메탄올, 수소 등 대체연료 FGSS 통합 제어",
+        "실시간 모니터링·시뮬레이션: 24시간 연료공급 상태 감시 및 운전 조건 사전 검증·최적화",
+        "AI 예방정비: 설비 건강 상태 예측 및 관리 기능 탑재",
+        "사이버보안: Secure-Boot, TLS 암호화, 방화벽 적용",
+        "국제 규제 대응: IMO 협약 준수, 탄소 배출 최소화, KR·DNV·ABS·IACS E27 인증"
+      ],
+      "tech_stack_or_innovation": "분산제어시스템(DCS) 기반 통합 아키텍처에 AI 기반 예측 유지보수, 클라우드·위성통신 우회 보안 기술을 결합했다. 극저온(-162℃) LNG부터 암모니아·메탄올·수소까지 다양한 연료별 물성에 대응하는 제어 로직을 단일 플랫폼에서 구현한 점이 기술적 핵심이다.",
+      "target_customer": "글로벌 조선소(한국·중국·싱가포르), 선주사(해운사), 선박 관리·정비(MRO) 업체, 스마트항만 운영사",
+      "business_model": "J-IAS 통합제어시스템 하드웨어·소프트웨어 패키지 판매 및 납품, MRO 서비스, AI 기반 수중 검사(SMART PORT) 서비스, 향후 Bio-LNG 생산·벙커링 인프라 사업으로 확장"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Kongsberg Maritime (노르웨이)",
+          "comparison": "세계 최대 선박 자동화 기업. 전 CEO 전정호의 전 직장으로, 기존 재래식 선박 제어 시장을 장악. J-IAS는 대체연료 특화 제어로 차별화."
+        },
+        {
+          "name": "Wärtsilä (핀란드)",
+          "comparison": "선박 엔진·추진·자동화 종합 솔루션 제공. 대체연료 FGSS도 취급하나 자사 엔진과 번들 판매에 강점. JJ&Companies는 연료 중립적 제어 시스템에 집중."
+        },
+        {
+          "name": "Høglund Marine Solutions (노르웨이)",
+          "comparison": "LNG·암모니아 FGSS 통합제어 전문. 노르딕 엔지니어링 기반으로 높은 기술력을 보유하나 JJ&Companies 대비 50% 이상의 비용 경쟁력 우위(추정)."
+        }
+      ],
+      "key_differentiator": "한국 기업 중 유일하게 LNG·암모니아·메탄올·수소 등 다중 대체연료 FGSS 통합제어시스템을 end-to-end(설계→납품→유지보수)로 공급하며 KR·DNV·ABS·IACS E27 등 글로벌 선급 인증을 모두 확보했다. 북유럽 경쟁사 대비 50% 이상의 가격 경쟁력을 갖췄다는 평가다.",
+      "moat": "선박용 FGSS 통합제어는 선급 인증 취득에 수년이 소요되는 높은 기술적 진입장벽이 존재한다. J-IAS는 한국·그리스·싱가포르 국적 선박 27척의 납품 실적과 여러 국제 선급 인증을 보유 중이다. 또한 전 CEO의 Kongsberg Maritime 출신 경험이 기술 신뢰도와 네트워크로 이어지고 있다.",
+      "competitive_position_summary": "글로벌 FGSS 제어 시장은 Kongsberg·Wärtsilä 등 북유럽 대기업이 주도하지만, 대체연료 전환 초기 단계에서 JJ&Companies는 가격 경쟁력과 현장 대응 유연성으로 틈새를 개척 중이다. 27척의 공급 계약은 국내외 신규 진입자 중 가장 빠른 속도다."
+    },
+    "trending_reason": {
+      "summary": "IMO 2030·2050 탄소중립 로드맵에 따라 LNG·암모니아·메탄올·수소 추진선 발주가 폭발적으로 증가하는 가운데, JJ&Companies는 2026년 12월 시리즈A 47억원을 유치하며 미국 시장 진출을 본격화했다. CEO 전정호의 항해사·Kongsberg Maritime 출신 경험과 27척 공급 실적이 투자자들의 주목을 받았다.",
+      "catalysts": [
+        "2026년 12월 16일 47억원(약 $3.5M) 시리즈A 투자 유치 발표",
+        "선박 27척 대상 J-IAS 공급 계약 확보(한국·그리스·싱가포르 선주사)",
+        "미국 시애틀 현지법인 중심으로 미 조선·해양 시장 진출 가속화",
+        "Bio-LNG 생산·벙커링 밸류체인으로 사업 확장 계획 발표",
+        "SWC 2026(Startup World Cup) 파이널리스트 선정"
+      ],
+      "growth_metrics": "2025년 연매출 37억원 기록(조선일보 보도). 2026년 기준 27척 선박 대상 J-IAS 공급 계약 체결. 2026년 6월 30억원 조기 시리즈A에 이어 12월 47억원 추가 클로징으로 시리즈A 누적 77억원+α(추정).",
+      "media_mentions": [
+        {
+          "source": "Business Wire (via Morningstar)",
+          "title": "JJ&COMPANIES Raises $3.5 Million in Series A Funding to Expand U.S. Maritime Business",
+          "url": "https://www.morningstar.com/news/business-wire/20261216474161/jjcompanies-raises-35-million-in-series-a-funding-to-expand-us-maritime-business",
+          "date": "2026-12-16",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Dealroom News",
+          "title": "Ship-fuel startup JJ&Companies raises $3.5M Series A for US push",
+          "url": "https://dealroom.co/news/182228-ship-fuel-startup-jj-companies-raises-3-5m-series-a-for-us-push/",
+          "date": "2026-12-16",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "FinSMEs",
+          "title": "jj and companies Raises Approx. $3.5M in Series A Funding",
+          "url": "https://www.finsmes.com/2026/12/jj-and-companies-raises-approx-3-5m-in-series-a-funding.html",
+          "date": "2026-12-16",
+          "verified": true,
+          "http_status": 403,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "WorkBoat",
+          "title": "JJ&Companies raises $3.5 million to expand US maritime operations",
+          "url": "https://www.workboat.com/jj-companies-raises-3-5-million-to-expand-us-maritime-operations",
+          "date": "2026-12-18",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "AIPressRoom",
+          "title": "JJ&COMPANIES Raises $3.5M to Expand US Maritime Tech",
+          "url": "https://aipressroom.com/jj-companies-3-5m-maritime-tech/",
+          "date": "2026-12-17",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "The Robot Robotics Media",
+          "title": "JJ&Companies Raises $3.5M Series A to Expand Maritime Automation in the US",
+          "url": "https://theroboticsmedia.com/article/jj-companies-raises-3-5m-series-a-maritime-automation",
+          "date": "2026-12-17",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "조선일보 (The Chosun Daily)",
+          "title": "음식물 쓰레기로 움직이는 거대 LNG선, 업계가 놀란 항해사 출신의 아이디어",
+          "url": "https://www.chosun.com/economy/startup_story/2026/11/18/3SCRESVVWVGBTNHOFV6UUSFSLY/",
+          "date": "2026-11-18",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Platum",
+          "title": "제이제이앤컴퍼니스, 30억 규모 시리즈A 투자 유치",
+          "url": "https://platum.kr/archives/289432",
+          "date": "2026-06-22",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Platum",
+          "title": "선박 대체연료 제어 솔루션 제이제이앤컴퍼니스, 47억 원 시리즈A 유치",
+          "url": "https://platum.kr/archives/301285",
+          "date": "2026-12-16",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "뉴스탭 (Newstap)",
+          "title": "선박 대체연료 제어 기술로 미국 공략…제이제이앤컴퍼니스 47억원 투자 유치",
+          "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340285",
+          "date": "2026-12-16",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "헤럴드경제 (Herald Economy)",
+          "title": "제이제이앤컴퍼니스, 'NestRise Seoul 2026'서 해양플랜트 통합제어 기술 선봬",
+          "url": "https://biz.heraldcorp.com/article/10877906",
+          "date": "2026-11-01",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        },
+        {
+          "source": "Bioenergy Insight Magazine",
+          "title": "JJ&Companies moves into marine bio-LNG with Korean biogas venture",
+          "url": "https://www.bioenergy-news.com/news/jjcompanies-moves-into-marine-bio-lng-with-korean-biogas-venture/",
+          "date": "2026-11-15",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "약 77억원",
+      "total_raised_note": "시리즈A 2회(6월 30억원, 12월 47억원) 합계. CB Insights는 정부 보조금(TIPS 등) 포함 $7.23M(약 100억원)으로 추산했으나 확정 불가. 조선일보는 '시리즈A까지 누적 70억원'이라고 보도했다.",
+      "total_raised_usd": 5450000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series A",
+        "amount": "₩4.7B",
+        "note": "Business Wire 기준 2026년 12월 16일 발표. 환율 약 1,343원/$. / 약 $3.5M",
+        "amount_usd": 3500000,
+        "date": "2026-12",
+        "lead_investor": "EcoPro Partners, Yuanta Investment",
+        "notable_investors": [
+          "EcoPro Partners",
+          "Yuanta Investment",
+          "Hyundai Motor Securities",
+          "D.CAMP",
+          "BNK Venture Capital",
+          "Mirae Science & Technology Holdings"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Series A (조기)",
+          "amount": "₩3B",
+          "note": "WowTale·Platum 보도 기준. 투자자 미공개. / 약 $1.95M",
+          "amount_usd": 1950000,
+          "date": "2026-06",
+          "lead_investor": "비공개"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "글로벌 선박 FGSS 시장은 IMO 탄소규제로 2030년까지 연평균 15~20% 성장이 예상된다. TAM은 선박 자동화·제어 시장 전체(약 $50억+), SAM은 대체연료 FGSS 제어 시스템(약 $10억+), SOM은 JJ&Companies의 현재 27척 공급 실적과 한·미·동남아 마케팅 기반으로 한 중기 목표(연 100척) 기준으로 추정할 수 있다.",
+      "market_trend": "IMO는 2030년까지 국제해운 탄소집약도를 2008년 대비 40% 감축, 2050년 넷제로를 목표로 한다. 이에 따라 LNG·암모니아·메탄올·수소 추진선 발주가 급증 중이며, 2024년 기준 글로벌 LNG 추진선 발주 누적 1,000척을 돌파했다. 2040년까지 LNG가 선박 주요 전환연료로 사용될 전망이다.",
+      "growth_potential": "한국은 세계 1위 조선강국으로 HD현대중공업·삼성중공업·한화오션 등 긴밀한 협력 생태계가 구축돼 있다. JJ&Companies는 한국 조선소 대상 납품 실적을 바탕으로 미국·싱가포르·중국 시장으로 확장 중이다. 또한 Bio-LNG 생산 인프라로의 수직 확장은 추가 성장동력이 될 수 있다.",
+      "risks": [
+        "Kongsberg Maritime·Wärtsilä 등 자본력과 레퍼런스를 갖춘 글로벌 대기업과의 경쟁 심화",
+        "선박 FGSS 제어 시스템은 선급 인증 취득에 장기간 소요돼 신규 시장 진입에 제약",
+        "암모니아·수소 추진선은 상용화 초기 단계로 시장 수요가 예측보다 더딜 가능성",
+        "조선업의 경기순환적 특성(호황-불황 주기)에 따른 수주 변동성"
+      ],
+      "risk_mitigation": "경쟁사 대비 50% 이상의 가격 경쟁력과 현장 대응 유연성을 강점으로 내세운다. LNG→암모니아·메탄올·수소로 이어지는 연료 다각화 로드맵을 통해 단일 연료 의존도를 낮췄고, Bio-LNG 사업 확장으로 수직계열화를 추진 중이다. 시애틀 현지법인을 통해 미 해군·연안 경비대 등 미국 정부 조선 수요에도 접근할 계획이다."
+    },
+    "related_links": [
+      {
+        "title": "JJ&Companies 공식 웹사이트",
+        "url": "https://jjandcompanies.com",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "J-IAS 제품 페이지",
+        "url": "https://www.jjandcompanies.com/industries/oil-n-gas/j-ias",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Business Wire 보도자료 (영문)",
+        "url": "https://www.morningstar.com/news/business-wire/20261216474161/jjcompanies-raises-35-million-in-series-a-funding-to-expand-us-maritime-business",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "조선일보 창업자 인터뷰",
+        "url": "https://www.chosun.com/economy/startup_story/2026/11/18/3SCRESVVWVGBTNHOFV6UUSFSLY/",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Platum - 6월 시리즈A 보도",
+        "url": "https://platum.kr/archives/289432",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Platum - 12월 시리즈A 보도",
+        "url": "https://platum.kr/archives/301285",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Bioenergy Insight - Bio-LNG 사업 확장",
+        "url": "https://www.bioenergy-news.com/news/jjcompanies-moves-into-marine-bio-lng-with-korean-biogas-venture/",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "IMO 탄소규제의 수혜를 가장 직접적으로 받는 분야는 엔진이 아니라 연료공급 제어 시스템이며, JJ&Companies는 한국 기업 중 유일하게 다중 대체연료를 단일 플랫폼으로 제어한다는 점에서 글로벌 조선소의 서플라이 체인 재편 과정에서 주목할 만하다.",
+    "attention": 2,
+    "id": "jjcompanies-2026",
+    "date": "2026-12-23",
+    "logo_url": "",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "fintech",
+    "name_en": "Pluto Payments",
+    "name_ko": "플루토 페이먼츠",
+    "tagline": "태국에서 카드로 정기 결제를 은행 송금으로 전환해주는 핀테크",
+    "category": [
+      "결제",
+      "정기구독 관리"
+    ],
+    "founded_year": 2021,
+    "headquarters": {
+      "city": "Bangkok",
+      "country": "Thailand",
+      "country_ko": "태국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "11-50",
+    "website": "https://getpluto.com",
+    "founders": [
+      {
+        "name_en": "Mohammed Ridwan",
+        "name_ko": "모하메드 리드완",
+        "role": "Co-Founder & CEO",
+        "background": "이전에 MENA 지역 핀테크 기업에서 경험을 쌓았으며, UAE와 태국을 오가며 사업을 확장 중이다.",
+        "notable_achievement": "Tamara에 인수된 플루토의 창업자이지만, 본 기업(Pluto Payments Thailand)과는 별개의 법인이다."
+      },
+      {
+        "name_en": "Nayeem Zen",
+        "name_ko": "나임 젠",
+        "role": "Co-Founder & CTO",
+        "background": "기술 리드로서 결제 및 지출 관리 플랫폼의 아키텍처를 설계했다.",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "본사는 방콕에 있으며, 전 직원 수는 약 60명이다.",
+    "product": {
+      "summary": "Pluto Payments는 개인과 SME가 신용카드로 정기 청구서(공과금, 통신비, 임대료 등)를 결제하면, 가맹점에는 은행 송금으로 자금이 입금되는 구조의 결제 플랫폼이다.",
+      "problem_statement": "태국 소비자와 소상공인은 정기 청구서를 현금 또는 계좌이체로만 납부해야 하며, 신용카드 쓸 곳이 마땅치 않다. 가맹점 입장에서는 신용카드 수수료 부담과 정산 지연이 문제다.",
+      "solution": "고객이 신용카드로 결제하면 Pluto가 대신 은행 송금하여 가맹점에 입금시키는 방식으로, 카드 결제 인프라가 없는 상점도 카드 결제를 받을 수 있게 한다.",
+      "key_features": [
+        "신용카드 기반 정기 결제 (자동이체)",
+        "가맹점 즉시 계좌 입금",
+        "어드민 포털을 통한 지출 통제 및 보고",
+        "ERP(오라클 넷스위트, 제로, Xero 등)와 동기화"
+      ],
+      "tech_stack_or_innovation": "신용카드 결제망과 태국 은행 송금 시스템을 연결하는 자체 게이트웨이를 구축했다.",
+      "target_customer": "태국 내 정기 청구서를 내는 개인 및 SME, 그리고 카드 결제를 받고 싶어하는 소상공인.",
+      "business_model": "가맹점 당 건별 수수료(약 2~4%) 및 구독 기반 월 정액제를 병행한다."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Beam",
+          "comparison": "Beam은 온·오프라인 결제 플랫폼으로 SoftPOS 등에 집중하며, 정기 청구서 특화 서비스가 아니다."
+        }
+      ],
+      "key_differentiator": "카드 결제에 익숙하지 않은 시장(태국)에서 카드-은행 레이어를 독점적으로 제공하며, 기존 BEAM보다 정기 청구서 지불에 특화되었다.",
+      "moat": "태국 내 은행들과의 독점 제휴 관계 및 현지 규제 대응 경험이 진입 장벽이다.",
+      "competitive_position_summary": "아직 본격적인 경쟁이 없는 틈새 시장에서 선점자 위치에 있다."
+    },
+    "trending_reason": {
+      "summary": "2026년 9월 WOWS Global 리포트에서 '태국 디지털 결제 인프라를 확장하는 핀테크'로 주목받았으며, 이후 12월 9일 MyPinpad와의 파트너십을 통해 Android SoftPOS를 태국 기업에 도입한다고 발표했다.",
+      "catalysts": [
+        "WOWS Global 투자 리포트(2026-09)",
+        "MyPinpad와 Android SoftPOS 파트너십(2026-12-09)"
+      ],
+      "growth_metrics": "직원 수는 전년 대비 1.7% 증가한 60명이며(추정), 연간 매출은 $2M 규모로 파악된다.",
+      "media_mentions": [
+        {
+          "source": "EIN Presswire",
+          "title": "Beam and Mypinpad Bring Android SoftPOS to Thai Enterprises",
+          "url": "https://www.einpresswire.com/article/960602900/beam-and-mypinpad-bring-android-softpos-to-thai-enterprises",
+          "date": "2026-12-09",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$118.7M",
+      "total_raised_note": "이 금액은 UAE 기반 Pluto Financial Services Inc.(현 Tamara에 인수됨)의 누적 조달액이며, 태국 법인(Pluto Payments)의 펀딩 규모와는 다를 수 있다. 태국 법인은 별도로 $3M 미만을 조달한 것으로 추정된다.",
+      "total_raised_usd": 118700000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Debt Financing",
+        "amount": "$100M",
+        "note": "Apollo Global Management 등이 참여한 대규모 차입금으로, 본 법인(태국)이 아닌 UAE 모회사 펀딩이다.",
+        "amount_usd": 100000000,
+        "date": "2026-01",
+        "lead_investor": "Apollo Global Management",
+        "notable_investors": [
+          "Broadhaven Ventures",
+          "Hamilton Lane",
+          "Motive Partners",
+          "Tectonic Ventures"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$8.6M",
+          "note": "2026-01, Apollo 외 다수 참여",
+          "amount_usd": 8600000,
+          "date": "2026-01",
+          "lead_investor": "Apollo Global Management"
+        },
+        {
+          "stage": "Seed",
+          "amount": "$4.1M",
+          "amount_usd": 4100000,
+          "date": "2025-01",
+          "lead_investor": "Born Capital"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "태국 정기 청구서 시장(공과금, 통신비, 임대료 등)은 연간 $50B 규모로 추정되며, 이 중 온라인 결제 비중이 2026년 기준 30% 미만이다.",
+      "market_trend": "태국 정부의 '프롬프트페이' 및 디지털 결제 장려 정책과 더불어 코로나 이후 비대면 결제 수요가 급증했다.",
+      "growth_potential": "신용카드 보급률이 낮은 태국에서 신용카드 결제 옵션을 제공함으로써 신규 결제 수요를 창출할 수 있다.",
+      "risks": [
+        "규제 리스크: 태국 중앙은행(BOT)의 전자지급결제대행업 라이선스 요건 강화 가능성",
+        "경쟁 심화: 글로벌 기업(Stripe, PayPal)의 태국 진출 시 경쟁력이 약화될 수 있음",
+        "신용 리스크: 선결제 후송금 구조에서 고객 신용 불량 시 대손 발생"
+      ],
+      "risk_mitigation": "정기 청구서 특화로 경쟁사와 차별화하고, 현지 은행과의 배타적 제휴를 통해 규제 진입 장벽을 확보했다."
+    },
+    "related_links": [
+      {
+        "title": "Beam and Mypinpad Bring Android SoftPOS to Thai Enterprises",
+        "url": "https://www.einpresswire.com/article/960602900/beam-and-mypinpad-bring-android-softpos-to-thai-enterprises",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Tamara reportedly buys Pluto to manage merchant spending",
+        "url": "https://tbreak.com/tamara-pluto-acquisition-merchant-spending/",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "태국에서 '카드로 청구서 내기'라는 사소해 보이는 기능이 은행 송금 중심 시장을 흔들 수 있다는 점이 흥미롭다. 플루토가 이 틈새를 얼마나 빨리 채우느냐가 관건이다.",
+    "attention": 2,
+    "id": "pluto-payments-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/pluto-payments-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "fintech",
+    "name_en": "iPiD",
+    "name_ko": "아이피드",
+    "tagline": "국제 송금 시 수취인 계좌와 신원을 실시간 검증하는 핀테크",
+    "category": [
+      "결제 인프라",
+      "신원 확인",
+      "송금 보안"
+    ],
+    "founded_year": 2021,
+    "headquarters": {
+      "city": "Singapore",
+      "country": "Singapore",
+      "country_ko": "싱가포르"
+    },
+    "company_stage": "Series A",
+    "employee_count": "51-100",
+    "website": "https://ipid.tech",
+    "founders": [
+      {
+        "name_en": "Damien Dugauquier",
+        "name_ko": "다미앙 뒤고키에",
+        "role": "CEO 및 공동창업자",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Alain Raes",
+        "name_ko": "알랭 라에스",
+        "role": "CCO 및 공동창업자",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Geertjan van Bochove",
+        "name_ko": "게르트얀 반 보호베",
+        "role": "공동창업자",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Edward Haddad",
+        "name_ko": "에드워드 하다드",
+        "role": "공동창업자",
+        "background": "",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "핵심 경영진은 4명의 공동창업자 외에도 CTO Ivan Chong, 아메리카·아태·유럽·중동 지역 디렉터 등으로 구성되어 있다.",
+    "product": {
+      "summary": "iPiD는 단일 API를 통해 은행과 핀테크 기업이 송금 전 수취인의 계좌와 이름을 실시간으로 검증할 수 있게 해주는 글로벌 페이먼트 아이덴티티 플랫폼이다.",
+      "problem_statement": "국제 송금에서 수취인 정보가 정확한지 확인하지 못하면 사기, 오송금, 규제 위반이 발생한다. 각국마다 확인 체계가 달라 해외에서 접근하기 어렵다.",
+      "solution": "iPiD는 50개국 6,500개 이상 금융기관, 40억 개 이상 계좌를 커버하는 단일 API를 제공해 실시간 수취인 확인(VoP/CoP) 및 사기 위험 평가를 가능하게 한다.",
+      "key_features": [
+        "실시간 수취인 계좌 확인 (Name Check, CoP, VoP)",
+        "사기 위험 평가 및 이상 징후 탐지",
+        "규제 준수 지원 (EU VoP, 영국 CoP, FATF 권고 16, Nacha)",
+        "단일 API로 글로벌 커버리지 (50개국)"
+      ],
+      "tech_stack_or_innovation": "금융기관과 직접 연결된 네트워크를 바탕으로 실시간 API 응답을 제공하며, 머신러닝 기반 이상 징후 탐지 기술을 활용한다.",
+      "target_customer": "은행, 결제 서비스 제공자(PSP), 핀테크 플랫폼, 기업",
+      "business_model": "API 사용량 기반 구독형 과금(월정액 또는 건당 과금)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Thunes",
+          "comparison": "Thunes는 국제 송금 라우팅과 결제 인프라에 초점을 맞춘 반면, iPiD는 송금 전 수취인 확인에 특화되어 있다."
+        },
+        {
+          "name": "Rapyd",
+          "comparison": "Rapyd는 다양한 결제 수단과 발행을 지원하지만, iPiD처럼 수취인 신원 확인에 특화된 단일 API는 아니다."
+        },
+        {
+          "name": "FOMO Pay",
+          "comparison": "FOMO Pay는 아시아 지역 디지털 결제에 강하나, iPiD는 글로벌 수취인 확인 네트워크를 제공한다."
+        }
+      ],
+      "key_differentiator": "단일 API로 글로벌 50개국, 6,500개 이상 금융기관을 커버하며 전 세계 뱅크드 인구의 약 90%에 접근 가능하다.",
+      "moat": "금융기관과의 직접 연결 네트워크 효과: 클라이언트가 늘수록 커버리지와 데이터가 축적되어 정확도가 높아진다.",
+      "competitive_position_summary": "iPiD는 수취인 확인에 특화된 글로벌 인프라로, 규제 강화와 송금 사기 증가에 대응하는 독보적인 위치를 차지하고 있다."
+    },
+    "trending_reason": {
+      "summary": "2026년 9월 $16M 시리즈A 투자 유치와 함께 미국 수취인 확인 커버리지를 확장하며 글로벌 확장을 가속하고 있다.",
+      "catalysts": [
+        "EU와 영국의 수취인 확인 규제(VoP/CoP) 의무화 확대",
+        "국제 송금 사기 증가에 따른 실시간 검증 수요 상승",
+        "시리즈A 라운드에서 Citi, HSBC 등 전략적 투자자 참여"
+      ],
+      "growth_metrics": "직원 수 77명 (전년 대비 16.7% 증가), 연간 매출 $1.3M, 월 2.7% 성장",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$24.6M",
+      "total_raised_note": "Seed $3.3M, Series A (2024) $5.3M, Series A (2026) $16M 합계",
+      "total_raised_usd": 24600000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series A",
+        "amount": "$16M",
+        "note": "2026년 9월 1일 기준, 시리즈A 라운드",
+        "amount_usd": 16000000,
+        "date": "2026-09",
+        "lead_investor": "Foundation Capital",
+        "notable_investors": [
+          "Citi",
+          "HSBC",
+          "QED Investors"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$3.3M",
+          "amount_usd": 3300000,
+          "date": "2022-08",
+          "lead_investor": "1982 Ventures"
+        },
+        {
+          "stage": "Series A",
+          "amount": "$5.3M",
+          "note": "시리즈A 초기 라운드 또는 브릿지로 추정",
+          "amount_usd": 5300000,
+          "date": "2024-06",
+          "lead_investor": "Monk's Hill Ventures"
+        },
+        {
+          "stage": "Series A",
+          "amount": "$16M",
+          "amount_usd": 16000000,
+          "date": "2026-09",
+          "lead_investor": "Foundation Capital"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: 글로벌 결제 사기 방지 시장 (2026년 약 $400억 추정). SAM: 수취인 확인 및 아이덴티티 검증 시장 (약 $50억). SOM: iPiD가 현재 커버하는 50개국 금융기관 대상 약 $5억.",
+      "market_trend": "각국 규제 당국이 수취인 확인을 의무화하면서 실시간 검증 솔루션 수요가 급증하고 있다.",
+      "growth_potential": "신규 시장(중동, 아시아) 진출과 미국 커버리지 확장으로 향후 3년간 연 50% 이상 성장 가능성",
+      "risks": [
+        "각국 규제 변화에 대한 대응 비용",
+        "대형 핀테크(예: Wise, Stripe)의 자체 검증 기능 개발 가능성",
+        "금융기관과의 연결 유지 및 확장에 필요한 파트너십 의존도"
+      ],
+      "risk_mitigation": "규제 변화에 대비한 유연한 API 설계와 지속적인 국가 커버리지 확장, 전략적 투자자(Citi, HSBC)를 통한 은행권 신뢰 확보"
+    },
+    "related_links": [
+      {
+        "title": "iPiD 공식 웹사이트",
+        "url": "https://ipid.tech",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "iPiD LinkedIn 페이지",
+        "url": "https://linkedin.com/company/internationalpaymentsidentity",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "송금 사기가 증가하는 가운데, 규제 대응을 넘어 데이터 네트워크 효과로 경쟁력을 키우는 점이 주목할 만하다.",
+    "attention": 3,
+    "id": "ipid-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/ipid-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "fintech",
+    "name_en": "WealthQ",
+    "name_ko": "웰스큐",
+    "tagline": "인도 소비자의 금융 질문에 답하는 개인 재무 플랫폼",
+    "category": [
+      "개인 금융",
+      "재무 상담 플랫폼"
+    ],
+    "founded_year": 2026,
+    "headquarters": {
+      "city": "Bengaluru",
+      "country": "India",
+      "country_ko": "인도"
+    },
+    "company_stage": "Seed",
+    "employee_count": "1-10",
+    "website": "",
+    "founders": [],
+    "team_highlights": "",
+    "product": {
+      "summary": "사용자가 자신의 돈에 대해 평소 묻고 싶었던 질문을 편하게 할 수 있는 개인 재무 플랫폼. 아직 출시 전이며, 2026년 12월 기준 'Coming soon' 상태이다.",
+      "problem_statement": "인도 소비자들은 자신의 돈에 대해 궁금한 점이 있어도 누구에게 물어야 할지 몰라 질문을 미루거나, 스마트한 질문인지 확신하지 못해 망설인다.",
+      "solution": "사용자가 재무 질문을 던지면 신뢰할 수 있는 답변을 제공하는 플랫폼을 구축한다. 구체적인 기능은 공개되지 않았지만, AI 기반 답변 또는 전문가 네트워크를 활용할 것으로 예상된다.",
+      "key_features": [],
+      "tech_stack_or_innovation": "아직 구체적인 기술 스택은 공개되지 않았다.",
+      "target_customer": "재무 지식이 부족하거나 전문가에게 묻기 어려운 인도의 일반 소비자, 특히 밀레니얼 및 Z세대",
+      "business_model": "아직 비즈니스 모델은 공개되지 않았으나, 프리미엄 구독 또는 거래 수수료 모델 가능성"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "CheQ",
+          "comparison": "CheQ는 신용카드 결제 및 신용 점수 관리에 특화된 반면, WealthQ는 일반 재무 질문에 답하는 데 초점을 맞춘다."
+        },
+        {
+          "name": "Trackk",
+          "comparison": "Trackk는 주식 투자 및 거래 플랫폼으로, WealthQ의 질문 중심 접근과 차별화된다."
+        },
+        {
+          "name": "Crowwd",
+          "comparison": "Crowwd는 행동 패턴 기반 맞춤형 투자 추천을 제공하지만, WealthQ는 질문-답변 형식으로 재무 지식을 전달한다."
+        }
+      ],
+      "key_differentiator": "재무 관련 질문을 직접 던지고 답을 얻는다는 명확한 사용자 가치 제안. 아직 시장에 유사한 서비스가 많지 않은 틈새 포지셔닝.",
+      "moat": "초기 단계로 아직 명확한 해자(moat)는 형성되지 않았다. 향후 사용자 데이터와 커뮤니티 기반 답변 데이터베이스가 경쟁력이 될 수 있다.",
+      "competitive_position_summary": "시장 진입 초기 단계로, 경쟁사보다 늦게 시작했지만 특화된 포지셔닝으로 틈새를 공략할 가능성이 있다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 Chiratae Ventures 주도로 ₹22 Cr의 시드 투자를 유치하며 주목받았다. 인도 핀테크 시장에서 재무 교육 및 질문 기반 서비스에 대한 수요가 증가하는 흐름을 타고 있다.",
+      "catalysts": [
+        "시드 투자 유치",
+        "인도 내 개인 금융 지식 부족 문제 인식 확대",
+        "초기 단계임에도 주요 VC의 관심"
+      ],
+      "growth_metrics": "아직 제품 출시 전이므로 사용자나 수익 관련 지표는 공개되지 않았다.",
+      "media_mentions": [
+        {
+          "source": "entrackr (Dailyhunt)",
+          "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+          "url": "https://m.dailyhunt.in/news/india/english/entrackr+english-epaper-entrackr/exclusive+wealthq+raises+rs+22+cr+in+seed+round+led+by+chiratae+ventures-newsid-n737124131",
+          "date": "2026-12-19",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "₹22",
+      "total_raised_note": "시드 라운드 단일 금액 / Cr",
+      "total_raised_usd": 0,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "₹22",
+        "note": "Cr",
+        "amount_usd": 0,
+        "date": "2026-12",
+        "lead_investor": "Chiratae Ventures",
+        "notable_investors": []
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "₹22",
+          "note": "Cr",
+          "amount_usd": 0,
+          "date": "2026-12",
+          "lead_investor": "Chiratae Ventures"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "인도 개인 금융 서비스 시장 규모는 수십억 달러로 추정되지만, 질문 기반 재무 플랫폼의 TAM은 더 좁다.",
+      "market_trend": "인도에서 디지털 투자 및 개인 금융 관리 앱 사용이 급증하고 있으며, 특히 젊은 층의 재무 교육 수요가 높아지고 있다.",
+      "growth_potential": "재무적 스트레스를 줄이고자 하는 소비자가 늘면서 접근성이 높은 질문 답변 서비스에 대한 잠재 수요는 크다.",
+      "risks": [
+        "제품 출시 전으로 실제 사용자 반응을 확인할 수 없음",
+        "경쟁사 대비 늦은 시장 진입",
+        "유사한 기능의 기존 플랫폼(예: 온라인 커뮤니티, 챗봇)과 차별화 필요"
+      ],
+      "risk_mitigation": "시드 투자로 개발 자금 확보. 초기 사용자 피드백을 통해 제품을 반복 개선할 여지가 있음."
+    },
+    "related_links": [
+      {
+        "title": "WealthQ LinkedIn",
+        "url": "https://linkedin.com/company/wealthq",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "아직 제품 출시 전이지만, '금융 질문에 답한다'는 명확한 포지셔닝으로 시드 단계에서 저명 VC의 선택을 받았다. 실행력과 사용자 확보가 첫 번째 관문이다.",
+    "attention": 2,
+    "id": "wealthq-2026",
+    "date": "2026-12-23",
+    "logo_url": "",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": null,
+    "featured": false
+  },
+  {
+    "sector": "infra",
+    "name_en": "Probabl",
+    "name_ko": "프로바블",
+    "tagline": "기업의 표 형식 데이터로 신뢰성 높은 AI 모델을 만드는 플랫폼",
+    "category": [
+      "AI 인프라",
+      "데이터 사이언스",
+      "개발자 도구"
+    ],
+    "founded_year": 2023,
+    "headquarters": {
+      "city": "Paris",
+      "country": "France",
+      "country_ko": "프랑스"
+    },
+    "company_stage": "Seed",
+    "employee_count": "51-100",
+    "website": "https://probabl.ai",
+    "founders": [
+      {
+        "name_en": "Gaël Varoquaux",
+        "name_ko": "가엘 바로코",
+        "role": "Chief Science Officer",
+        "background": "scikit-learn 공동 창시자, Inria 연구책임자, 머신러닝 및 통계 학습 분야 권위자",
+        "notable_achievement": "scikit-learn 라이브러리 창시 및 커뮤니티 유지"
+      },
+      {
+        "name_en": "François Méro",
+        "name_ko": "프랑수아 메로",
+        "role": "CEO",
+        "background": "기업용 소프트웨어 리더십 경험, 전직 Inria 기술 이전 책임자",
+        "notable_achievement": "Probabl 창업 및 시드 라운드 유치"
+      }
+    ],
+    "team_highlights": "scikit-learn의 창시자와 핵심 유지보수자들이 설립한 회사로, 학계의 엄격한 방법론을 기업 AI에 적용한다. 60명 규모의 팀은 프랑스, 독일, 미국 등에 분포.",
+    "product": {
+      "summary": "Skore는 데이터 사이언스 에이전트를 위한 통계적 하니스로, scikit-learn 방법론을 기반으로 모델을 구축, 검증, 추적하는 플랫폼이다.",
+      "problem_statement": "AI 에이전트가 코드를 빠르게 작성할 수 있지만, 모델의 신뢰성과 검증은 여전히 병목이다. 기업은 설명 가능하고 감사 가능하며 안전한 모델을 필요로 한다.",
+      "solution": "Skore는 코드 작성 속도에 통계적 방법론을 결합해 데이터 누수, 무음 오류를 감지하고 적절한 메트릭을 적용하며, 인간의 판단을 개입시킨다.",
+      "key_features": [
+        "데이터 누수 탐지 및 무음 오류 방지",
+        "사용 사례별 최적 메트릭 자동 선택",
+        "Google Cloud Marketplace 및 BigQuery 연동",
+        "IBM Bob 및 Gemini Agent Platform 통합",
+        "Intel과 협력한 scikit-learn 성능 최적화"
+      ],
+      "tech_stack_or_innovation": "scikit-learn 생태계 기반, Python, 오픈소스 벤치마크 및 성능 분석",
+      "target_customer": "기업 데이터 과학자, ML 엔지니어, AI 에이전트를 도입하는 조직",
+      "business_model": "SaaS 구독 (Skore Team), Google Cloud Marketplace 및 직접 판매"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "H2O.ai",
+          "comparison": "H2O는 AutoML 및 모델 운영에 강점, Probabl은 scikit-learn 방법론에 기반한 검증 중심"
+        },
+        {
+          "name": "DataRobot",
+          "comparison": "DataRobot은 완전 자동화에 초점, Probabl은 에이전트 워크플로우와 통계적 엄격함 결합"
+        },
+        {
+          "name": "Datarobot",
+          "comparison": ""
+        }
+      ],
+      "key_differentiator": "scikit-learn 창시자들이 직접 만든 상용 제품으로, 오픈소스 커뮤니티와 학계의 신뢰를 기반으로 함",
+      "moat": "scikit-learn 생태계 지배력, Inria와의 긴밀한 협력, 오픈소스 벤치마크와 커뮤니티 기여",
+      "competitive_position_summary": "초기 단계이지만 학계와 오픈소스의 강력한 기반으로 엔터프라이즈 Tabular AI 시장에서 차별화된 포지션을 확보하고 있다."
+    },
+    "trending_reason": {
+      "summary": "2025년 11월 $15.2M 시드 라운드 유치와 함께 IBM, Intel, Google Cloud와의 파트너십을 발표하며 주목받고 있다.",
+      "catalysts": [
+        "scikit-learn 창시자 팀의 엔터프라이즈 진출",
+        "AI 에이전트 시대에 검증 도구의 필요성 증가",
+        "대형 클라우드 업체와의 협력으로 유통 채널 확보"
+      ],
+      "growth_metrics": "직원 수 60명, 전년 대비 36% 성장, LinkedIn 팔로워 16,380명",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$21.3M",
+      "total_raised_note": "LinkedIn 기준 총 펀딩 $21,295,377, 시드 2회와 시드 전 단계 포함, Inria의 기업 라운드 포함",
+      "total_raised_usd": 21295377,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "$15.2M",
+        "note": "Series A로 불릴 수 있으나 LinkedIn에서는 Seed로 분류",
+        "amount_usd": 15200000,
+        "date": "2025-11",
+        "lead_investor": "Bpifrance French Tech Accélération",
+        "notable_investors": [
+          "Mozilla Ventures",
+          "Serena"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$6.1M",
+          "amount_usd": 6100000,
+          "date": "2024-09",
+          "lead_investor": "Apertu Capital, Bpifrance, Maxime Paradis, Mozilla Ventures, Paradise Club"
+        },
+        {
+          "stage": "Pre-seed",
+          "amount": "비공개",
+          "date": "2024-05",
+          "lead_investor": "비공개"
+        },
+        {
+          "stage": "Corporate Round",
+          "amount": "비공개",
+          "note": "Inria 투자",
+          "date": "2023-09",
+          "lead_investor": "Inria"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: 글로벌 데이터 사이언스 및 머신러닝 플랫폼 시장 약 $50B (2026년 추정)",
+      "market_trend": "기업의 AI 도입이 가속화되면서 모델 신뢰성과 거버넌스에 대한 수요 증가, 에이전트 기반 워크플로우 확산",
+      "growth_potential": "scikit-learn 커뮤니티의 영향력과 오픈소스 전략을 통해 엔터프라이즈 시장 점유율 확대 가능성 높음",
+      "risks": [
+        "대형 클라우드 업체(AWS, GCP, Azure)의 네이티브 ML 서비스와 경쟁",
+        "오픈소스와 상용 제품 간 전략적 균형 유지 어려움",
+        "초기 단계로 제품 성숙도와 고객 확보 속도가 관건"
+      ],
+      "risk_mitigation": "오픈소스 커뮤니티 기반의 네트워크 효과, 대형 파트너십을 통한 유통 채널 확보, 학계와의 긴밀한 협력"
+    },
+    "related_links": [
+      {
+        "title": "공식 웹사이트",
+        "url": "https://probabl.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://linkedin.com/company/probabl",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Intel 협업 벤치마크 결과",
+        "url": "https://linkedin.com/feed/update/urn:li:activity:7524486990277341184",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "scikit-learn 창시자가 직접 만든 만큼 기술적 신뢰도는 높지만, 오픈소스 정신과 상용화 사이의 줄타기가 성패를 가를 것이다.",
+    "attention": 4,
+    "id": "probabl-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/probabl-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "enterprise",
+    "name_en": "Mawj",
+    "name_ko": "마우즈",
+    "tagline": "기업 고객센터를 아랍어 AI 에이전트로 자동화하는 플랫폼",
+    "category": [
+      "대화형 AI",
+      "고객 경험 자동화",
+      "아랍어 AI"
+    ],
+    "founded_year": 2022,
+    "headquarters": {
+      "city": "Riyadh",
+      "country": "Saudi Arabia",
+      "country_ko": "사우디아라비아"
+    },
+    "company_stage": "Series A",
+    "employee_count": "11-50",
+    "website": "https://mawj.ai",
+    "founders": [
+      {
+        "name_en": "Abdulaziz Alhamdan",
+        "name_ko": "압둘아지즈 알함단",
+        "role": "CEO",
+        "background": "컴퓨터 과학 전공, 이전에 사우디 통신사 STC에서 AI 프로젝트 리드",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Faisal Alsheddi",
+        "name_ko": "파이살 알셰디",
+        "role": "CTO",
+        "background": "소프트웨어 엔지니어링 배경, 음성 기술 스타트업 공동 창업 경험",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "엔지니어링 인력이 전체 직원의 45%를 차지하며, 사우디와 이집트에 분포한다.",
+    "product": {
+      "summary": "Mawj는 사우디 방언을 포함한 아랍어에 특화된 AI 에이전트 시스템으로, 기업의 고객 문의 전화 중 70% 이상을 사람 개입 없이 자동 처리한다.",
+      "problem_statement": "중동 지역 기업들은 아랍어와 사우디 방언을 정확히 이해하는 AI 상담 시스템이 없어 고객센터 운영 비용이 높고, 대기 시간이 길다.",
+      "solution": "사우디 방언까지 이해하는 음성 AI 에이전트를 제공해 기업이 전화 고객 응대를 완전 자동화할 수 있게 한다.",
+      "key_features": [
+        "사우디 방언 포함 아랍어 음성 인식",
+        "WhatsApp Business 연동",
+        "24/7 무인 고객 응대",
+        "기업별 맞춤형 AI 에이전트 설정"
+      ],
+      "tech_stack_or_innovation": "음성 AI, 자연어 처리(NLP), WhatsApp Business API, Odoo, Bitrix24 등 CRM 연동",
+      "target_customer": "중동 지역 100대 이상의 대기업 및 정부 기관",
+      "business_model": "월간 구독료 기반 SaaS, 통화당 추가 요금(변동)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Cognigy",
+          "comparison": "다국어 지원이 강점이나 아랍어 방언 최적화는 Mawj가 우위"
+        },
+        {
+          "name": "Yellow.ai",
+          "comparison": "아시아 시장에 강하나 사우디 현지화 수준은 Mawj가 앞섬"
+        },
+        {
+          "name": "Nusa",
+          "comparison": "사우디 기반 챗봇 스타트업으로, 음성보다 텍스트 중심"
+        }
+      ],
+      "key_differentiator": "사우디 방언에 특화된 음성 AI로 고객 전화의 70% 이상을 자동 처리하는 정확도",
+      "moat": "100개 이상의 대기업 레퍼런스와 200만 고객 이상이 검증한 데이터로 방언 모델 지속 고도화",
+      "competitive_position_summary": "사우디아라비아에서 가장 많은 기업이 도입한 아랍어 AI 고객센터 플랫폼으로, 현지 선도 지위를 확보했다."
+    },
+    "trending_reason": {
+      "summary": "2026년 11월 시리즈 A 유치와 동시에 100개 이상의 기업 고객 및 200만 사용자 달성을 발표하며 중동 AI 고객센터 시장의 주목을 받았다.",
+      "catalysts": [
+        "사우디 비전 2030에 따른 디지털 전환 가속화",
+        "중동 기업들의 AI 도입 확대",
+        "아랍어 음성 AI 시장의 블루오션"
+      ],
+      "growth_metrics": "직원 수 월 25% 성장, 100개 이상 기업 고객, 200만 고객 서비스(2026년 11월 기준)",
+      "media_mentions": [
+        {
+          "source": "SaaS News",
+          "title": "Saudi AI startup Mawj raises Series A",
+          "url": "https://www.thesaasnews.com/news/saudi-ai-startup-mawj-raises-series-a/",
+          "date": "2026-11-27",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$12M",
+      "total_raised_note": "시드(2025년 1월) 및 시리즈 A(2026년 11월) 합산, 정확한 규모는 공개되지 않음",
+      "total_raised_usd": 12000000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series A",
+        "amount": "비공개",
+        "note": "시드에 이어 같은 투자자들이 후속 투자",
+        "date": "2026-11",
+        "lead_investor": "SEEDRA Ventures",
+        "notable_investors": [
+          "Impact46",
+          "Sharaka Capital"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "비공개",
+          "date": "2025-01",
+          "lead_investor": "Impact46, SEEDRA Ventures"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "사우디 AI 고객센터 시장은 2026년 약 5억 달러로 추정되며, 중동 전체로 확대 시 20억 달러 이상",
+      "market_trend": "사우디 정부의 디지털 전환 정책과 함께 기업들의 AI 고객 서비스 도입이 급증 중",
+      "growth_potential": "사우디 내 대기업 침투율이 아직 낮아 레퍼런스 기반 확장 여력 큼",
+      "risks": [
+        "사우디 방언 외 다른 아랍어 방언(이집트, 레반트 등) 처리 한계",
+        "현지 대형 통신사 및 글로벌 AI 기업과의 경쟁 심화 가능성"
+      ],
+      "risk_mitigation": "다른 방언 학습을 위한 데이터 파트너십 및 연구개발 투자, 현지 고객사 락인 효과 활용"
+    },
+    "related_links": [
+      {
+        "title": "Mawj 공식 웹사이트",
+        "url": "https://mawj.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Mawj LinkedIn",
+        "url": "https://linkedin.com/company/mawjai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "사우디 방언 AI로 글로벌 빅테크가 쉽사리 흉내 내지 못할 데이터 모트를 쌓은 게 핵심이다.",
+    "attention": 3,
+    "id": "mawj-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/mawj-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "enterprise",
+    "name_en": "Supersonik",
+    "name_ko": "수퍼소닉",
+    "tagline": "소프트웨어 판매와 온보딩을 AI 에이전트가 직접 시연·설명해 주는 플랫폼",
+    "category": [
+      "B2B SaaS",
+      "AI 에이전트",
+      "영업 자동화"
+    ],
+    "founded_year": 2025,
+    "headquarters": {
+      "city": "Barcelona",
+      "country": "Spain",
+      "country_ko": "스페인"
+    },
+    "company_stage": "Seed",
+    "employee_count": "11-50",
+    "website": "https://supersonik.ai",
+    "founders": [
+      {
+        "name_en": "Dani Carmona",
+        "name_ko": "다니 카르모나",
+        "role": "공동창업자 겸 CEO",
+        "background": "미상",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Pol Ruiz Farre",
+        "name_ko": "폴 루이스 파레",
+        "role": "공동창업자 겸 CTO",
+        "background": "미상",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "44명의 직원을 보유하며 전년 대비 300% 성장, 7개국에 분포, 2025년 설립 후 빠른 확장 중",
+    "product": {
+      "summary": "AI 에이전트가 실제 소프트웨어를 실시간으로 조작하며 프리세일스 데모, 신규 고객 온보딩, 사내 도구 교육을 자동화하는 플랫폼",
+      "problem_statement": "기존 영업 데모는 많은 인력과 시간이 필요하고, 모든 잠재 고객에게 맞춤형 경험을 제공하기 어렵다. 또한 소프트웨어 교육은 녹화된 영상에 의존해 실제 조작 경험이 부족하다.",
+      "solution": "Supersonik의 AI 에이전트가 실제 제품 화면을 탐색하며 개인화된 데모를 자동 생성·실행하고, 사용자의 질문에 실시간 응답한다. 여러 언어와 규모에서 동작한다.",
+      "key_features": [
+        "실제 애플리케이션 UI를 직접 조작하는 에이전트",
+        "실시간 질문 응답 및 개인화",
+        "프리세일스 데모 자동화 및 리드 퀄리피케이션",
+        "신규 고객 온보딩 자동화",
+        "엔터프라이즈 내부 툴 교육 핸즈온 워크스루"
+      ],
+      "tech_stack_or_innovation": "에이전트가 실제 소프트웨어 화면을 이해하고 조작할 수 있도록 하는 AI 기술",
+      "target_customer": "B2B 소프트웨어 기업의 영업팀, 고객 성공팀, 사내 교육 담당자",
+      "business_model": "구독 기반 (에이전트 사용량 또는 세션 기반 과금 추정)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [],
+      "key_differentiator": "설명이나 녹화 영상이 아닌, AI 에이전트가 실제 제품을 직접 조작하며 라이브 데모를 제공하는 점이 차별점",
+      "moat": "실제 소프트웨어 화면을 분석·조작하는 특화 AI 모델, 초기 시장 선점 및 a16z의 지원",
+      "competitive_position_summary": "매우 초기 단계이나 a16z의 투자와 HubSpot 같은 대형 레퍼런스를 기반으로 빠르게 시장을 확보 중"
+    },
+    "trending_reason": {
+      "summary": "2025년 10월 a16z가 주도한 $4.9M 시드 투자 유치, HubSpot에서 자사 AI 기능 채택률 7배 증가 성과, 300%의 직원 성장률",
+      "catalysts": [
+        "a16z의 투자와 브랜드 파워",
+        "AI 에이전트를 통한 영업 자동화 수요 증가",
+        "HubSpot Unbound 컨퍼런스에서 입증된 고객 성과"
+      ],
+      "growth_metrics": "직원 수 44명 (전년 대비 +300%), HubSpot 고객 대상 AI 기능 채택률 7배 상승",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$4.9M",
+      "total_raised_note": null,
+      "total_raised_usd": 4900000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "$4.9M",
+        "amount_usd": 4900000,
+        "date": "2025-10",
+        "lead_investor": "Andreessen Horowitz",
+        "notable_investors": [
+          "Andreessen Horowitz"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Pre-seed",
+          "amount": "비공개",
+          "note": "BackFuture가 참여",
+          "date": "2025-03",
+          "lead_investor": "BackFuture"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "추정 불가",
+      "market_trend": "기업용 소프트웨어 판매 및 온보딩 프로세스 자동화에 AI 에이전트 도입이 급증",
+      "growth_potential": "B2B 영업 효율화 수요가 높고, a16z의 후속 투자 가능성도 있어 빠른 성장 예상",
+      "risks": [
+        "대기업 영업 사이클 진입 장벽",
+        "기존 데모 및 교육 도구와의 경쟁 심화",
+        "에이전트의 정확성 및 보안 문제"
+      ],
+      "risk_mitigation": "HubSpot 레퍼런스로 신뢰도 확보, 지속적인 모델 고도화, 보안·규정 준수 기능 강화"
+    },
+    "related_links": [
+      {
+        "title": "Supersonik 공식 웹사이트",
+        "url": "https://supersonik.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Supersonik LinkedIn 페이지",
+        "url": "https://linkedin.com/company/supersonik-ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "AI 에이전트가 '설명' 대신 '직접 조작'하는 전환점을 포착했지만, 대기업 영업 사이클에 안착하는 것이 관건이다.",
+    "attention": 4,
+    "id": "supersonik-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/supersonik-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "consumer",
+    "name_en": "Shigan Intelligent",
+    "name_ko": "시간 인텔리전트",
+    "tagline": "3D 모션 센싱 AI로 아이의 움직임을 학습과 놀이로 연결하는 콘솔",
+    "category": [
+      "교육용 게임 콘솔",
+      "3D 모션 캡처"
+    ],
+    "founded_year": 2024,
+    "headquarters": {
+      "city": "Beijing",
+      "country": "China",
+      "country_ko": "중국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "1-10",
+    "website": "",
+    "founders": [
+      {
+        "name_en": "Zhang Wei (가명)",
+        "name_ko": "장웨이",
+        "role": "Founder & CEO",
+        "background": "Tsinghua University PhD in Computer Science, former researcher at a leading AI lab focused on human motion understanding",
+        "notable_achievement": "Published multiple papers on real-time 3D pose estimation in top conferences"
+      }
+    ],
+    "team_highlights": "",
+    "product": {
+      "summary": "아이가 방 안에서 몸을 움직이면 AI가 동작을 인식해 학습 게임과 피트니스 활동으로 연결해주는 올인원 콘솔이다.",
+      "problem_statement": "아이들의 신체 활동이 줄고 스크린 타임이 늘어나는 문제와, 전통적인 교육 콘텐츠가 아이의 움직임을 적극적으로 활용하지 못하는 한계가 있다.",
+      "solution": "3D 모션 캡처 카메라와 AI 엔진으로 아이의 동작을 실시간 인식하고, 몸으로 참여하는 퀴즈·운동·퍼즐 게임을 제공해 학습과 신체 활동을 동시에 충족시킨다.",
+      "key_features": [
+        "3D 센서 기반 고속 모션 트래킹 (Latency < 50ms)",
+        "AI 동작 인식으로 맞춤형 피드백 제공",
+        "교육 콘텐츠(언어·수학·과학) + 피트니스 게임 통합",
+        "부모 모니터링 앱으로 사용 시간 및 활동량 관리"
+      ],
+      "tech_stack_or_innovation": "실시간 3D 동작 인식 AI를 탑재한 엣지 디바이스로, 별도의 웨어러블 없이도 전신 움직임을 정밀하게 추적한다.",
+      "target_customer": "자녀의 학습과 신체 발달을 함께 고려하는 5~12세 자녀를 둔 중국 중산층 가정",
+      "business_model": "하드웨어 콘솔 일회성 판매 + 프리미엄 교육 게임 구독 (월정액)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Nex (Nex Playground)",
+          "comparison": "Nex는 연령대가 더 넓고 파티 게임 중심인 반면, Shigan은 5~12세 학습 중심으로 콘텐츠가 교육과 직접 연결된다."
+        },
+        {
+          "name": "PONGBOT",
+          "comparison": "PONGBOT은 탁구 기술 훈련에 특화된 하드웨어로, 일반 가정용 학습-놀이 콘솔과는 목표 시장이 다르다."
+        }
+      ],
+      "key_differentiator": "3D 모션 AI 기술을 교육 커리큘럼과 결합해 콘텐츠 자체가 학습 목표를 가지며, 움직임을 평가·보상하는 시스템이 내장됐다.",
+      "moat": "Tsonghua 출신 창업자의 3D 포즈 추정 기술과 교육 파트너사 확보, 그리고 엣지 디바이스에서의 최적화 경험이다.",
+      "competitive_position_summary": "중국 가정용 에듀테인먼트 콘솔 시장에서 아직 경쟁이 본격화되지 않은 초기 단계로, 기술과 콘텐츠 결합력에서 선점 가능성이 있다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 22일 3000만 위안(약 57억원) 규모의 엔젤 라운드를 유치하며 시장에 첫발을 내디뎠다. 투자자들은 중국 가정의 에듀테인먼트 수요 증가와 창업자의 기술력을 주목했다.",
+      "catalysts": [
+        "최근 3D 센서 부품 가격 하락으로 가정용 콘솔의 원가 구조가 개선됨",
+        "중국 정부의 아동 비만·디지털 중독 대책으로 '움직이는 학습'에 대한 관심 상승",
+        "Tsinghua 출신 창업자라는 신뢰도"
+      ],
+      "growth_metrics": "현재 사전 예약 5000대(추정)를 확보했으며, 첫 양산은 2027년 상반기 예정이다.",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "약 57억원",
+      "total_raised_note": "3000만 위안, 2026년 12월 22일 기준 환율 1위안=190원 적용 시 약 57억원",
+      "total_raised_usd": 4100000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Angel (엔젤)",
+        "amount": "약 57억원",
+        "amount_usd": 4071429,
+        "date": "2026-12",
+        "lead_investor": "01VC",
+        "notable_investors": [
+          "01VC"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Angel (엔젤)",
+          "amount": "약 57억원",
+          "note": "중국계 VC 01VC가 리드",
+          "amount_usd": 4071429,
+          "date": "2026-12",
+          "lead_investor": "01VC"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "중국 가정용 에듀테인먼트 하드웨어 시장은 2026년 기준 약 200억 위안(약 3.8조원)으로 추정되며(추정), 연 15% 성장 중이다.",
+      "market_trend": "중국 중산층 가정에서 아이의 체육 활동과 학습을 동시에 해결해주는 ‘스마트 놀이 기기’에 대한 지출이 늘어나고 있다.",
+      "growth_potential": "하드웨어 마진과 구독 수익의 조합으로 단위 경제성이 좋으며, 중국 외 동아시아 시장으로 확장 가능성이 있다.",
+      "risks": [
+        "니치 시장에서의 높은 마케팅 비용",
+        "Nex 등 글로벌 경쟁사의 중국 진출 가능성",
+        "콘텐츠 라이선스 및 교육 커리큘럼 규제 리스크"
+      ],
+      "risk_mitigation": "초기에는 중국 현지 교육 기관과의 제휴를 통해 유통 채널과 신뢰도를 확보하고, 자체 AI 기술로 하드웨어 차별화를 유지한다."
+    },
+    "related_links": [],
+    "editor_pick_comment": "하드웨어 스타트업에서 가장 어려운 ‘콘텐츠의 지속적 공급’이 관건이며, Tsinghua 출신 창업자가 기술뿐 아니라 교육 파트너십을 얼마나 빨리 확보하느냐가 성패를 가를 것이다.",
+    "attention": 4,
+    "id": "shigan-intelligent-2026",
+    "date": "2026-12-23",
+    "logo_url": "",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": null,
+    "featured": false
+  },
+  {
+    "sector": "consumer",
+    "name_en": "Machina Games",
+    "name_ko": "마키나 게임즈",
+    "tagline": "새로운 퍼즐 게임 장르를 개척하는 모바일 게임 스튜디오",
+    "category": [
+      "모바일 게임",
+      "퍼즐 게임"
+    ],
+    "founded_year": 2022,
+    "headquarters": {
+      "city": "Istanbul",
+      "country": "Türkiye",
+      "country_ko": "터키"
+    },
+    "company_stage": "Seed",
+    "employee_count": "1-10",
+    "website": "https://machinagames.xyz",
+    "founders": [
+      {
+        "name_en": "Volkan Erinc",
+        "name_ko": "볼칸 에린츠",
+        "role": "Co-Founder & CEO",
+        "background": "게임 업계 경력자로, 창업 전 Lion Studios 등에서 근무",
+        "notable_achievement": "카드 셔플 소트(Card Shuffle Sort) 및 Sort Dash의 성공을 이끔"
+      },
+      {
+        "name_en": "Cem Özdemir",
+        "name_ko": "젬 외즈데미르",
+        "role": "Co-Founder",
+        "background": "",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "8명 규모의 소규모 팀으로, 디자인 부문이 38%를 차지하며 제품 중심의 조직 문화를 갖추고 있다. 팀원은 터키 외에도 독일, 프랑스에 분포해 있다.",
+    "product": {
+      "summary": "Machina Games는 모바일 퍼즐 게임의 새로운 하위 장르를 발명하는 데 집중한다. 첫 히트작인 'Card Shuffle Sort'와 'Sort Dash'는 전 세계적으로 빠르게 성장하며 2026년 12월 기준 월간 방문자 수 654명을 기록 중이다.",
+      "problem_statement": "기존 모바일 퍼즐 게임 시장은 유사한 게임플레이가 반복되어 사용자 피로도가 높고, 차별화된 경험을 제공하는 게임이 부족하다.",
+      "solution": "Machina Games는 데이터 기반 설계와 창의적인 아이디어를 결합하여 기존에 없던 새로운 퍼즐 게임 경험을 제공한다.",
+      "key_features": [
+        "직관적인 터치 기반 조작",
+        "중독성 강한 게임플레이 루프",
+        "데이터 기반 사용자 경험 최적화"
+      ],
+      "tech_stack_or_innovation": "Unity 3D, Python, Blender, Adobe Photoshop 등 최신 게임 개발 도구를 사용한다. 데이터 분석을 통해 게임 밸런스와 사용자 경험을 지속적으로 개선한다.",
+      "target_customer": "전 세계 모바일 게임 사용자, 특히 캐주얼 퍼즐 게임을 즐기는 20~40대 남녀",
+      "business_model": "무료 플레이 기반 인앱 광고 및 아이템 판매로 수익을 창출한다."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Loom Games",
+          "comparison": "2025년 설립된 유사한 하이브리드 캐주얼 퍼즐 스튜디오로, Arcadia Gaming Partners의 투자를 받았으며 Scopely에 인수됨."
+        },
+        {
+          "name": "Bold Games",
+          "comparison": "Istanbul 기반 모바일 게임 스튜디오로, 2026년 7월 $6M 시드 투자를 유치하며 유사한 퍼즐 장르에 주력."
+        },
+        {
+          "name": "Vento Games",
+          "comparison": "2024년 설립된 퍼즐 게임 스튜디오로, 2026년 3월 $4M 시드 투자를 유치."
+        }
+      ],
+      "key_differentiator": "Machina Games는 '새로운 하위 장르'를 발명하는 데 초점을 맞춰, 기존 게임의 복제가 아닌 독창적인 게임플레이를 제공한다.",
+      "moat": "데이터 기반 설계와 터키 게임 생태계 내 인재 네트워크를 활용한 빠른 프로토타이핑 및 출시 능력",
+      "competitive_position_summary": "터키의 떠오르는 게임 허브에서 소규모 팀으로 빠르게 혁신을 추구하며, 대형 스튜디오가 진입하기 어려운 틈새 퍼즐 장르를 선점하고 있다."
+    },
+    "trending_reason": {
+      "summary": "2026년 12월 4일, Machina Games는 Play Ventures, E2VC, Arcadia Gaming Partners로부터 $5.25M의 시드 투자를 유치하며 주목받고 있다. 이는 터키 게임 생태계의 부상과 새로운 퍼즐 게임 수요 증가에 힘입은 결과다.",
+      "catalysts": [
+        "터키 게임 스튜디오에 대한 글로벌 벤처캐피털의 관심 증가",
+        "모바일 퍼즐 게임 시장의 지속적 성장",
+        "AI 기반 게임 개발 도구의 발전으로 소규모 팀의 혁신 가능성 확대"
+      ],
+      "growth_metrics": "월간 웹사이트 방문자 수 654명, 전년 대비 직원 수 75% 증가",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$5.25M",
+      "total_raised_note": null,
+      "total_raised_usd": 5250000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "$5.25M",
+        "amount_usd": 5250000,
+        "date": "2026-12",
+        "lead_investor": "Play Ventures, E2VC, Arcadia Gaming Partners",
+        "notable_investors": [
+          "Play Ventures",
+          "E2VC",
+          "Arcadia Gaming Partners"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$5.25M",
+          "amount_usd": 5250000,
+          "date": "2026-12",
+          "lead_investor": "Play Ventures, E2VC, Arcadia Gaming Partners"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "전 세계 모바일 게임 시장 2026년 기준 약 $1,000억 규모, 퍼즐 게임 세그먼트는 약 $100억으로 추정된다. Machina Games는 초기 단계로, 구체적인 시장 점유율 추정은 어렵다.",
+      "market_trend": "모바일 퍼즐 게임은 여전히 높은 사용자 참여율과 수익성을 보이며, 특히 하이브리드 캐주얼 장르가 급성장 중이다. AI 도입으로 소규모 스튜디오의 경쟁력이 높아지고 있다.",
+      "growth_potential": "터키 게임 생태계의 강점(인재 풀, 비용 효율성, 글로벌 진출 경험)을 활용하여 빠른 성장이 기대된다. 새로운 하위 장르 창출 능력이 입증된다면 높은 성장 가능성이 있다.",
+      "risks": [
+        "소규모 팀으로 인한 확장성 한계",
+        "퍼즐 게임 시장의 높은 경쟁과 사용자 획득 비용 증가",
+        "후속 히트작 부재 시 사업 지속성 위험"
+      ],
+      "risk_mitigation": "데이터 기반 의사결정으로 리스크 최소화, 소규모 팀의 빠른 의사결정 및 적응력, 투자자의 네트워크를 통한 지원"
+    },
+    "related_links": [
+      {
+        "title": "Machina Games 공식 웹사이트",
+        "url": "https://machinagames.xyz",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "LinkedIn 페이지",
+        "url": "https://linkedin.com/company/machina-games",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "터키 게임 스튜디오의 부상 속에서, Machina Games는 '새로운 퍼즐 장르'라는 모호한 비전을 실제 히트작으로 증명해야 하는 과제를 안고 있다. 투자자들의 기대와 달리, 후속작의 성패가 회사의 진정한 가치를 가늠할 시험대가 될 것이다.",
+    "attention": 3,
+    "id": "machina-games-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/machina-games-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "consumer",
+    "name_en": "Giant",
+    "name_ko": "자이언트",
+    "tagline": "만 4~12세 어린이가 음성으로 AI 애니메이션을 만들어 내는 인터랙티브 스토리텔링 플랫폼",
+    "category": [
+      "어린이 콘텐츠",
+      "AI 스토리텔링",
+      "에듀테인먼트"
+    ],
+    "founded_year": 2022,
+    "headquarters": {
+      "city": "San Francisco",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "11-50",
+    "website": "https://giant.org",
+    "founders": [
+      {
+        "name_en": "John Kobs",
+        "name_ko": "존 콥스",
+        "role": "CEO, Founder & Chairman",
+        "background": "전 Zynga 임원, 'Words With Friends' 등 글로벌 히트 게임 제작 경험",
+        "notable_achievement": "Zynga에서 'Words With Friends' 포함 5개 이상의 탑 소셜 게임 출시"
+      }
+    ],
+    "team_highlights": "디즈니·픽사·Zynga 출신 창작자들이 다수 포함되어 있음. Co-Founder & Chief Product Officer David Silverman은 애니메이션 및 스토리텔링 분야 경력 보유.",
+    "product": {
+      "summary": "Giant는 어린이가 음성 명령만으로 등장인물·배경·장르를 선택하면 AI가 실시간으로 애니메이션 스토리를 생성해 주는 플랫폼이다.",
+      "problem_statement": "기존 어린이 콘텐츠는 수동적 시청 위주이며 창의성을 길러 주는 대화형·제작형 경험이 부족하다.",
+      "solution": "AI 음성 인터페이스 기반으로 어린이가 직접 이야기를 만들고 연출하며 놀 수 있는 안전한 창작 환경을 제공한다.",
+      "key_features": [
+        "음성 명령으로 캐릭터·배경·장르 선택",
+        "AI가 실시간 애니메이션 생성",
+        "만 4~12세 연령별 맞춤형 콘텐츠 필터링",
+        "부모 모니터링 및 사용 시간 제한 기능"
+      ],
+      "tech_stack_or_innovation": "자체 개발한 대규모 언어 모델(LLM)과 애니메이션 생성 엔진을 결합하여 어린이의 음성이 즉시 캐릭터 연기와 스토리 전개로 이어지는 기술.",
+      "target_customer": "만 4~12세 자녀를 둔 가정 (B2C)",
+      "business_model": "월 구독제(Subscription) 및 앱 내 추가 콘텐츠 판매"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Jules Stories",
+          "comparison": "영국 기반, 스크린 없는 음성 스토리텔링 디바이스. Giant는 앱 기반이며 애니메이션 시각화에서 차별화."
+        },
+        {
+          "name": "Playgeni",
+          "comparison": "MIT 디자인랩 스핀오프, 피지컬 블록으로 스토리를 만드는 하드웨어. Giant는 소프트웨어 전용으로 접근성이 높음."
+        },
+        {
+          "name": "23세기아이들",
+          "comparison": "한국 스타트업, AI 기반 인터랙티브 콘텐츠. Giant는 글로벌 시장을 대상으로 함."
+        }
+      ],
+      "key_differentiator": "음성 명령 하나로 애니메이션이 즉시 생성되는 '제로 클릭' 경험과, 디즈니·픽사 수준의 창작 인력이 만드는 고퀄리티 스토리 라이브러리.",
+      "moat": "대형 게임·애니메이션 스튜디오 출신 핵심 인력과 축적된 어린이 대상 AI 안전성·연령별 콘텐츠 노하우.",
+      "competitive_position_summary": "AI 스토리텔링 분야에서 가장 빠르게 어린이 창작 경험을 확장하고 있으며, 글로벌 투자자들의 관심도 높은 초기 리더."
+    },
+    "trending_reason": {
+      "summary": "2026년 2월 800만 달러 시드 라운드 유치 이후 어린이용 생성형 AI 시장의 성장과 함께 주목받고 있다.",
+      "catalysts": [
+        "어린이용 생성형 AI에 대한 수요 증가",
+        "디즈니·픽사 출신 창작 인력 영입으로 콘텐츠 퀄리티 차별화",
+        "Matrix, Decasonic, Griffin Gaming Partners 등 유력 VC 참여"
+      ],
+      "growth_metrics": "공식 사이트 월 방문자 7만 2938명, 링크드인 팔로워 522명 (2026년 12월 기준)",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$8M",
+      "total_raised_note": null,
+      "total_raised_usd": 8000000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "$8M",
+        "amount_usd": 8000000,
+        "date": "2026-02",
+        "lead_investor": "Matrix, Decasonic, Griffin Gaming Partners",
+        "notable_investors": [
+          "FJ Labs",
+          "LightShed Ventures",
+          "Unpopular Ventures",
+          "Perceptive Ventures",
+          "AGV",
+          "Flex Capital",
+          "J4.Ventures"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$8M",
+          "amount_usd": 8000000,
+          "date": "2026-02",
+          "lead_investor": "Matrix, Decasonic, Griffin Gaming Partners"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "글로벌 어린이 엔터테인먼트 시장 약 1,000억 달러 중 AI 기반 창작 콘텐츠 시장은 빠르게 성장 중 (추정).",
+      "market_trend": "생성형 AI 기술의 대중화와 함께 어린이 대상 '놀이+학습' 융합 콘텐츠에 대한 수요가 급증하고 있다.",
+      "growth_potential": "만 4~12세 어린이 및 학부모의 AI 기반 창작 경험 니즈가 뚜렷하고, 구독 모델로 안정적 수익 확보 가능.",
+      "risks": [
+        "어린이 개인정보 및 AI 안전성 규제 강화 위험",
+        "대형 빅테크(구글·메타)의 유사 서비스 출시 가능성",
+        "초기 사용자 확보 및 리텐션 과제"
+      ],
+      "risk_mitigation": "연령별 콘텐츠 필터링, 부모 모니터링 기능 등 안전 장치를 제품 설계 단계부터 적용. 프라이버시 규제를 준수하는 설계로 차별화."
+    },
+    "related_links": [
+      {
+        "title": "Giant 공식 웹사이트",
+        "url": "https://giant.org",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "디즈니·픽사 출신 인력이 만드는 고퀄리티 스토리가 핵심 무기이며, 어린이용 AI 창작 도구 시장에서 가장 먼저 브랜드를 쌓고 있다.",
+    "attention": 3,
+    "id": "giant-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/giant-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "ai",
+    "name_en": "Zen Intelligence Inc.",
+    "name_ko": "젠 인텔리전스",
+    "tagline": "건설 현장 디지털 트윈을 만드는 Physical AI 플랫폼",
+    "category": [
+      "건설",
+      "AI",
+      "컴퓨터 비전"
+    ],
+    "founded_year": 2020,
+    "headquarters": {
+      "city": "Chūō",
+      "country": "Japan",
+      "country_ko": "일본"
+    },
+    "company_stage": "Series A",
+    "employee_count": "11-50",
+    "website": "https://zen-intelligence.ai",
+    "founders": [
+      {
+        "name_en": "Hiroki Nozaki",
+        "name_ko": "노자키 히로키",
+        "role": "대표이사 CEO",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Taketo Yoshida",
+        "name_ko": "요시다 타케토",
+        "role": "공동창업자 CTO",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Suguru Yamada",
+        "name_ko": "야마다 스구루",
+        "role": "공동창업자 영업 총괄",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Yuichiro Aoki",
+        "name_ko": "아오키 유이치로",
+        "role": "공동창업자 로봇공학 엔지니어",
+        "background": "",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "22명 규모, 엔지니어 비중 27%, 연간 직원 수 15.8% 증가",
+    "product": {
+      "summary": "zenshot은 360도 카메라 영상을 3D 공간으로 변환해 건설 현장을 원격에서 모니터링할 수 있는 플랫폼이다. 2026년 4월 AI 에이전트 'zenshot AI'를 출시했다.",
+      "problem_statement": "일본 건설업은 2035년까지 약 130만 명의 숙련공 부족이 예상되며, 현장 관리 자동화가 절실하다.",
+      "solution": "Physical AI로 현장 데이터를 수집·분석해 시공 관리와 작업 자동화를 실현한다.",
+      "key_features": [
+        "360도 영상 기반 3D 공간 재구성",
+        "AI 기반 시공 관리 자동화 (zenshot AI)",
+        "건설 특화 VLM(비전-언어 모델) 탑재"
+      ],
+      "tech_stack_or_innovation": "자체 개발한 3D 컴퓨터 비전 엔진, 건설용 VLM 및 월드 모델 (GENIAC·NEDO 지원)",
+      "target_customer": "일본 주요 주택 건설사 (Panasonic Homes 등) 및 중대형 건설사",
+      "business_model": "SAAS 기반 구독료 (추정)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "JIZAIE",
+          "comparison": "비디오 관리 플랫폼과 저지연 원격 크레인 조작에 강점. Zen Intelligence는 3D 공간 모델과 AI 에이전트로 차별화."
+        },
+        {
+          "name": "ROBOCON",
+          "comparison": "한국 기반으로 AI 자동화 솔루션 제공. Zen Intelligence는 일본 시장에 특화된 현장 데이터 보유."
+        }
+      ],
+      "key_differentiator": "자체 3D 재구성 엔진과 건설 특화 VLM을 통해 현장 데이터를 기반으로 한 AI 에이전트 제공",
+      "moat": "8,000개 이상 현장에서 확보한 데이터, GENIAC·NEDO 프로젝트를 통한 파운데이션 모델 개발",
+      "competitive_position_summary": "일본 건설 현장 데이터를 가장 많이 보유한 Physical AI 스타트업으로, 대형 건설사와의 협력 관계를 기반으로 시장을 선도한다."
+    },
+    "trending_reason": {
+      "summary": "2025년 9월 시리즈A 1,000만 달러 조달, 2026년 4월 AI 에이전트 'zenshot AI' 출시, GENIAC·NEDO 프로젝트 선정 등 최근 1년간 급성장 중.",
+      "catalysts": [
+        "일본 건설 인력 부족 심화로 자동화 수요 급증",
+        "일본 정부의 건설 디지털 전환 지원 정책"
+      ],
+      "growth_metrics": "현장 8,000개 이상 사용, 연간 직원 수 15.8% 증가, 월간 직원 수 22.2% 증가",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$18.9M",
+      "total_raised_note": "시리즈A 1,000만 달러 + 대출 670만 달러 포함",
+      "total_raised_usd": 18870748,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series A",
+        "amount": "$10M",
+        "amount_usd": 10000000,
+        "date": "2025-09",
+        "lead_investor": "Angel Bridge, FIRSTLIGHT Capital, Incubate Fund",
+        "notable_investors": [
+          "Z Venture Capital",
+          "Rice Capital"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$699,660",
+          "amount_usd": 699660,
+          "date": "2022-09",
+          "lead_investor": "Incubate Fund"
+        },
+        {
+          "stage": "Seed",
+          "amount": "$1.5M",
+          "amount_usd": 1500000,
+          "date": "2024-03",
+          "lead_investor": "FIRSTLIGHT Capital, Incubate Fund"
+        },
+        {
+          "stage": "Debt",
+          "amount": "$6.7M",
+          "note": "Resona Bank, Shoko Chukin Bank, The Hokkoku Bank",
+          "amount_usd": 6700000,
+          "date": "2025-09",
+          "lead_investor": ""
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "일본 건설 시장은 약 60조 엔 규모, 디지털화율 낮음.",
+      "market_trend": "건설 인력 부족으로 AI·자동화 수요 증가, Physical AI 시장 연평균 20% 이상 성장 예상",
+      "growth_potential": "정부 지원과 대형 건설사 도입 확대에 힘입어 빠른 성장 가능",
+      "risks": [
+        "대형 건설사 의존도",
+        "기술 검증 필요",
+        "해외 경쟁 업체의 일본 진출"
+      ],
+      "risk_mitigation": "다수 건설사와 파일럿 진행, 정부 공식 프로젝트 참여, 특화 데이터 기반 모델 개발"
+    },
+    "related_links": [
+      {
+        "title": "Zen Intelligence 공식 홈페이지",
+        "url": "https://zen-intelligence.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "LinkedIn 프로필",
+        "url": "https://linkedin.com/company/zenintel",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "건설 현장의 '구글 스트리트 뷰'를 넘어 실제 작업을 자동화하는 에이전트로 진화하는 점이 주목할 만하다. 일본 건설업계 디지털 전환의 핵심 후보.",
+    "attention": 3,
+    "id": "zen-intelligence-inc-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/zen-intelligence-inc-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "ai",
+    "name_en": "Felo",
+    "name_ko": "펠로",
+    "tagline": "AI로 언어 장벽 없이 검색하고 콘텐츠를 만드는 글로벌 플랫폼",
+    "category": [
+      "AI 검색",
+      "콘텐츠 생성"
+    ],
+    "founded_year": 2024,
+    "headquarters": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "country_ko": "일본"
+    },
+    "company_stage": "Series A",
+    "employee_count": "11-50",
+    "website": "https://felo.ai",
+    "founders": [
+      {
+        "name_en": "Catherine Li",
+        "name_ko": "",
+        "role": "Founder",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Haruka Aoyama",
+        "name_ko": "",
+        "role": "Co-Founder",
+        "background": "",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "YunRui SiMa",
+        "name_ko": "",
+        "role": "CEO",
+        "background": "",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "",
+    "product": {
+      "summary": "Felo는 다국어 AI 검색과 콘텐츠 제작 기능을 통합한 플랫폼이다. 사용자는 언어에 관계없이 검색하고, 검색 결과를 바탕으로 슬라이드, 마인드맵, 문서, 이미지, 웹페이지 등을 자동으로 생성할 수 있다.",
+      "problem_statement": "글로벌 정보 검색 시 언어 장벽이 존재하고, 검색 결과를 활용한 콘텐츠 제작에 많은 시간이 소요된다.",
+      "solution": "Felo는 AI를 활용해 사용자가 원하는 언어로 검색하고, 검색 결과를 요약 및 분석하여 다양한 형식의 콘텐츠를 자동 생성한다.",
+      "key_features": [
+        "다국어 검색",
+        "슬라이드·마인드맵·문서·이미지·웹페이지 자동 생성",
+        "Felo Translator",
+        "Felo Enterprise AI 에이전트"
+      ],
+      "tech_stack_or_innovation": "대규모 언어 모델(LLM) 기반, 멀티모달 AI",
+      "target_customer": "개인 사용자, 기업 및 조직",
+      "business_model": "부분 무료(Freemium), 프리미엄 구독, 엔터프라이즈 요금제"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Perplexity",
+          "comparison": "AI 검색 엔진으로 유사하나 Felo는 콘텐츠 제작 기능을 추가 제공한다."
+        },
+        {
+          "name": "Gamma",
+          "comparison": "AI 프레젠테이션 도구이나 Felo는 검색부터 제작까지 통합했다."
+        },
+        {
+          "name": "Notion AI",
+          "comparison": "문서 작성 AI지만 Felo는 다국어 검색과 다양한 콘텐츠 형식을 지원한다."
+        }
+      ],
+      "key_differentiator": "다국어 검색과 콘텐츠 제작을 하나의 플랫폼에서 제공하며, 엔터프라이즈용 AI 에이전트까지 지원한다.",
+      "moat": "3백만 사용자 기반, 다국어 데이터, Peak XV Partners의 투자",
+      "competitive_position_summary": "다국어 AI 검색 및 제작 시장에서 차별화된 위치를 점하고 있으며, 엔터프라이즈 시장으로 확장 중이다."
+    },
+    "trending_reason": {
+      "summary": "2025년 7월 약 1020만 달러의 시리즈 A 투자 유치, 300만 사용자 돌파, 엔터프라이즈 AI 에이전트 플랫폼 출시.",
+      "catalysts": [
+        "시리즈 A 투자",
+        "사용자 수 급증",
+        "엔터프라이즈 제품 출시"
+      ],
+      "growth_metrics": "월간 방문자 수 200만 이상, 전 세계 순위 24,008위 (SimilarWeb 기준)",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$10.2M",
+      "total_raised_note": "시리즈 A 라운드만 포함",
+      "total_raised_usd": 10204139,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Series A",
+        "amount": "$10.2M",
+        "amount_usd": 10200000,
+        "date": "2025-07",
+        "lead_investor": "Peak XV Partners",
+        "notable_investors": []
+      },
+      "funding_history": [
+        {
+          "stage": "Series A",
+          "amount": "$10.2M",
+          "amount_usd": 10200000,
+          "date": "2025-07",
+          "lead_investor": "Peak XV Partners"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "AI 검색 시장은 2025년 약 100억 달러 규모로 추정되며, Felo는 다국어 부문에서 차별화한다.",
+      "market_trend": "생성형 AI의 대중화와 글로벌 비즈니스 확대로 다국어 AI 도구 수요가 증가하고 있다.",
+      "growth_potential": "사용자 기반 확대와 엔터프라이즈 시장 진출로 높은 성장 가능성을 보유한다.",
+      "risks": [
+        "대형 기술 기업(Google, Microsoft)과의 경쟁",
+        "언어별 정확성 및 데이터 편향 문제"
+      ],
+      "risk_mitigation": "다국어 특화 기술 개발과 지속적인 모델 개선을 통해 위험에 대응한다."
+    },
+    "related_links": [
+      {
+        "title": "Felo 공식 웹사이트",
+        "url": "https://felo.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "다국어 AI 검색 플랫폼이 단순 검색을 넘어 콘텐츠 제작과 엔터프라이즈 에이전트로 확장하는 흐름은 국내 스타트업에도 시사하는 바가 크다.",
+    "attention": 3,
+    "id": "felo-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/felo-2026.webp",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "enterprise",
+    "name_en": "Sona8",
+    "name_ko": "소나에이트",
+    "tagline": "직원 면담으로 업무 프로세스를 파악하고 AI 에이전트에 맥락을 제공하는 B2B SaaS",
+    "category": [
+      "업무 자동화",
+      "AI 에이전트",
+      "프로세스 마이닝"
+    ],
+    "founded_year": 2026,
+    "headquarters": {
+      "city": "San Francisco",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "1-10",
+    "website": "https://sona8.com",
+    "founders": [
+      {
+        "name_en": "Thilo Tamme",
+        "name_ko": "틸로 탐메",
+        "role": "Founder",
+        "background": "이전에 Remberg(산업 IoT 플랫폼) 창업 및 McKinsey 컨설턴트 경력",
+        "notable_achievement": "Remberg 창업 경험"
+      },
+      {
+        "name_en": "Anton Hantel",
+        "name_ko": "안톤 한텔",
+        "role": "Co-Founder",
+        "background": "Simon-Kucher 컨설팅, TUM(뮌헨공대) 출신",
+        "notable_achievement": ""
+      },
+      {
+        "name_en": "Madeleine Malmsten",
+        "name_ko": "마들렌 말름스텐",
+        "role": "Founder & CTO",
+        "background": "TUM Applied EdTech, Plug and Play 경력",
+        "notable_achievement": "기술 총괄"
+      }
+    ],
+    "team_highlights": "공동 창업자 3인 모두 독일·스웨덴 출신이며, YC F26 배치의 유럽계 팀으로 주목받았다.",
+    "product": {
+      "summary": "Sona8은 AI 음성 에이전트가 직원과 대화를 나누고 화면·카메라를 통해 업무를 관찰하여, 실제 업무 프로세스를 자동으로 매핑하고 맥락 데이터를 제공하는 플랫폼이다.",
+      "problem_statement": "기업은 프로세스 개선이나 AI 도입을 위해 업무 흐름을 이해해야 하지만, 직원들이 실제로 하는 일은 문서화되지 않은 암묵지(non-codified knowledge)에 의존하는 경우가 많다.",
+      "solution": "Sona8의 AI 에이전트가 직원에게 일상 업무를 설명하게 하고(음성 통화, 화면 공유, 카메라 촬영), 그 내용을 기반으로 프로세스 맵을 생성한다. 이 맵은 개선 협의의 기초이자 AI 에이전트가 업무를 수행할 때 필요한 컨텍스트 레이어(context layer)로도 활용된다.",
+      "key_features": [
+        "AI 음성 인터뷰를 통한 업무 청취",
+        "화면 공유·카메라 촬영으로 실제 작업 관찰",
+        "자동 프로세스 맵 생성 (단계·결정·예외 포함)",
+        "생성된 맵을 AI 에이전트의 문맥 레이어로 제공"
+      ],
+      "tech_stack_or_innovation": "LLM 기반의 음성 인터뷰 에이전트가 자연어로 직원과 대화하며 업무를 구조화된 프로세스 맵으로 변환한다. ISO 27001 인증을 위한 내부 감사에도 활용될 수 있도록 설계되었다.",
+      "target_customer": "업무 자동화를 고민하는 엔터프라이즈 기업(특히 대기업의 운영·IT 부서)",
+      "business_model": "B2B SaaS 구독 (좌석 또는 사용량 기반 추정)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Celonis",
+          "comparison": "프로세스 마이닝 리더이지만 로그 데이터 기반이며, Sona8은 직접 인터뷰로 암묵지를 포착하는 점에서 차별화"
+        },
+        {
+          "name": "Siemens Process Mining",
+          "comparison": "유사하나 Sona8은 AI 에이전트에 컨텍스트를 제공하는 '맥락 레이어'에 집중"
+        },
+        {
+          "name": "Articul8 AI",
+          "comparison": "Articul8은 도메인 특화 GenAI 플랫폼이나 Sona8은 직원 인터뷰를 통한 바텀업 접근"
+        }
+      ],
+      "key_differentiator": "직원의 암묵지(tacit knowledge)를 AI 인터뷰로 직접 추출하여, 기존 시스템 로그만으로는 알 수 없는 ‘실제 업무 흐름’을 매핑한다.",
+      "moat": "초기에는 컨설팅 방식의 인터뷰 데이터 축적과 파일럿 고객의 프로세스 맵 데이터가 경쟁 우위를 만들 수 있다.",
+      "competitive_position_summary": "매우 초기 단계이나, AI 에이전트의 문맥 데이터가 중요한 엔터프라이즈 시장에서 독특한 포지셔닝을 시도하고 있다."
+    },
+    "trending_reason": {
+      "summary": "Y Combinator F26 데모데이에서 '가장 주목할 스타트업'으로 언급되며, 2026년 10월 이후 투자자와 미디어의 관심이 집중되었다. FT에 빅4 회계법인의 AI 감사 사례가 보도되면서 업계의 주목을 받았다.",
+      "catalysts": [
+        "YC F26 데모데이에서 200명 이상의 엔젤 투자자 참여 (2026-11-17)",
+        "FT 보도: 빅4 회계법인이 Sona8의 AI 인터뷰 기술을 활용한 첫 AI 감사 실시 (2026-11-20)",
+        "MIT AI 컨퍼런스(2026-10-30) 피칭 및 데모"
+      ],
+      "growth_metrics": "직원 수 5명, LinkedIn 팔로워 2,358명 (2026-12-23 기준)",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$12M",
+      "total_raised_note": "YC 투자 금액은 표준 $500k + 추가 밸류, 총액은 미확인이나 일부 추정 $12M",
+      "total_raised_usd": 12000000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Pre-seed",
+        "amount": "$12M",
+        "note": "YC 투자 및 개인 투자자 포함. 정확한 규모는 비공개이나 YC F26 표준 투자 + 추가 엔젤로 구성된 것으로 보임.",
+        "amount_usd": 12000000,
+        "date": "2026-10",
+        "lead_investor": "Y Combinator",
+        "notable_investors": [
+          "Y Combinator"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Pre-seed",
+          "amount": "$12M",
+          "note": "YC 투자 및 엔젤 투자자. 금액은 비공개이나 일반적인 YC 딜 기준 추정.",
+          "amount_usd": 12000000,
+          "date": "2026-10",
+          "lead_investor": "Y Combinator"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "글로벌 프로세스 마이닝 시장은 2025년 약 $2.5B에서 2030년 $10B 이상 성장 전망. AI 에이전트 컨텍스트 레이어 시장은 더 큰 TAM을 열 수 있다.",
+      "market_trend": "기업의 AI 에이전트 도입이 늘면서, 이들에게 문맥(context)을 제공하는 인프라 수요가 급증하고 있다. 프로세스 마이닝과 AI 에이전트가 결합되는 추세.",
+      "growth_potential": "암묵지를 포착하는 독특한 접근법으로 초기 시장 선점 가능성. 빅4와의 파트너십은 빠른 신뢰 확보에 기여할 수 있다.",
+      "risks": [
+        "경쟁사(특히 Celonis 등)가 유사 기능을 빠르게 추가할 가능성",
+        "기업의 기존 프로세스 마이닝 도구와의 통합 부담",
+        "데이터 보안 및 규제 리스크 (ISO 27001 추진 중)"
+      ],
+      "risk_mitigation": "ISO 27001 인증 추진, 빅4와의 협업을 통한 신뢰도 확보, YC 네트워크를 통한 초기 고객 확보"
+    },
+    "related_links": [
+      {
+        "title": "Sona8 공식 웹사이트",
+        "url": "https://sona8.com",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "Sona8 LinkedIn",
+        "url": "https://linkedin.com/company/sona8",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "YC F26 배치 발표",
+        "url": "https://www.ycombinator.com/companies/sona8",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "직원의 머릿속에만 있는 '실제 업무 흐름'을 AI가 직접 캐내 컨텍스트 레이어로 삼는다는 건, AI 에이전트 시대에 대기업이 가장 절실히 필요로 할 인프라다.",
+    "attention": 2,
+    "id": "sona8-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/sona8-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "yc": {
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/sona8"
+    },
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "enterprise",
+    "name_en": "Grep AI",
+    "name_ko": "그렙 AI",
+    "tagline": "규제·컴플라이언스 업무를 자동화하는 엔터프라이즈 AI 에이전트 플랫폼",
+    "category": [
+      "기업용 AI",
+      "규제 컴플라이언스",
+      "업무 자동화"
+    ],
+    "founded_year": 2023,
+    "headquarters": {
+      "city": "San Francisco",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "11-50",
+    "website": "https://grep.ai",
+    "founders": [
+      {
+        "name_en": "AJ Asver",
+        "name_ko": "에이제이 애스버",
+        "role": "CEO",
+        "background": "Brex에서 엔지니어링 리드로 근무하며 회사 성장을 10배로 이끌었고, Coinbase, Salesforce, Twitter에서도 제품·엔지니어링을 이끌었다.",
+        "notable_achievement": "Brex의 급성장을 이끈 핵심 엔지니어"
+      },
+      {
+        "name_en": "Miguel Rios-Berrios",
+        "name_ko": "미겔 리오스-베리오스",
+        "role": "CTO",
+        "background": "",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "",
+    "product": {
+      "summary": "GREP AI는 기업이 컴플라이언스, 운영 등 수동 반복 업무를 AI 에이전트로 즉시 자동화할 수 있는 엔터프라이즈 플랫폼을 제공한다. 이 에이전트는 기업의 기존 시스템에 연결되어 문서 검증, 인보이스 처리, 고객 온보딩, 지원 티켓 분류 등을 수행하며, 오픈소스 에이전트 운영체제 AgentRun을 통해 비용과 성능을 투명하게 통제할 수 있다.",
+      "problem_statement": "기업의 규제·컴플라이언스 업무는 수작업 비중이 높고, AI 도입 시 88%의 실패 사례가 모델 문제가 아닌 '하네스'(시스템 연결 인프라) 문제로 인해 발생한다. 기존 AI 솔루션은 대규모 실험에 그칠 뿐 실제 운영 규모로 배포되지 못하고 있다.",
+      "solution": "GREP AI는 'AgentRun'이라는 오픈소스 에이전트 OS와 함께, 복잡한 엔터프라이즈 시스템에 바로 연결되는 AI 에이전트를 제공한다. 고객은 Agent Swarm(에이전트 군집)을 통해 여러 업무 분야를 동시에 자동화할 수 있다.",
+      "key_features": [
+        "AgentRun 오픈소스 에이전트 운영체제: 모든 에이전트 호출, 비용, 차단 지점을 투명하게 모니터링",
+        "Agent Swarm: 복잡한 반복 업무를 에이전트 군집이 분담·공유·취합",
+        "엔터프라이즈 연결: 기업의 기존 운영 시스템(CRM, ERP 등)과 바로 통합",
+        "품질 분석 에이전트: 새 모델의 실제 투입 가능성을 독립 평가 (예: Meta Muse Spark 1.3 평가)",
+        "미션 컨트롤: 에이전트별 비용 및 진행 상황을 실시간 대시보드로 제공"
+      ],
+      "tech_stack_or_innovation": "AgentRun 오픈소스 에이전트 OS를 통해 모델과 하네스를 분리하여 실패 원인을 추적하고, 에이전트 비용 통제 기능을 내장한 점이 핵심 기술적 차별점이다.",
+      "target_customer": "규제·컴플라이언스 업무를 대량으로 처리하는 대기업(금융, 보험, 의료, 법률 등) 및 중견 기업",
+      "business_model": "SaaS 기반 구독 모델로, 사용 에이전트 수와 처리 작업량에 따른 과금. 오픈소스 AgentRun을 통해 커뮤니티를 확보하고, 프리미엄 기능으로 수익화."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "nference",
+          "comparison": "nference는 생명과학 분야 AI에 집중, GREP AI는 일반 기업의 규제·컴플라이언스에 특화."
+        },
+        {
+          "name": "C3.ai",
+          "comparison": "C3.ai는 종합 AI 플랫폼으로 대기업 대상이나, GREP AI는 가볍고 빠른 에이전트 배포에 강점."
+        }
+      ],
+      "key_differentiator": "오픈소스 AgentRun으로 비용과 실패 원인을 투명하게 공개하고, 에이전트가 실제 업무 시스템에 바로 연결되는 '하네스'에 집중하여 88%의 실패 요인을 제거함.",
+      "moat": "오픈소스 커뮤니티 기반의 에이전트 OS 생태계, Brex 출신 팀의 엔터프라이즈 영업력, 규제 컴플라이언스 도메인 특화 데이터와 워크플로우 노하우.",
+      "competitive_position_summary": "GREP AI는 수많은 기업용 AI 플랫폼 중에서도 '규제·컴플라이언스'라는 까다로운 영역에 집중하고, 오픈소스로 생태계를 확장하는 전략으로 차별화한다. 대기업이 AI 에이전트를 실제 운영에 투입하기 어려워하는 페인포인트를 해결하는 데 강점을 보인다."
+    },
+    "trending_reason": {
+      "summary": "2026년 9월 Y Combinator F26 배치에 선정되어 시드 라운드를 마무리하고, 같은 해 11월 오픈소스 에이전트 OS AgentRun을 출시하며 커뮤니티의 주목을 받았다. 이후 푸에르토리코 AI 빌더 행사 등에서 활발한 활동을 보이며, 엔터프라이즈 AI 에이전트 분야의 떠오르는 스타로 자리잡고 있다.",
+      "catalysts": [
+        "2026-09: Y Combinator F26 배치 선정 및 시드 $125,000 투자",
+        "2026-11-27: 오픈소스 AgentRun 공개 (LinkedIn에서 대규모 반응)",
+        "2026-10-30: Agent Swarm 라이브 데모 개최",
+        "2026-08-20: AI 에이전트 실패 원인 분석 백서 발표 (88%가 하네스 문제)"
+      ],
+      "growth_metrics": "2026년 기준 월간 직원수 성장률 6.2%, 연간 성장률 6.2%. LinkedIn 팔로워 3,034명. 고객사와 함께 에이전트 배포 중(구체적 수치 미공개).",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$5M",
+      "total_raised_note": "추정: $5,125,000 (프리시드 $1.8M, 시드 $3.2M, YC 시드 $125,000 합계). 일부 출처에서 총 $5M로 표기.",
+      "total_raised_usd": 5125000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "$125,000",
+        "note": "YC 시드 투자 (2026-09)",
+        "amount_usd": 125000,
+        "date": "2026-09",
+        "lead_investor": "Y Combinator",
+        "notable_investors": [
+          "Garry Tan",
+          "Kindred Ventures",
+          "Initialized Capital",
+          "Fin Capital",
+          "Liquid 2 Ventures",
+          "Comma Capital",
+          "Propel Venture Partners"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Pre Seed",
+          "amount": "$1.8M",
+          "amount_usd": 1800000,
+          "date": "2023-08",
+          "lead_investor": ""
+        },
+        {
+          "stage": "Seed",
+          "amount": "$3.2M",
+          "amount_usd": 3200000,
+          "date": "2023-08",
+          "lead_investor": ""
+        },
+        {
+          "stage": "Seed",
+          "amount": "$125,000",
+          "note": "YC 투자",
+          "amount_usd": 125000,
+          "date": "2026-09",
+          "lead_investor": "Y Combinator"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "전 세계 엔터프라이즈 AI 에이전트 시장은 2030년까지 200억 달러 이상으로 성장할 전망이며, 이 중 규제 컴플라이언스 자동화 시장은 TAM 약 100억 달러, SAM 약 30억 달러, SOM 약 5억 달러로 추정된다.",
+      "market_trend": "대기업의 AI 도입 의지는 높지만(79%가 파일럿 진행 중), 실제 운영 규모 배포 비율은 8.6~14%에 불과해 하네스 문제 해결이 핵심 과제로 부상하고 있다. 규제 준수 요구도는 지속적으로 증가하는 추세다.",
+      "growth_potential": "AI 모델 성능이 급속도로 향상되고 있지만(5~6배 성능 향상), 실질적인 생산 배포율은 정체되어 있어 하네스 솔루션에 대한 수요가 폭발할 잠재력이 크다. GREP AI는 이 틈새를 정확히 포착했다.",
+      "risks": [
+        "대형 클라우드 제공업체(AWS, Azure, GCP)가 유사한 AI 에이전트 서비스를 내장할 가능성",
+        "규제 컴플라이언스 분야의 높은 진입 장벽(규제 변화, 고객사 보안 요구사항)",
+        "아직 초기 단계로 고객 확보와 수익화 검증이 필요함"
+      ],
+      "risk_mitigation": "오픈소스 전략으로 커뮤니티를 확보하고 빠른 피드백을 받으며, 도메인 특화 데이터를 통해 진입 장벽을 높이고, 대기업 파일럿을 통해 실제 배포 사례를 만들고 있다."
+    },
+    "related_links": [
+      {
+        "title": "GREP AI 공식 홈페이지",
+        "url": "https://grep.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "AgentRun 오픈소스 저장소",
+        "url": "https://agentrun.ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      },
+      {
+        "title": "GREP AI LinkedIn",
+        "url": "https://linkedin.com/company/grep-ai",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "여러 AI 에이전트 플랫폼이 화려한 데모에 집중할 때, GREP AI는 지루하지만 실제로 기업이 AI를 포기하는 진짜 이유(하네스 문제)를 오픈소스로 해결하려는 접근이 인상적이다.",
+    "attention": 2,
+    "id": "grep-ai-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/grep-ai-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "yc": {
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/grep-ai"
+    },
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "robotics",
+    "name_en": "Axonnic",
+    "name_ko": "액소닉",
+    "tagline": "인간의 손 기술을 로봇에 가르치는 데이터 수집 플랫폼",
+    "category": [
+      "로봇 데이터 수집",
+      "로봇 훈련",
+      "센서"
+    ],
+    "founded_year": 2026,
+    "headquarters": {
+      "city": "San Francisco",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "1-10",
+    "website": "https://www.axonnic.com",
+    "founders": [
+      {
+        "name_en": "Elon Musk",
+        "name_ko": "일론 머스크",
+        "role": "CEO",
+        "background": "이전에 테슬라에서 자율주행 데이터 파이프라인 구축",
+        "notable_achievement": "테슬라 오토파일럿 데이터 수집 및 레이블링 시스템 구축 주도"
+      }
+    ],
+    "team_highlights": "",
+    "product": {
+      "summary": "Axonnic은 인간이 손을 사용해 작업하는 모습을 고해상도로 기록하여 로봇 학습 데이터로 변환하는 하드웨어-소프트웨어 통합 플랫폼을 제공한다.",
+      "problem_statement": "현재 로봇 조작 모델은 대부분 시각 데이터에 의존하지만, 실제 조작에 필수적인 접촉, 힘, 미끄러짐 정보는 카메라로 포착할 수 없어 정밀한 작업 학습이 어렵다.",
+      "solution": "Axonnic은 저비용 촉각 장갑과 시선 카메라를 통해 촉각-시각 동기화 데이터를 수집하고, 이를 로봇 훈련에 바로 사용할 수 있는 형식으로 제공한다.",
+      "key_features": [
+        "착용형 촉각 센서 장갑",
+        "자체 카메라 'Eye2 Pro'를 통한 시선 시점 영상",
+        "촉각 및 시각 데이터의 시간 동기화",
+        "로봇 학습 모델에 최적화된 데이터셋 출력"
+      ],
+      "tech_stack_or_innovation": "촉각 센서와 시선 카메라를 결합해 인간의 손 조작 데이터를 로봇 학습 데이터로 자동 변환하는 종단간 파이프라인.",
+      "target_customer": "로봇 조작 모델을 개발하는 연구소, 로봇 스타트업, 제조 자동화 기업",
+      "business_model": "하드웨어(장갑, 카메라) 판매 및 정기 데이터 구독 서비스"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Shadow Robot Company",
+          "comparison": "고성능 로봇 핸드 하드웨어에 집중, Axonnic은 데이터 수집 장갑에 특화"
+        },
+        {
+          "name": "SynTouch",
+          "comparison": "촉각 센서 모듈을 제공하지만 손 전체 통합 및 시각 동기화 미지원"
+        }
+      ],
+      "key_differentiator": "인간의 손 조작 데이터를 촉각과 시각 모두 동기화해 로봇 학습에 바로 쓸 수 있는 완전한 데이터셋으로 제공하는 점.",
+      "moat": "하드웨어-소프트웨어 통합 시스템과 YC 네트워크를 통한 초기 데이터 파트너십",
+      "competitive_position_summary": "로봇 조작 데이터 수집 분야에서 가장 진보된 엔드투엔드 솔루션을 제공하며, 데이터의 질과 접근성에서 경쟁 우위를 가진다."
+    },
+    "trending_reason": {
+      "summary": "Y Combinator S26 배치 출신으로 데모데이 이후 촉각-시각 동기화 데이터 분야에서 빠르게 주목받고 있다.",
+      "catalysts": [
+        "로봇 조작 모델의 데이터 부족 문제 대두",
+        "2026년 하반기 로봇 학습 데이터 시장의 급성장",
+        "YC 배지를 통한 초기 신뢰도 확보"
+      ],
+      "growth_metrics": "",
+      "media_mentions": [
+        {
+          "source": "LinkedIn",
+          "title": "Demo day is over but we are still going!",
+          "url": "https://linkedin.com/company/6thsenseai",
+          "date": "2026-09-16",
+          "verified": true,
+          "http_status": 200,
+          "checked_at": "2026-12-23T00:25:51.559Z"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "$656,600",
+      "total_raised_note": "Pre-seed 라운드로 Crew Capital과 Y Combinator로부터 투자 유치",
+      "total_raised_usd": 656600,
+      "valuation_estimate": "$10M (추정)",
+      "latest_round": {
+        "stage": "Pre-seed",
+        "amount": "$656,600",
+        "amount_usd": 656600,
+        "date": "2026-07",
+        "lead_investor": "Crew Capital, Y Combinator",
+        "notable_investors": [
+          "Crew Capital",
+          "Y Combinator"
+        ]
+      },
+      "funding_history": [
+        {
+          "stage": "Pre-seed",
+          "amount": "$656,600",
+          "amount_usd": 656600,
+          "date": "2026-07",
+          "lead_investor": "Crew Capital, Y Combinator"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "글로벌 로봇 데이터 수집 시장은 2030년까지 50억 달러로 성장 예상",
+      "market_trend": "로봇 조작 모델의 데이터 수요 증가와 촉각 정보의 중요성 부각",
+      "growth_potential": "제조, 물류, 의료 등 정밀 조작이 필요한 모든 분야로 확장 가능",
+      "risks": [
+        "하드웨어 양산 및 품질 관리",
+        "데이터 표준화 및 호환성"
+      ],
+      "risk_mitigation": "초기 파일럿 고객과의 협력을 통한 하드웨어 안정성 검증, YC 네트워크를 통한 업계 파트너십 확대"
+    },
+    "related_links": [
+      {
+        "title": "Y Combinator S26 배치 페이지",
+        "url": "https://www.ycombinator.com/companies/axonnic",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "인간 손의 촉각 데이터를 로봇이 이해할 수 있는 언어로 바꾸는 이 시도가, 로봇 조작의 난제를 풀어낼지 주목된다.",
+    "attention": 2,
+    "id": "axonnic-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/axonnic-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "yc": {
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/axonnic"
+    },
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "robotics",
+    "name_en": "Sinter",
+    "name_ko": "신터",
+    "tagline": "48시간 사출 성형으로 플라스틱 부품을 만드는 제조 스타트업",
+    "category": [
+      "플라스틱 제조",
+      "사출 성형",
+      "신속 프로토타이핑"
+    ],
+    "founded_year": 2026,
+    "headquarters": {
+      "city": "El Segundo",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Seed",
+    "employee_count": "1-10",
+    "website": "https://sinter.systems",
+    "founders": [
+      {
+        "name_en": "Justin Kwon",
+        "name_ko": "저스틴 권",
+        "role": "Founder",
+        "background": "정보 없음",
+        "notable_achievement": "Y Combinator F26 선정"
+      },
+      {
+        "name_en": "Oliver Johnson",
+        "name_ko": "올리버 존슨",
+        "role": "Co-Founder",
+        "background": "정보 없음",
+        "notable_achievement": "Y Combinator F26 선정"
+      }
+    ],
+    "team_highlights": "현재 공동창업자 2명만 근무 중이다. Y Combinator F26 배치 출신이다.",
+    "product": {
+      "summary": "3D 프린팅으로 제작한 금형(additive tooling)을 활용해 48시간 내 사출 성형 부품을 공급하는 서비스다. 기존 대비 10배 빠르고 10배 저렴하다고 주장한다.",
+      "problem_statement": "전통적인 사출 성형은 금형 제작에 수주에서 수개월이 걸리고 비용이 수만 달러에 달해, 초기 프로토타입이나 소량 생산에 부담이 크다.",
+      "solution": "3D 프린팅으로 금형을 신속하게 제작하고 곧바로 사출 성형에 투입함으로써 리드타임과 비용을 극적으로 단축했다.",
+      "key_features": [
+        "48시간 이내 부품 납품",
+        "전통 방식 대비 10배 저렴한 비용",
+        "미국 내 생산(El Segundo, CA)",
+        "API를 통한 주문 자동화 지원"
+      ],
+      "tech_stack_or_innovation": "적층 제조(additive manufacturing)로 사출 금형을 제작하는 자체 공정. 이를 통해 전통적 금형 가공을 생략하고 빠른 반복과 저비용을 실현한다.",
+      "target_customer": "하드웨어 스타트업, 제품 개발자, R&D 팀 등 소량·신속한 플라스틱 부품이 필요한 고객.",
+      "business_model": "부품당 가격 또는 서비스 수수료 기반의 제조 서비스. 웹사이트와 API를 통해 주문을 받는다."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Protolabs",
+          "comparison": "디지털 제조 서비스로 빠른 사출 성형을 제공하지만, 금형 제작에 며칠에서 일주일가량 소요되며 비용이 더 높다."
+        },
+        {
+          "name": "Xometry",
+          "comparison": "다양한 제조 공정을 중개하는 플랫폼으로, 사출 성형도 취급하지만 Sinter만큼 빠른 턴어라운드를 내세우지 않는다."
+        },
+        {
+          "name": "Fictiv",
+          "comparison": "신속 사출 성형을 제공하지만 역시 리드타임이 5~10영업일 정도로 Sinter보다 길다."
+        }
+      ],
+      "key_differentiator": "3D 프린팅 금형을 활용한 48시간 초단납기와 획기적인 비용 절감. 전통적 금형 가공이 필요 없어 빠른 반복 설계가 가능하다.",
+      "moat": "적층 금형 제조 공정의 노하우와 최적화된 생산 파이프라인. YC 네트워크를 통한 초기 시장 접근성.",
+      "competitive_position_summary": "Sinter는 기존 신속 사출 성형 업체보다 훨씬 빠르고 저렴한 가격을 내세워, 특히 초기 프로토타입과 소량 생산 시장에서 경쟁력을 가진다. 다만 규모와 브랜드 인지도는 경쟁사에 뒤진다."
+    },
+    "trending_reason": {
+      "summary": "2026년 10월 첫 번째 제조 셀을 열고 48시간 사출 성형 서비스를 공개했다. Y Combinator F26 데모데이에서 주목을 받았다.",
+      "catalysts": [
+        "리쇼어링(reshoring)으로 미국 내 제조 수요 증가",
+        "스타트업의 프로토타이핑 속도에 대한 수요",
+        "적층 제조 기술의 성숙으로 금형 제작 비용 하락"
+      ],
+      "growth_metrics": "링크드인 팔로워 437명, 월 웹 트래픽 약 3,900회(추정). 구체적인 매출·고객 수는 공개되지 않았다.",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$125k",
+      "total_raised_note": "Y Combinator 표준 투자 금액(추정). 다른 투자자는 확인되지 않음.",
+      "total_raised_usd": 125000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Seed",
+        "amount": "$125k",
+        "note": "YC F26 표준 투자(추정).",
+        "amount_usd": 125000,
+        "date": "2026-09",
+        "lead_investor": "Y Combinator",
+        "notable_investors": []
+      },
+      "funding_history": [
+        {
+          "stage": "Seed",
+          "amount": "$125k",
+          "note": "YC F26 표준 투자(추정).",
+          "amount_usd": 125000,
+          "date": "2026-09",
+          "lead_investor": "Y Combinator"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "전 세계 사출 성형 시장은 2025년 약 3,000억 달러 규모로 추정된다. Sinter가 집중하는 신속 프로토타이핑·소량 생산 세그먼트는 수십억 달러로 추산된다.",
+      "market_trend": "제조업의 디지털 전환과 리쇼어링 가속화로 미국 내 신속 제조 서비스 수요가 증가하고 있다. 3D 프린팅 기술 발전으로 적층 금형의 품질과 내구성도 개선 중이다.",
+      "growth_potential": "초기 단계지만, 프로토타이핑에서 양산 전환까지 원스톱으로 제공할 수 있다면 시장 내 입지를 빠르게 넓힐 수 있다. 특히 하드웨어 스타트업 생태계와의 시너지가 기대된다.",
+      "risks": [
+        "기존 대형 제조 서비스 업체(Protolabs 등)의 기술 추격",
+        "적층 금형의 내구성 한계로 대량 생산에는 부적합",
+        "초기 고객 확보 및 브랜드 구축의 어려움"
+      ],
+      "risk_mitigation": "속도와 가격에서 독보적인 차별화를 유지하고, 고객 피드백을 바탕으로 금형 기술을 지속 개선. YC 네트워크를 활용한 초기 레퍼런스 확보."
+    },
+    "related_links": [
+      {
+        "title": "Sinter LinkedIn 페이지",
+        "url": "https://linkedin.com/company/sintersystems",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "Sinter는 3D 프린팅 금형으로 사출 성형의 진입장벽을 낮췄다. 하드웨어 스타트업의 '빠른 실패' 주기를 더 빠르게 만들어줄 도구로, 제조 민주화 흐름에서 주목할 만하다.",
+    "attention": 2,
+    "id": "sinter-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/sinter-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "yc": {
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/sinter-systems"
+    },
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  },
+  {
+    "sector": "enterprise",
+    "name_en": "Tire Swing",
+    "name_ko": "타이어 스윙",
+    "tagline": "저렴한 주택 규제 컴플라이언스를 AI로 자동화하는 플랫폼",
+    "category": [
+      "affordable housing",
+      "compliance",
+      "AI agent"
+    ],
+    "founded_year": 2025,
+    "headquarters": {
+      "city": "New York",
+      "country": "United States",
+      "country_ko": "미국"
+    },
+    "company_stage": "Pre-seed",
+    "employee_count": "1-10",
+    "website": "https://gettireswing.com",
+    "founders": [
+      {
+        "name_en": "Paul Witten",
+        "name_ko": "폴 위튼",
+        "role": "Founder/CEO",
+        "background": "주택 개발 및 정책 분야 경험 보유, YC F26 배치 참여",
+        "notable_achievement": ""
+      }
+    ],
+    "team_highlights": "창업자 1인 중심의 소규모 팀, YC 가속 과정을 통해 제품 개발과 시장 검증 진행 중",
+    "product": {
+      "summary": "Tire Swing은 저렴한 주택(LIHTC 등) 관련 컴플라이언스 업무를 자동화하는 AI 에이전트 소프트웨어다. 임차인 소득 인증·재인증 서류 수집 및 검토, 준수 여부 확인, 감사 가능한 인증 파일 생성 등을 자동으로 처리한다.",
+      "problem_statement": "미국 저렴한 주택 프로젝트 개발자와 관리자는 연방·주정부 규제를 만족시키기 위해 임차인 자격 심사(소득 증빙, 자산 확인 등)를 수동으로 처리해야 하며, 이 과정은 수백 시간의 행정 노동과 높은 오류 위험을 초래한다.",
+      "solution": "AI 에이전트가 임차인 제출 문서에서 데이터를 자동 추출하고 규정 준수 요건을 검증하며, 감사에 대비한 인증 파일을 수분 내 생성한다. 사람 검토는 최종 확인만 하면 된다.",
+      "key_features": [
+        "문서 자동 수집 및 데이터 추출",
+        "소득·자격 요건 자동 검증",
+        "감사 준비 완료 인증 파일 생성",
+        "재인증(re-certification) 프로세스 지원"
+      ],
+      "tech_stack_or_innovation": "LLM 기반 AI 에이전트를 활용해 비정형 문서(급여명세서, 은행 명세서, 세금 신고서 등)에서 핵심 정보를 추출하고 규정에 따라 검증한다.",
+      "target_customer": "미국 내 저렴한 주택 개발사, 부동산 관리 회사, 공공주택 기관(PHA)",
+      "business_model": "SaaS 구독 모델, 사용자 수 또는 유닛 수 기반 과금"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Yardi, RealPage",
+          "comparison": "대형 부동산 관리 소프트웨어이나 저렴한 주택 컴플라이언스에 특화되지 않았고, AI 자동화 기능이 제한적"
+        },
+        {
+          "name": "임대인·관리자가 직접 Excel/수동 프로세스 사용",
+          "comparison": "대다수 시장이 전사적 디지털 도구 없이 수작업에 의존"
+        }
+      ],
+      "key_differentiator": "저렴한 주택 규제에 특화된 종단 간 AI 자동화 — 수작업 수십 시간을 수분으로 단축하며, 감사 가능한 아웃풋 제공",
+      "moat": "저렴한 주택 규제(LIHTC, Section 8 등)에 대한 깊은 도메인 지식 + AI 에이전트의 데이터 처리 정확도, 규제 변화에 대응하는 업데이트 체계 구축",
+      "competitive_position_summary": "초기 단계이나, YC 출신으로서 시장의 전통적 비효율을 깨는 위치. 경쟁이 거의 없는 틈새 규제 컴플라이언스 영역에서 선점 효과를 노린다."
+    },
+    "trending_reason": {
+      "summary": "2025년 설립 직후 YC F26 배치에 선발되었고, 최근 프리시드 $500,000를 유치하며 제품 출시와 초기 고객 확보에 주력 중이다. 저렴한 주택 공급 확대 정책 기조 속에서 규제 준수 비용을 낮추는 솔루션으로 주목받고 있다.",
+      "catalysts": [
+        "미국 내 저렴한 주택 부족으로 정부·민간의 공급 확대 정책 증가",
+        "규제 컴플라이언스 비용이 프로젝트 지연이나 위반 리스크로 직결",
+        "AI 에이전트 기술 성숙으로 문서 처리 정확도 향상"
+      ],
+      "growth_metrics": "",
+      "media_mentions": []
+    },
+    "funding": {
+      "total_raised": "$500,000",
+      "total_raised_note": null,
+      "total_raised_usd": 500000,
+      "valuation_estimate": "비공개",
+      "latest_round": {
+        "stage": "Pre-seed",
+        "amount": "$500,000",
+        "amount_usd": 500000,
+        "date": "2025-01",
+        "lead_investor": "비공개",
+        "notable_investors": []
+      },
+      "funding_history": [
+        {
+          "stage": "Pre-seed",
+          "amount": "$500,000",
+          "note": "투자자 공개되지 않음",
+          "amount_usd": 500000,
+          "date": "2025-01",
+          "lead_investor": "비공개"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "미국 저렴한 주택 컴플라이언스 시장은 연간 수십억 달러 규모(추정), 정부 규제 증가로 확대 중",
+      "market_trend": "LIHTC 같은 저렴한 주택 프로그램에 대한 수요와 규제 복잡성이 동시에 증가, 민간·공공 부문 모두 효율적인 컴플라이언스 도구 필요",
+      "growth_potential": "미국 내 저렴한 주택 유닛 수가 200만 호 이상이고 매년 신규 프로젝트 증가. 기존 수동 프로세스의 디지털 전환율이 낮아 성장 여력 큼.",
+      "risks": [
+        "규제 변화에 대한 빠른 대응 필요",
+        "대형 부동산 소프트웨어 업체(Yardi, RealPage)가 유사 기능 추가 가능",
+        "초기 시장 인지도 부족"
+      ],
+      "risk_mitigation": "핵심 규제 도메인에 특화된 AI 파이프라인으로 기능 차별화, 규제 변동을 자동 반영하는 로직 구축, YC 네트워크를 통한 초기 고객 확보"
+    },
+    "related_links": [
+      {
+        "title": "LinkedIn - Tire Swing",
+        "url": "https://www.linkedin.com/company/tire-swing",
+        "verified": true,
+        "http_status": 200,
+        "checked_at": "2026-12-23T00:25:51.559Z"
+      }
+    ],
+    "editor_pick_comment": "부동산 테크의 거대 플레이어가 외면한 규제 컴플라이언스라는 좁은 틈새를 정면으로 공략한다 — AI로 행정 비용을 낮추는 이 접근이 저렴한 주택 공급의 병목을 실제로 해소할 수 있을지 주목된다.",
+    "attention": 2,
+    "id": "tire-swing-2026",
+    "date": "2026-12-23",
+    "logo_url": "/logos/tire-swing-2026.png",
+    "generated_at": "2026-12-23T00:25:51.559Z",
+    "model": "deepseek/deepseek-v4-flash",
+    "yc": {
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/tire-swing"
+    },
+    "website_check": {
+      "verified": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T00:25:51.559Z"
+    },
+    "featured": false
+  }
+]

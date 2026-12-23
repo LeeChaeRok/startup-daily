@@ -1,0 +1,2739 @@
+{
+  "nobo-medicine-2026": {
+    "tagline": "Biotech developing first antibody drug for rare blood cancer with no existing treatment",
+    "category": [
+      "Anticancer drug",
+      "Blood cancer",
+      "Antibody therapy"
+    ],
+    "headquarters": {
+      "city": "Seoul",
+      "country_ko": "South Korea"
+    },
+    "founders": [
+      {
+        "role": "CEO",
+        "background": "Nobo Medicine was founded in 2017 in Seoul, and specific founder information has not been disclosed."
+      }
+    ],
+    "product": {
+      "summary": "Nobo Medicine's lead pipeline is Poceltinib, an oral BTK inhibitor targeting relapsed/refractory diffuse large B-cell lymphoma (R/R DLBCL). This drug adopts a 'chemo-free' treatment strategy that excludes cytotoxic chemotherapy.",
+      "problem_statement": "R/R DLBCL patients who have failed standard therapy have very limited treatment options, and conventional chemotherapy carries serious toxicity and resistance issues.",
+      "solution": "Poceltinib is an orally administered BTK inhibitor that blocks tumor growth signals while minimizing cytotoxicity. It achieved an objective response rate (ORR) of 83.5% in Phase 2 clinical trials.",
+      "key_features": [
+        "Oral administration",
+        "Chemo-free therapy",
+        "High objective response rate (ORR 83.5%)"
+      ],
+      "tech_stack_or_innovation": "As an oral anticancer drug targeting the BTK pathway, it offers an alternative to conventional intravenous chemotherapy.",
+      "target_customer": "Patients with relapsed/refractory diffuse large B-cell lymphoma and hematology-oncology medical institutions.",
+      "business_model": "Revenue generation through technology export to domestic and international pharmaceutical companies and self-sales after drug development."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Imbruvica (ibrutinib)",
+          "comparison": "An existing BTK inhibitor with resistance and side effect issues; Poceltinib claims to be a next-generation drug with higher selectivity and safety."
+        }
+      ],
+      "key_differentiator": "The chemo-free strategy reduces toxicity and provides oral administration convenience, achieving a high ORR of 83.5% in Phase 2.",
+      "moat": "Orphan drug designation from the Korean Ministry of Food and Drug Safety (MFDS), ongoing Phase 2 clinical data, and a differentiated profile in the BTK inhibitor space.",
+      "competitive_position_summary": "It is the only company in South Korea developing a chemo-free BTK inhibitor for R/R DLBCL; it is a latecomer compared to global competitors but has positive clinical results."
+    },
+    "trending_reason": {
+      "summary": "In December 2026, it gained attention by presenting final Phase 2 results for Poceltinib at the American Society of Hematology (ASH) annual meeting. The 83.5% ORR demonstrates the potential of chemo-free therapy.",
+      "catalysts": [
+        "Presentation of final Phase 2 results at ASH 2026",
+        "Orphan drug designation from Korean MFDS",
+        "Raised $19.8M Series C in July 2025"
+      ],
+      "media_mentions": [
+        {
+          "title": "Nobo Medicine's 'Poceltinib' Reveals Chemo-free Treatment Results for Refractory Lymphoma"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Total $27,599,800 according to Crunchbase. Includes grants and Series A, B, C. Series A amount is recorded as of 2020 but the amount was not disclosed; it appears to be included in the total.",
+      "valuation_estimate": "$80M (est.)",
+      "latest_round": {
+        "note": "July 1, 2025, $19.8M. Investors: Curocell, IBK Securities, Korea Investment & Securities, Partners Investment, Stassets Investment, Stonebridge Ventures, Yuhan Corporation."
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "2021, estimated Korean government grant."
+        },
+        {
+          "note": "December 2022, $7.8M. Lead: Yuhan Corporation."
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "2020, amount undisclosed. Investor: Yuhan Corporation."
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "February 2018."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The total R/R DLBCL treatment market is estimated at approximately $5B in 2026, with the chemo-free BTK inhibitor segment projected at approximately $1.5B.",
+      "market_trend": "In blood cancer treatment, less toxic targeted therapies and chemo-free strategies are gaining attention, and BTK inhibitors are becoming standard therapy in CLL and DLBCL.",
+      "growth_potential": "If Poceltinib demonstrates excellent efficacy in clinical trials, it could achieve rapid market penetration compared to existing treatments.",
+      "risks": [
+        "Possibility of clinical failure",
+        "Competition from global competitors' next-generation BTK inhibitors",
+        "Regulatory approval delays"
+      ],
+      "risk_mitigation": "Orphan drug designation in South Korea enables regulatory fast track, positive data secured from domestic Phase 2 trial."
+    },
+    "related_links": [
+      {
+        "title": "Nobo Medicine Official Website"
+      },
+      {
+        "title": "Official LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "The 83.5% ORR presented at ASH 2026 shows the potential of the chemo-free strategy, but the Phase 2 trial size is small, making subsequent large-scale trials essential."
+  },
+  "calcore-2026": {
+    "tagline": "An infrastructure company that builds AI factories where there is power.",
+    "category": [
+      "AI Infrastructure",
+      "Energy",
+      "Data Center"
+    ],
+    "headquarters": {
+      "country_ko": "France"
+    },
+    "founders": [
+      {
+        "background": "Background in energy and infrastructure"
+      },
+      {
+        "background": "Background in AI and data centers"
+      },
+      {
+        "background": "Background in technology and startups"
+      }
+    ],
+    "team_highlights": "A small team of 8, working distributed across France and Australia.",
+    "product": {
+      "summary": "Calcore designs and operates high-density AI factories (data centers) near power generation sites in Europe, solving the power bottleneck problem.",
+      "problem_statement": "Securing the power needed for AI scaling takes 7–10 years in major European cities (Frankfurt, London, Amsterdam, Paris, Dublin), so AI infrastructure deployment speed is determined by power supply.",
+      "solution": "Develops and operates AI factories jointly using unused generation capacity, curtailed renewables, industrial sites, and existing substations/grid connection points.",
+      "key_features": [
+        "Modular AI data centers located near power generation sites",
+        "Can be connected to existing grids or operated independently",
+        "Fast deployment (construction in 1–2 years, no grid connection wait time required)"
+      ],
+      "tech_stack_or_innovation": "AI factory model combining high-density computing design and power infrastructure",
+      "target_customer": "Enterprises and institutions in Europe needing large-scale AI computing resources",
+      "business_model": "AI factory-as-a-service or co-development followed by computing capacity sales"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Granite places modular data centers right next to energy sources to provide an agentic cloud. Calcore directly develops power generation sites with the AI factory concept, while Granite leverages existing energy sources and allows customers to own infrastructure."
+        },
+        {
+          "comparison": "Rune uses curtailed power from solar farms to install modular micro data centers. Calcore targets various generation sources (thermal, renewables, etc.) and differentiates by building large factories across Europe."
+        },
+        {
+          "comparison": "TAR manufactures and operates off-grid power systems, specializing in renewable energy-based data center power supply. Calcore takes a more upstream approach, discovering and developing power generation sites themselves."
+        }
+      ],
+      "key_differentiator": "Co-develops and operates AI factories at power generation sites, bypassing grid connection wait times in Europe.",
+      "moat": "Securing power generation sites and existing industrial site networks, domain knowledge integrating power infrastructure with AI computing.",
+      "competitive_position_summary": "An early-stage company with a unique position to solve Europe's power bottleneck, secured financial strength through a €31M seed round. Likely to have an advantage over direct competitors in power generation site discovery capabilities."
+    },
+    "trending_reason": {
+      "summary": "Attracted attention by raising a €31M seed investment in December 2026. The approach of solving the biggest obstacle to AI infrastructure expansion—power supply—on-site is drawing industry and investor interest.",
+      "catalysts": [
+        "2026-12-17: €31M seed round announced",
+        "Highlighted issue of data center power connection wait times (7–10 years) in major European cities",
+        "Soaring AI computing demand makes power procurement a key competitive advantage"
+      ],
+      "growth_metrics": "Founded in 2025, team of 8"
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global AI data center power market is expected to grow to trillions of dollars by 2030. Europe is one of the most difficult regions to secure power, with tens of GW of annual demand unmet.",
+      "market_trend": "As AI model scale and computing demands surge, power accessibility has become a key factor in data center location decisions. Major cloud companies are also showing a trend of placing data centers at power generation sites.",
+      "growth_potential": "Discovering power generation sites and repurposing existing industrial sites in Europe is a relatively untapped area where Calcore is likely to benefit from first-mover advantage.",
+      "risks": [
+        "Early stage needs execution validation",
+        "Regulatory and permitting risks",
+        "Market competition with larger players (e.g., Armada, etc.)"
+      ],
+      "risk_mitigation": "Utilizes existing industrial sites and grid connection points to shorten permitting timelines, and operates agilely with a small team."
+    },
+    "editor_pick_comment": "Europe's AI factory market is still realizing that 'power' is scarcer than 'semiconductors,' and Calcore is at the forefront of this trend."
+  },
+  "hypersonix-launch-systems-2026": {
+    "tagline": "An aerospace company developing military and civilian hydrogen hypersonic aircraft.",
+    "category": [
+      "Space & Defense",
+      "Aviation",
+      "Propulsion"
+    ],
+    "headquarters": {
+      "country_ko": "Australia"
+    },
+    "founders": [
+      {
+        "background": "Former NASA researcher, University of Queensland Chair Professor of Hypersonic Propulsion.",
+        "notable_achievement": "Led experimental validation of air-breathing scramjet engines; developed core technology for the Hypersonix DART AE."
+      }
+    ],
+    "team_highlights": "Former high-ranking Pentagon official joined as CEO of the U.S. entity; Australia's National Reconstruction Fund Corporation (NRFC) participated as a strategic investor.",
+    "product": {
+      "summary": "Hypersonix is developing the DART AE, a reusable, hydrogen-fueled scramjet-powered unmanned hypersonic vehicle, and the next-generation high-speed ISR (intelligence, surveillance, reconnaissance) vehicle, VISR. DART AE flies at Mach 7+ and was selected for the U.S. Department of Defense's Defense Innovation Unit (DIU) HyCAT program, supporting low-cost, high-frequency testing.",
+      "problem_statement": "Existing hypersonic test platforms have very high launch costs (tens of millions of dollars per flight), long production cycles, and are not reusable, resulting in low data collection efficiency. While demand for fast and affordable testing in the military and space sectors is growing, no solution on the market could meet it.",
+      "solution": "Hypersonix enables hypersonic flight testing at a cost of millions of dollars per flight through the DART AE, which combines the 3D-printed SPARTAN scramjet engine with tungsten and ceramic thermal protection materials. The use of hydrogen fuel also minimizes carbon emissions.",
+      "key_features": [
+        "Hydrogen-fueled SPARTAN scramjet engine (sustained thrust at Mach 7+).",
+        "3D printing additive manufacturing significantly reduces production cost and time.",
+        "Reusable unmanned vehicle capable of runway takeoff and landing (VISR).",
+        "Supports military and civilian hypersonic test data collection, reconnaissance, and small satellite orbit insertion."
+      ],
+      "tech_stack_or_innovation": "Advanced ceramic and tungsten alloy thermal protection structures, additive manufacturing, hydrogen scramjet propulsion, autonomous flight control systems.",
+      "target_customer": "Government and military customers: U.S. Department of Defense (DIU), Missile Defense Agency (MDA), NASA, Australian Department of Defence; commercial space launch and high-speed cargo transport market.",
+      "business_model": "Government R&D contracts and provision of testing services on a pay-per-use basis; future revenue diversification through VISR-based reconnaissance and communications satellite launch services."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Developing low-cost reusable accelerator infrastructure, but specialized in electromagnetic acceleration unlike Hypersonix."
+        },
+        {
+          "comparison": "Australia-based competitor focused on hybrid rockets; Hypersonix differentiates with scramjet engines."
+        },
+        {
+          "name": "Hypersonica (Germany)",
+          "comparison": "European hypersonic startup that recently raised €100M in Series B; targets the European market, but technology stack and focus countries differ."
+        },
+        {
+          "comparison": "U.S.-based solid-propellant hypersonic system; Hypersonix's hydrogen scramjet vs. solid fuel difference."
+        }
+      ],
+      "key_differentiator": "World's first flight-verified 3D-printed hydrogen scramjet engine (DART AE, successful sustained Mach 5+ flight in February 2026), entering commercialization stage.",
+      "moat": "Full support from the Australian government (NRFC investment), direct contract with DIU, and technology IP based on over 10 years of scramjet research experience (CTO Michael Smart).",
+      "competitive_position_summary": "Hypersonix is the only hypersonic startup securing government contracts simultaneously across three pillars – the U.S., Australia, and Europe. It has captured the U.S. Department of Defense's hypersonic testing demand and is on the fastest growth trajectory."
+    },
+    "trending_reason": {
+      "summary": "Following the successful first flight of DART AE in February 2026, the company has added consecutive DIU contracts, accelerating commercialization. The recruitment of a former high-ranking Pentagon official as CEO of the U.S. entity and the NRFC's long-term investment commitment have rapidly increased the company's credibility and scale.",
+      "catalysts": [
+        "Successful sustained Mach 5+ flight of DART AE in February 2026.",
+        "Second DART AE production contract with DIU.",
+        "Former high-ranking Pentagon official (former Assistant Secretary of Defense for International Security Affairs) joined as CEO of the U.S. entity.",
+        "Australia's National Reconstruction Fund Corporation (NRFC) expressed intent for long-term investment in November 2026."
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Includes 2 grants, Seed, and 2 Series A rounds. Series A was raised in July and October 2025. Based on Exa.ai data.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Closed on October 1, 2025. A previous Series A round in July 2025 (amount undisclosed) also occurred, but the total Series A size is considered to be $46M."
+      },
+      "funding_history": [
+        {
+          "note": "High Tor Capital, Saab Ventures, RKKVC, NRFC participated."
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "RKKVC, Saab, High Tor Capital participated."
+        },
+        {
+          "note": "Australian government grant."
+        },
+        null,
+        {
+          "note": "Australian government grant."
+        }
+      ]
+    },
+    "market_outlook": {
+      "market_trend": "Intensifying hypersonic weapons competition among the U.S., China, and Russia; expansion of low-cost test programs like the U.S. DoD's HyCAT and MDA; increasing demand for commercial space launches.",
+      "growth_potential": "With expansion of DIU contracts, sales to allied nations like NATO and Japan, and commercialization of VISR-based reconnaissance satellite services, annual revenue of over $500M could be achievable within 3 years.",
+      "risks": [
+        "Technical failure risks of hypersonic vehicles (thermal management, combustion instability).",
+        "Government budget fluctuations and procurement delays.",
+        "Export restrictions by the U.S. Congress on Australian companies.",
+        "Risk of valuation decline following a large Series B round."
+      ],
+      "risk_mitigation": "Diversification of budget dependency through multiple government contracts (U.S., Australia, Europe); manufacturing flexibility via additive manufacturing; environmental regulation compliance through hydrogen fuel.",
+      "tam_sam_som": "The global hypersonic technology market is projected to grow from about $10B in 2025 to more than $50B by 2035 (including military and commercial). SAM (military testing and reconnaissance) is estimated at about $3–5B, and SOM at $0.5–1B (est.)."
+    },
+    "related_links": [
+      {
+        "title": "Hypersonix official website"
+      },
+      {
+        "title": "LinkedIn official account"
+      },
+      {
+        "title": "Exa.ai Financials page"
+      }
+    ],
+    "editor_pick_comment": "Its overwhelming strength is proven flight performance in the most demanding U.S. Department of Defense programs. The key now is how quickly it can scale before competitors catch up."
+  },
+  "seltz-2026": {
+    "tagline": "A company providing real-time web search infrastructure for AI agents.",
+    "category": [
+      "Web Search API",
+      "AI Agent Infrastructure"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Previously worked as a consultant at Bain & Company.",
+        "notable_achievement": "Founded Seltz."
+      },
+      {
+        "background": "Former software engineer.",
+        "notable_achievement": "Co-founded Seltz."
+      }
+    ],
+    "team_highlights": "In December 2026, they brought on Marc Vredeveld, a research engineer who built web-scale retrieval and LLM grounding at Amazon.",
+    "product": {
+      "summary": "Seltz provides a search API that enables AI agents to retrieve and utilize real-time web data. Through endpoints such as Search, Answer, Agent, Monitor, and Fetch, it returns fast and accurate information.",
+      "problem_statement": "Existing search APIs are not fast or accurate enough for AI agents, often failing to process natural language queries or return structured data.",
+      "solution": "Seltz uses its own trained retriever model to achieve both high speed and high accuracy. It aggregates search from diverse data sources such as people, companies, web pages, and PDFs, and provides structured fields.",
+      "key_features": [
+        "Supports natural language search",
+        "Returns structured data for person and company profiles",
+        "Mixed search: web pages, company profiles, person profiles, and PDFs in a single query",
+        "Very fast response time (median 0.3 seconds for Search Base)",
+        "Low cost: approx. $0.003 per request",
+        "Provides the last updated time (fetched_at) for profile data",
+        "Freshness: index stays up-to-date within minutes"
+      ],
+      "tech_stack_or_innovation": "They train a small retriever model distilled from a large teacher model to achieve both speed and quality, using production Rust code.",
+      "target_customer": "Startups building AI agents, enterprises needing people and company data in sales/recruiting/investment, and developers who want to automate list building and research.",
+      "business_model": "Usage-based pricing: Search Base is approx. $0.003 per request; Search Pro has a higher rate. New accounts receive $100 in free credits."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Exa, a competitor with more funding (Series D, $7B valuation) and stronger brand, specializes in agent-based deep research. Seltz shows faster speed and similar accuracy in company/person search."
+        },
+        {
+          "comparison": "Crustdata, from YC F24, specializes in 1B+ people and 60M+ company data, targeting AI agents in sales, recruiting, and investment. Seltz offers broader web search capabilities."
+        },
+        {
+          "comparison": "tinyfish provides infrastructure for web agents with a serverless architecture that navigates/authenticates/extracts data from hundreds of sites simultaneously. Seltz is more of a general-purpose search API."
+        }
+      ],
+      "key_differentiator": "#1 in company/person search accuracy on the Openbenchmarks benchmark, fastest response time with a median of 0.3 seconds on Search Base, and the lowest price.",
+      "moat": "Self-trained high-performance retriever model, real-time index update pipeline, and advantages in speed and cost compared to competitors.",
+      "competitive_position_summary": "Seltz has strong competitiveness in speed and cost in the web search API market for AI agents, especially excelling in company and person search. Though still early stage, it can differentiate from players like Exa and Crustdata."
+    },
+    "trending_reason": {
+      "summary": "In June 2026, they raised a $12.5M seed investment, and subsequently ranked #1 on both OpenAI benchmarks and Exa benchmarks, proving their technology. They have gained attention by hiring a research engineer from Amazon and through continuous product updates.",
+      "catalysts": [
+        "$12.5M large seed round in June 2026",
+        "#1 on Openbenchmarks company/person search benchmark",
+        "#1 on Exa People and Company benchmarks",
+        "Hired retrieval expert Marc Vredeveld from Amazon"
+      ],
+      "growth_metrics": "20 employees, up 150% year-over-year. 1,883 LinkedIn followers.",
+      "media_mentions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "title": "Seltz homepage"
+        }
+      ]
+    },
+    "funding": {
+      "valuation_estimate": "$40M (est.)"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The web search infrastructure market is growing rapidly with the expansion of the AI agent market. The specific TAM is not disclosed, but the global B2B search market for AI agents is estimated to be worth billions of dollars.",
+      "market_trend": "As AI agents are adopted in enterprise workflows, demand for real-time accurate web data is exploding. Particularly in sales, recruiting, and investment, search for people and company data is becoming critical.",
+      "growth_potential": "High growth potential by riding directly on the expanding AI agent ecosystem. Differentiation in speed and cost provides an advantage in attracting large-scale customers.",
+      "risks": [
+        "Aggression from competitors with large capital (e.g., Exa)",
+        "Uncertainty in the AI agent market itself",
+        "Rapid technological change and low entry barriers in the search API market"
+      ],
+      "risk_mitigation": "Maintain a technological edge through self-trained models and differentiated performance. Secure a base of small and medium-sized customers with speed and price advantages."
+    },
+    "related_links": [
+      {
+        "title": "Seltz official site"
+      },
+      {
+        "title": "Seltz LinkedIn"
+      }
+    ],
+    "editor_pick_comment": "They hold a clear advantage in speed and price, but given Exa's aggressive investment and brand power, it remains to be seen whether this difference creates a sustainable moat."
+  },
+  "aurascape-2026": {
+    "tagline": "Enterprise security platform that makes AI usage safe",
+    "category": [
+      "AI Security",
+      "Enterprise Security"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "product": {
+      "summary": "Aurascape is an AI-native security platform that enables enterprises to safely use AI tools and agents. Under the 'Zero Bypass' principle, it visualizes and controls AI interactions across devices, networks, and the cloud with a single policy.",
+      "problem_statement": "AI usage in enterprises has exploded, but legacy cybersecurity solutions can only see web traffic, not track or control what employees input into AI or the decisions made by AI agents. Additionally, users access AI through browsers, desktop apps, APIs, and other channels, so blocking a single point cannot prevent bypasses.",
+      "solution": "Aurascape's Zero Bypass AI Security Platform connects policies to the behavior of users and AI agents, not devices. A policy written once applies across all environments, and new apps or models are automatically protected.",
+      "key_features": [
+        "Real-time AI activity visibility: monitors which AI tools exchange what data",
+        "Intent-based control: blocks or allows AI access and data flow based on user role and context",
+        "Multi-environment policy enforcement: same policy applied across device, network, and cloud",
+        "Autonomous agent security: protects even the paths AI agents connect on their own without blocking"
+      ],
+      "tech_stack_or_innovation": "AI-native architecture that learns and applies behavior-based policies in real time instead of legacy signature-based detection. 'Zero Bypass' is a design philosophy that fundamentally prevents policy circumvention.",
+      "target_customer": "Mid-to-large enterprises that have adopted or plan to adopt AI. Organizations where security teams need to safely operate various AI tools and agents.",
+      "business_model": "SaaS-based subscription. Presumably charged based on user count or protected AI traffic volume."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Zscaler is strong in web and cloud security but weak in content-level control of AI traffic. Aurascape is purpose-built for AI, enabling more granular policies."
+        },
+        {
+          "comparison": "Netskope recognizes AI apps via CASB and SWG functions but cannot control agent behavior. Aurascape can block decisions made by the agent itself."
+        },
+        {
+          "comparison": "Protect AI specializes in ML model security, while Aurascape handles enterprise-wide AI usage policies."
+        }
+      ],
+      "key_differentiator": "Zero Bypass principle: once a policy is defined, it cannot be circumvented even if users switch apps or environments, or AI agents connect directly.",
+      "moat": "AI-native architecture with a data model and policy engine that legacy security vendors cannot easily replicate. A close feedback loop with early enterprise customers is also a strength.",
+      "competitive_position_summary": "Aurascape is an early mover in the nascent AI security market, aiming to seize the market before legacy security giants revamp their architectures for AI. Competition is not yet intense, but a direct confrontation is inevitable as large vendors add AI security features."
+    },
+    "trending_reason": {
+      "summary": "In December 2026, Aurascape raised a $55M Series B led by Seligman Ventures and Mayfield, and officially launched the Zero Bypass AI Security Platform. It has gained attention from the security industry through Fortune and Nasdaq interviews, and is growing rapidly.",
+      "catalysts": [
+        "Accelerating enterprise AI adoption driving explosive demand for AI-specific security",
+        "Highlighted vulnerabilities of legacy security solutions in bypassing AI controls",
+        "Increased AI security investment from large VCs like Seligman Ventures and Mayfield"
+      ],
+      "growth_metrics": "97 employees (70.2% increase YoY), total $144M raised up to Series B. Specific customer numbers undisclosed."
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        null,
+        {
+          "note": "Round name undisclosed, April 2025"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The enterprise AI security market is estimated at approximately $5B in 2026, with a projected CAGR of over 30% through 2030 (external estimates from Gartner and others).",
+      "market_trend": "As generative AI becomes ubiquitous in work, AI governance and security are becoming mandatory regulatory requirements, not optional.",
+      "growth_potential": "Aurascape can capitalize on first-mover advantage in the early market, but integration of AI features by large security vendors is a key threat. Maintaining a differentiated architecture could drive high growth.",
+      "risks": [
+        "Legacy security vendors like Palo Alto Networks and Zscaler strengthening their AI security capabilities",
+        "Possibility of the AI security market being too narrow, leading to absorption by larger platforms in the long term",
+        "Slower-than-expected enterprise AI adoption could dampen market growth"
+      ],
+      "risk_mitigation": "Aurascape maintains a functional gap with legacy vendors through its AI-native design and prevents customer lock-in by building an open-source and standard API-based integration ecosystem."
+    },
+    "related_links": [
+      {
+        "title": "Aurascape Official Website"
+      },
+      {
+        "title": "Zero Bypass AI Security Platform Launch Blog"
+      },
+      {
+        "title": "Fortune Article: $55M Series B"
+      }
+    ],
+    "editor_pick_comment": "Under the premise that AI security will eventually become the core of all enterprise security, Aurascape aims to capture the market with a 'Zero Bypass' architecture that incumbents find hard to replicate. The next round will be decided by customer traction and the response from large competitors."
+  },
+  "kinzbio-2026": {
+    "tagline": "A biotech developing personalized bacteriophage therapies against antibiotic-resistant bacteria",
+    "category": [
+      "Antibiotic-resistant infection treatment",
+      "Bacteriophage therapy",
+      "Personalized therapeutics"
+    ],
+    "headquarters": {
+      "country_ko": "Uruguay"
+    },
+    "founders": [
+      {
+        "background": "Co-founder and CSO. Expert in molecular biology and microbiology.",
+        "notable_achievement": "Played a key role in obtaining authorization from the Uruguayan Ministry of Health for personalized phage therapy."
+      },
+      {
+        "background": "Co-founder and CEO. Holds scientific and business experience."
+      },
+      {
+        "background": "Entrepreneur and investor. Has startup experience in the biotech field."
+      }
+    ],
+    "team_highlights": "Besides the three co-founders, key research staff of 13 (as of 2026) including Debbie Durlacher (COO) and María Victoria Gutiérrez (Lab Director). Distributed across Uruguay, Canada, and Switzerland.",
+    "product": {
+      "summary": "Kinzbio is a platform that develops and provides personalized bacteriophage (viruses that infect bacteria) therapies to patients with antibiotic-resistant bacterial infections within 5–15 days.",
+      "problem_statement": "Antibiotic-resistant superbug infections are a growing global threat, with high mortality rates and extremely limited effective treatment options, especially for multidrug-resistant infections. Existing antibiotics are ineffective against resistant strains, and new antibiotic development is very slow.",
+      "solution": "Kinzbio rapidly selects, produces, and formulates bacteriophages specifically targeting each patient’s infection bacteria, providing personalized treatment. It uses metagenomic analysis to accurately identify bacteria and prepares a custom phage cocktail within 5–15 days.",
+      "key_features": [
+        "Personalized treatment: Rapidly selects and generates patient-specific phages",
+        "Rapid response: Therapy can be manufactured and administered within 5–15 days",
+        "Metagenomic-based diagnostics: Accurately diagnoses bacteria that are difficult to culture by classical methods",
+        "Safety: Rigorous quality control and safety assessment for human use"
+      ],
+      "tech_stack_or_innovation": "A platform combining metagenomic analysis technology and rapid phage cultivation/production to deliver personalized phage therapy on time. A unique diagnostic-therapeutic linkage technology directly applicable in clinical settings.",
+      "target_customer": "Patients infected with antibiotic-resistant bacteria (especially chronic infections, post-surgical infections, prosthetic joint infections, etc.), hospitals, and medical institutions. In Uruguay, it is used for direct patient treatment under Ministry of Health approval.",
+      "business_model": "B2B: Supplies personalized phage therapies to hospitals and medical institutions, charging service fees. Also possible to license the phage library and production know-how or enter into joint research agreements. Future global expansion may involve insurance and government support."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "MicrobiotiX (South Korea)",
+          "comparison": "Develops bacteriophage-based therapeutics for multidrug-resistant infections. Raised up to Series B (approx. $22.4M). Planning to enter clinical trials. Kinzbio focuses on the South American market and personalized therapy."
+        },
+        {
+          "name": "Arrowsmith Inc. (Japan)",
+          "comparison": "Focuses on next-generation phage therapy research. Founded in 2025, raised approx. $48.3M up to Series A. Targets Japan and Asian markets. Kinzbio has strengths in personalization and rapid response."
+        },
+        {
+          "name": "Enterobiome (South Korea)",
+          "comparison": "Develops health functional foods and therapeutics based on lactic acid bacteria and microbiomes such as Akkermansia. Not directly competing in phage therapy, but indirectly in microbiome-antibiotic resistance related fields."
+        }
+      ],
+      "key_differentiator": "Kinzbio’s key differentiator is that it is the first in South America to receive Ministry of Health approval to apply personalized phage therapy in actual patient treatment. Additionally, its rapid manufacturing speed of 5–15 days and integrated metagenomic diagnostics give it an edge over competitors.",
+      "moat": "Uruguayan Ministry of Health approval (2024), actual patient treatment experience (10+ cases since 2024), know-how in rapid personalized phage manufacturing, validation by international accelerators such as INCATE and Eretz.bio, and geographical advantage for targeting the South American market.",
+      "competitive_position_summary": "Kinzbio is the first approved phage therapy biotech for human use in South America, holding a leading position in the Latin American market where the antibiotic resistance crisis is severe. It differentiates itself from global competitors through the speed of personalized therapy and field application experience."
+    },
+    "trending_reason": {
+      "summary": "Kinzbio has introduced bacteriophage therapy, a new paradigm for treating antibiotic-resistant bacteria, into actual clinical practice for the first time in South America. It recently closed a $3M seed round in December 2026 and is preparing for a $30M Series A in Europe in 2027.",
+      "catalysts": [
+        "Closed $3M (approx. KRW 3.9B) seed investment in December 2026",
+        "Accumulated successful patient treatment cases under Uruguayan Ministry of Health approval",
+        "Announced plans for a large-scale $30M Series A in Europe in 2027",
+        "Completed validation by international biotech accelerators INCATE and Eretz.bio",
+        "Growing global demand to address the antibiotic resistance crisis and trends in regulatory easing for phage therapy"
+      ],
+      "growth_metrics": "13 employees (2026, 7.1% decrease year-over-year). Specific patient revenue is undisclosed. Interest has surged following the Series A announcement.",
+      "media_mentions": [
+        {
+          "source": "LinkedIn (Kinzbio official account)",
+          "title": "Kinzbio participates in the 1st MERCOSUR–European Union Business Forum"
+        },
+        {
+          "source": "LinkedIn (Kinzbio official account)",
+          "title": "Successful treatment case of a hip prosthesis infection patient published (phage therapy)"
+        },
+        {
+          "source": "LinkedIn (Kinzbio official account)",
+          "title": "Uruguay performs world’s first genome-diagnosed phage therapy (citing TV Ciudad report)"
+        },
+        {
+          "source": "LinkedIn (Kinzbio official account)",
+          "title": "Kinzbio takes the stage at South Summit (COO presentation)"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Seed round in December 2026 ($3M). Previous seed round amount in 2024 is undisclosed.",
+      "valuation_estimate": "$15M (est.)",
+      "latest_round": {
+        "note": "Closed December 21, 2026. Targeting $30M Series A in Europe in 2027.",
+        "lead_investor": "Undisclosed",
+        "notable_investors": [
+          "Undisclosed"
+        ]
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "November 5, 2024. Specific amount not disclosed.",
+          "lead_investor": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global antibiotic-resistant infection treatment market is expected to reach approx. $100B by 2030. The phage therapy market, estimated at approx. $100M in 2025, is projected to grow at over 20% CAGR. Kinzbio has secured pioneer status in Uruguay and the South American market, with a focus on expanding approvals and clinical work in Latin America.",
+      "market_trend": "The WHO identifies antibiotic resistance as one of the top 10 global public health threats. With sluggish new antibiotic development, phage therapy is emerging as a promising alternative. Regulatory easing and increasing clinical research in Europe and the US. Demand is especially high in low- and middle-income countries where the antibiotic resistance crisis is severe.",
+      "growth_potential": "The personalized therapy + rapid manufacturing platform is highly effective for rare infection patients and preventing in-hospital spread. Potential for global clinical expansion through the 2027 European Series A. Uruguay’s regulatory precedent could serve as a model for entry into other Latin American countries.",
+      "risks": [
+        "Lack of additional clinical data on long-term safety and potential resistance development in phage therapy",
+        "Regulatory environment differences: Approval processes vary and can be stringent across countries",
+        "Scalability constraints due to high cost and production complexity of personalized therapy",
+        "Low awareness among healthcare professionals and patients, and competition from alternative treatments (new antibiotics)"
+      ],
+      "risk_mitigation": "Demonstrating safety and efficacy through actual patient treatment success cases in Uruguay, collaborating with international regulatory bodies, and validation of technology and business through partnerships like INCATE/Eretz.bio. Ongoing research to reduce production costs through automation and standardization."
+    },
+    "related_links": [
+      {
+        "title": "Kinzbio official website"
+      },
+      {
+        "title": "Kinzbio LinkedIn profile"
+      },
+      {
+        "title": "South Summit presentation (Kinzbio COO)"
+      }
+    ],
+    "editor_pick_comment": "Not only is it tackling the antibiotic resistance crisis with technology, but it is also noteworthy that it opened a regulatory frontier by creating the first approved case in the small country of Uruguay. The success or failure of the 2027 European Series A will determine this biotech’s true global debut."
+  },
+  "opmed-2026": {
+    "tagline": "AI-powered operations platform optimizing hospital resource allocation",
+    "category": [
+      "Digital Health",
+      "Hospital Operations Optimization"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Expert in network science and optimization"
+      },
+      {
+        "background": "Technology leader with software engineering background"
+      },
+      {
+        "background": "Network scientist, Bar-Ilan University"
+      }
+    ],
+    "team_highlights": "Technology derived from network science research at Bar-Ilan University. 65 employees, 48% in Israel and 29% in the US.",
+    "product": {
+      "summary": "Opmed is an agentic operations platform that uses AI to predict and reallocate staff, equipment, and space in real time across all hospital departments — including operating rooms, radiology, and rehabilitation therapy.",
+      "problem_statement": "Hospitals suffer from significant gaps between planned and actual operational efficiency due to surgical delays, unexpected variables, and inter-departmental resource conflicts. Most scheduling is manual, making real-time response difficult.",
+      "solution": "Opmed leverages AI and network science to automate demand forecasting, resource allocation, and real-time adjustments. It reduces surgery time prediction error by 50% (joint study with Mayo Clinic) and enables additional surgeries using existing resources.",
+      "key_features": [
+        "Surgery time prediction AI (50% reduction in procedure time error)",
+        "Inter-departmental resource conflict detection and reallocation",
+        "Real-time operational adjustments (e.g., alternative OR or staff deployment when delays occur)",
+        "Enterprise-wide dashboard and KPI tracking"
+      ],
+      "tech_stack_or_innovation": "Agent-based resource allocation using network science and optimization algorithms. Operational changes can be made via natural language commands.",
+      "target_customer": "Mid-to-large health systems in the US (including multiple partners, such as Mayo Clinic)",
+      "business_model": "SaaS subscription fee + performance-based compensation (e.g., reduced surgery wait times, additional surgeries performed)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "AI OS specialized in workforce and labor planning. Opmed has a broader scope covering overall operations (OR, equipment, etc.)."
+        },
+        {
+          "comparison": "AI platform specialized in operating rooms. Opmed connects multiple departments beyond OR, including radiology and rehabilitation."
+        },
+        {
+          "comparison": "AI agent platform covering both clinical and operational aspects, but Opmed focuses on operations optimization."
+        }
+      ],
+      "key_differentiator": "Network science-based inter-departmental resource conflict prediction and real-time reallocation. Enterprise-wide operations optimization rather than single-department focus.",
+      "moat": "Joint research results with Mayo Clinic, patented network optimization algorithms, and accumulated hospital operations data.",
+      "competitive_position_summary": "Opmed started with OR focus and is expanding to entire hospital operations. Its strength lies in inter-departmental connectivity compared to direct competitors, and the recent $30M investment is accelerating scaling."
+    },
+    "trending_reason": {
+      "summary": "On December 8, 2026, Opmed announced a $30M Series B led by Viola Growth, signaling rapid growth in the hospital AI operations optimization market. The joint results with Mayo Clinic are also drawing attention.",
+      "catalysts": [
+        "Raised $30M Series B (with Viola Growth, Grove Ventures, NFX, etc.)",
+        "Joint study with Mayo Clinic achieved 50% reduction in surgery time prediction error",
+        "Expansion into AI agent operations platform (OR → radiology, rehabilitation)"
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Series B $30M + Series A $15M. Series A was $15M in May 2024 (Grove Ventures, NFX, etc.).",
+      "valuation_estimate": "$80M (est.)",
+      "funding_history": [
+        null,
+        {
+          "amount": "Undisclosed",
+          "note": "Bar-Ilan University"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The hospital operations optimization market is expected to grow at 13% CAGR and exceed $10B by 2030. Opmed targets 300+ mid-to-large health systems in the US as its SAM.",
+      "market_trend": "Hospitals are accelerating AI-based operations automation due to workforce shortages, cost pressures, and rising demand. Agentic AI trends go beyond simple prediction to include execution support.",
+      "growth_potential": "Annual savings of millions of dollars per health system. With an estimated fewer than 10 current customers, there is significant room for expansion.",
+      "risks": [
+        "Integration complexity with existing hospital systems (EHR)",
+        "Data security and regulatory risks (HIPAA)",
+        "Intensifying competition (possibility of large EHR vendors adding their own AI features)"
+      ],
+      "risk_mitigation": "Credibility built through partnerships with leading institutions like Mayo Clinic. API-based flexible integration architecture. Application of data anonymization and encryption."
+    },
+    "editor_pick_comment": "Network science is delivering tangible results in hospital operations, but the real battle will be decided by deep integration with EHR systems."
+  },
+  "westmag-2026": {
+    "tagline": "US-based manufacturer of robot actuators and drone motors",
+    "category": [
+      "Robot Actuators",
+      "Drone Motors"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "team_highlights": "29 employees, 48% technical staff, distributed across the US and Canada",
+    "product": {
+      "summary": "Designs and manufactures high-performance BLDC motors and robot actuators, supplying drones, robots, and autonomous machines.",
+      "problem_statement": "The rapidly growing robot and drone industries require high-performance, high-reliability motors and actuators, but most products are manufactured in Asia, leading to long lead times and significant supply chain risks.",
+      "solution": "Integrates design and production of BLDC motors and actuators within the US to deliver high-performance, high-reliability products with short lead times.",
+      "key_features": [
+        "High-torque BLDC motors",
+        "Robot actuators",
+        "Stable supply chain via US-based manufacturing"
+      ],
+      "tech_stack_or_innovation": "Precision design and simulation using SolidWorks, Onshape, Ansys; CI/CD infrastructure based on Terraform, Docker, GitHub Actions",
+      "target_customer": "Drone manufacturers, robotics startups, autonomous machine developers",
+      "business_model": "B2B component sales (OEM supply)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "China-based with high price competitiveness, but Westmag has advantages in US manufacturing and supply chain stability"
+        },
+        {
+          "comparison": "Direct competitor as US-based drone motor manufacturer; Westmag also targets the broader robot actuator market"
+        }
+      ],
+      "key_differentiator": "Integrated design and production in the US shortens lead times and minimizes supply chain risks",
+      "moat": "Advanced manufacturing know-how and capital-intensive facilities; backed by top VCs like a16z and Founders Fund from the start",
+      "competitive_position_summary": "Early stage but emerging as a leading US manufacturer of robot components"
+    },
+    "trending_reason": {
+      "summary": "Announced $80M Series A in December 2026 and major production expansion",
+      "catalysts": [
+        "Rapid growth of robot and drone markets",
+        "Benefiting from US manufacturing reshoring policies",
+        "Large investments from major VCs"
+      ],
+      "growth_metrics": "Current 29 employees, 3.6% monthly growth; 9 open job postings"
+    },
+    "funding": {
+      "total_raised_note": "Seed $11M + Series A $80M",
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "market_trend": "Robot and drone markets growing over 20% annually; rising US manufacturing reshoring and supply chain diversification demand",
+      "growth_potential": "With Series A scaling production and securing large clients, rapid growth possible",
+      "risks": [
+        "Quality and yield management in mass production",
+        "Intensified competition (Chinese low-cost players, existing US companies)",
+        "Risk of high customer concentration"
+      ],
+      "risk_mitigation": "Plans to diversify customer base and improve yields through production automation"
+    },
+    "related_links": [
+      {
+        "title": "Westmag Official Website"
+      }
+    ],
+    "editor_pick_comment": "Major VCs are betting on the manufacturing reshoring theme of US-made motors and actuators, but proof in mass production is key."
+  },
+  "slip-robotics-2026": {
+    "tagline": "A robotic platform that automatically loads and unloads any truck in 5 minutes",
+    "category": [
+      "Logistics robotics",
+      "Warehouse automation",
+      "Robotics"
+    ],
+    "headquarters": {
+      "country_ko": "USA"
+    },
+    "founders": [
+      {
+        "background": "Experienced in logistics and robotics"
+      },
+      {
+        "background": "Expert in robot hardware and software"
+      },
+      {
+        "background": "Has experience in industrial equipment design"
+      }
+    ],
+    "team_highlights": "Among the 118 employees, some have worked at Fortune 500 companies in logistics and automation.",
+    "product": {
+      "summary": "Provides SlipBot, an automated loading and unloading robot (ALR), as a Robotics-as-a-Service (RaaS). From truck docking to loading/unloading, it takes an average of 5 minutes.",
+      "problem_statement": "In conventional logistics sites, forklifts moving in and out of trailers take over 30 minutes for loading/unloading, with severe labor shortages and high safety risks.",
+      "solution": "Without needing separate Wi-Fi, IT integration, dock modifications, or special trailers, SlipBot autonomously handles loading/unloading at 20 pallets/minute.",
+      "key_features": [
+        "Wireless driving, no dock or trailer modifications required",
+        "Zero IT system integration (no Wi-Fi needed)",
+        "Average under 5 minutes per load/unload cycle",
+        "Can carry loads up to 20,000 lbs (approx. 9 tons)",
+        "RaaS (Robotics-as-a-Service) subscription model"
+      ],
+      "tech_stack_or_innovation": "Proprietary autonomous navigation and pallet transfer control technology. Designed to operate standalone without on-site sensors or cloud connectivity.",
+      "target_customer": "Manufacturing, logistics, e-commerce, construction materials, and aviation maintenance companies, including Fortune 500 enterprises.",
+      "business_model": "Robots are offered via monthly RaaS subscription fees rather than sold as hardware."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Automates truck unloading with AI vision, but Slip specializes in high-weight palletized loading/unloading."
+        },
+        {
+          "comparison": "Focuses on floor-loaded cargo unloading with human-in-the-loop. Slip aims for fully unmanned automation."
+        },
+        {
+          "comparison": "A Korean startup providing loading/unloading via autonomous robot 'Beaver', but Slip handles heavy loads and flatbed trucks."
+        },
+        {
+          "comparison": "Early stage in U.S. market entry. Slip is ahead with proven deployments at Fortune 500 companies."
+        }
+      ],
+      "key_differentiator": "Works with existing docks and trailers without IT or Wi-Fi integration, and covers heavy loads and flatbed trucks.",
+      "moat": "Operational data from handling over 1.7B lbs (approx. 770K tons) of cargo, patented technology, and Fortune 500 customer lock-in.",
+      "competitive_position_summary": "Positioned as the fastest robot service in the logistics loading/unloading automation market, capable of handling the heaviest loads."
+    },
+    "trending_reason": {
+      "summary": "In December 2026, raised $60M (approx. KRW 83B) Series C and surpassed 1.7 billion pounds cumulative cargo moved. Demand for robot adoption to relieve logistics labor shortages is surging.",
+      "catalysts": [
+        "$60M funding led by Event Horizon Capital",
+        "Cumulative cargo moved exceeds 1.7 billion pounds",
+        "Expansion into new use cases like flatbed truck loading"
+      ],
+      "growth_metrics": "2026 estimated revenue of approx. $2.1M; employee count up 49% year-over-year"
+    },
+    "funding": {
+      "total_raised_note": "Includes December 2026 Series C $60M; includes SBIR grant $1.2M",
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "note": "SBIR (U.S. Air Force, Department of Defense)"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global logistics warehouse automation market is estimated at approx. $40B in 2026. Slip's target of truck loading/unloading automation alone has a TAM in the tens of billions of dollars.",
+      "market_trend": "E-commerce growth and logistics labor shortages are driving explosive demand for warehouse automation. The loading/unloading segment, being the most dangerous and inefficient, has become a top priority for automation investment.",
+      "growth_potential": "Likely to become standard equipment in major logistics centers and manufacturing sites within three years. The RaaS subscription model can generate stable recurring revenue.",
+      "risks": [
+        "In-house development by large logistics companies (e.g., Amazon Robotics)",
+        "Intensifying competition from similar robots (Contoro, Pickle)",
+        "Safety regulatory risks from handling heavy loads"
+      ],
+      "risk_mitigation": "Lowered entry barriers with a 'turnkey' solution that requires no installation or IT integration, and built credibility through proof-of-concept results with Fortune 500 companies."
+    },
+    "related_links": [
+      {
+        "title": "Slip Robotics Official Website"
+      }
+    ],
+    "editor_pick_comment": "A rare case of turning the messy and challenging 'loading/unloading' segment of logistics automation into a standardized product. The strategy of attaching directly to existing infrastructure without IT integration is accelerating enterprise adoption."
+  },
+  "orboh-2026": {
+    "tagline": "A robotics startup deploying physical AI robots in heavy labor sites",
+    "category": [
+      "Robotics",
+      "Industrial Automation",
+      "Waste Sorting"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Stanford graduate, previously worked at startups Founders, Inc. and DelightX"
+      },
+      {
+        "background": "Has robotics engineering experience in Japan"
+      }
+    ],
+    "team_highlights": "A micro-team of 4 people in total, including 2 founders and 1 COO.",
+    "product": {
+      "summary": "Orboh develops physical AI robots to replace heavy labor in industrial sites. Currently, it focuses on robots that automate sorting work at waste recycling facilities, and plans to expand to construction and agriculture sites in the future.",
+      "problem_statement": "Waste sorting at recycling facilities is repetitive and dangerous heavy labor, making it difficult to recruit workers and posing health risks to operators.",
+      "solution": "Orboh's robots automatically identify, sort, and load waste using vision recognition and gripping technology. They share learning data among robots via a cloud-based intelligence network, gradually improving performance.",
+      "key_features": [
+        "Hardware specialized for heavy labor sites",
+        "Real-time vision-based object recognition",
+        "Autonomous gripping and sorting",
+        "RaaS (Robot-as-a-Service) + intelligence network SaaS"
+      ],
+      "tech_stack_or_innovation": "Combines edge AI vision with adaptive robot grippers to operate with low latency even on low-cost hardware.",
+      "target_customer": "Industrial waste recycling facilities in Japan and the United States, later construction and agriculture sites",
+      "business_model": "A subscription model combining robot rental (RaaS) and data-driven intelligence network SaaS"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Coffeebara is a Korean startup developing waste sorting robots, particularly the disposable cup separation robot 'NOCO', emphasizing edge AI vision and modular hardware. Orboh targets broader heavy labor sites (construction, agriculture) and focuses on the Japanese and US markets first."
+        },
+        {
+          "comparison": "Robros is a Korean full-stack humanoid robot company that supplies robots that work alongside humans in industrial sites. Unlike Orboh, it focuses on humanoid form and solves various industrial problems with its own AI solutions."
+        }
+      ],
+      "key_differentiator": "It initially targets a narrow niche of waste sorting, but with a combined RaaS and intelligence network SaaS model, robot performance improves as more units are deployed.",
+      "moat": "Early pilot experience in Japanese waste facilities and access to quickly penetrate the Japanese local market through Incubate Fund's network",
+      "competitive_position_summary": "Although at an early stage, it stands out for clearly defining its target market and focusing on the on-site applicability of its robots."
+    },
+    "trending_reason": {
+      "summary": "On December 17, 2026, it attracted ¥60M (approx. KRW 552M) in pre-seed funding from Incubate Fund.",
+      "catalysts": [
+        "Growing labor shortage in Japan's waste recycling market driving surge in automation demand",
+        "Increased investor interest in commercializing physical AI robots"
+      ],
+      "media_mentions": [
+        {
+          "source": "Jiji Press (jiji.com)"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "Approx. ¥60M",
+      "total_raised_note": "Only pre-seed stage disclosed, approx. $390K USD (based on exchange rate 1 USD = 153.5 JPY on 2026-12-23)",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Approx. ¥60M"
+      },
+      "funding_history": [
+        {
+          "amount": "Approx. ¥60M"
+        }
+      ]
+    },
+    "market_outlook": {
+      "risks": [
+        "Initial team size of 4 people may limit product development and scaling",
+        "Possibility of intensifying competition in waste sorting robots in the Japanese market"
+      ],
+      "risk_mitigation": "Expected to accelerate hiring and market entry speed through Incubate Fund's investment and network"
+    },
+    "related_links": [
+      {
+        "title": "Orboh official website"
+      },
+      null,
+      {
+        "title": "Incubate Fund investment announcement (Jiji Press)"
+      }
+    ],
+    "editor_pick_comment": "It chose a narrow entry point of recycling plants, but if the combination of RaaS and data network works in practice, the market expansion potential is sufficient."
+  },
+  "pai-defence-2026": {
+    "tagline": "A defense startup building a passive sensor network that detects and tracks drone movements on the battlefield in real time.",
+    "category": [
+      "Defense",
+      "Drone Detection"
+    ],
+    "headquarters": {
+      "country_ko": "United Kingdom"
+    },
+    "founders": [
+      {
+        "background": "Founded while serving as an active-duty Ukrainian army commander (platoon leader) to counter drone threats.",
+        "notable_achievement": "A rare case of starting a company while on active military duty; directly reflects combat experience in product design."
+      },
+      {
+        "background": "Engineer from an Ivy League school (Cornell etc.); focused on defense technology after the Ukraine war.",
+        "notable_achievement": "Led the pre-seed $5M raise from Nordic and Ukrainian VCs including Gardar Venture Capital."
+      }
+    ],
+    "team_highlights": "Apart from the two co-founders, a small team of 3 dispersed across the UK, Ukraine, and the US (per LinkedIn). A unique organizational structure where an active-duty soldier decides the technical direction.",
+    "product": {
+      "summary": "Pai Defence builds a sensor network that passively intercepts drone RF (radio frequency) signals—without emitting any signals of its own—to identify location and trajectory in real time. AI analyzes the collected data to predict drone flight paths and provide early warnings.",
+      "problem_statement": "The most lethal weapon on the Ukrainian battlefield is the low-cost FPV (first-person view) drone. Existing radars are expensive and bulky, and passive detection equipment often only alerts when a drone is almost overhead. The fatal limitation is 'detection too late.'",
+      "solution": "Deploys distributed passive RF sensor nodes to triangulate drone communication signals, while AI tracks multiple drones simultaneously and predicts movement paths. A 'silent surveillance network' that advances battlefield situational awareness.",
+      "key_features": [
+        "Passive detection with no emitted signals (maximizing stealth)",
+        "A single operator can track 12 or more drones simultaneously",
+        "AI-based flight path prediction and early warning",
+        "Integrable with operators and existing C2 (Command and Control) systems"
+      ],
+      "tech_stack_or_innovation": "RF signal triangulation + deep learning-based pattern recognition; lower cost and higher stealth compared to traditional active radar. The product name is undisclosed (est.), but the core is marketed as an 'AI-native sensing layer.'",
+      "target_customer": "Ukrainian Armed Forces (frontline units) → then NATO member defense ministries and defense contractors.",
+      "business_model": "Hardware (sensor nodes) + software (analysis and prediction platform) license sales. Revenue generation through government and military contracts."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Norway-based AI air defense startup; developing a similar passive sensor integration platform but in stealth mode with product details undisclosed. Entered the market later than Pai Defence."
+        },
+        {
+          "comparison": "US-based YC graduate startup. Uses distributed passive sensor mesh for 3D drone tracking. Nearly identical technical direction to Pai Defence but focused on the Western (US) market."
+        },
+        {
+          "comparison": "France-based, focused on drone detection with low-cost 3D radar. Active (radar) vs. passive makes the difference."
+        },
+        {
+          "comparison": "France; raised €7.7M seed. Integrated detection, AI, and neutralization system for FPV drone countermeasures. Stronger in hardware neutralization (jammers, etc.) than Pai Defence."
+        }
+      ],
+      "key_differentiator": "An active Ukrainian officer as co-founder who defines product requirements directly from the battlefield; the fastest real combat feedback cycle compared to competitors. Also a frontrunner in the passive + AI early prediction combination.",
+      "moat": "First, high battlefield fitness due to active-duty soldier-engineer co-foundership. Second, securing demonstrable data and user feedback from the Ukrainian battlefield. Third, access to government contracts via the Nordic-Ukrainian VC military network (e.g., Gardar, Ferd).",
+      "competitive_position_summary": "Still early (pre-seed) stage, but has precisely carved out the niche of 'early detection of the most lethal battlefield weapon (FPV drones)' and holds an advantageous position with far greater real-world testing opportunities compared to competitors."
+    },
+    "trending_reason": {
+      "summary": "After exiting stealth mode on November 24, 2026, with the announcement of a $5M pre-seed, major outlets including Business Insider, the Kyiv Independent, and AIN (Ukrainian IT media) covered it extensively. The unique story of an active-duty soldier founding a company, combined with the global topic of 'the future of drone warfare,' drew attention. In particular, a meeting with Norwegian Finance Minister Jens Stoltenberg (former NATO Secretary General) became a topic of conversation.",
+      "catalysts": [
+        "2026-11-24: Official launch with $5M pre-seed round",
+        "2026-12-05: Featured in a long-form Business Insider article 'Ukrainian Troops Want More Early Warning Sensors'",
+        "2026-12-01: Co-founder Tonia Z. met with Norwegian Finance Minister Jens Stoltenberg (posted on LinkedIn)"
+      ],
+      "growth_metrics": "Company headcount of 3 (per LinkedIn) expected to expand after pre-seed. Claims a single operator can track 12 or more drones. Exact user numbers or revenue undisclosed."
+    },
+    "funding": {
+      "total_raised_note": "Single pre-seed round in November 2026. The amount of a previous (early) pre-seed is not separately confirmed (undisclosed est.).",
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "note": "Revealed on exiting stealth; some investors overlap (some also participated in early pre-seed est.)."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global counter-UAS market was estimated at approximately $5B in 2026, with an expected CAGR of 25%. Ukraine and European (NATO) procurement are the immediate SAM. The 'small-unit early detection system' market Pai Defence initially targets is estimated at $200M–$500M.",
+      "market_trend": "In the Russia-Ukraine war, FPV drones have emerged as a key threat to armor and infantry; all advanced nations urgently need distributed, low-cost sensor systems to counter low-cost drones. The recognition that 'radar alone is insufficient' is spreading.",
+      "growth_potential": "If currently deployed on the Ukrainian battlefield and combat-proven, there is a high likelihood of rapid adoption as NATO standard equipment. Even post-war, drone threats will persist, ensuring long-term demand in the defense sector.",
+      "risks": [
+        "Intensifying competition: Startups with similar technology (Stendr, Arlo, Gallium) are entering the market simultaneously.",
+        "Long sales cycles and regulatory barriers unique to military procurement.",
+        "A small team may struggle to scale production and deployment.",
+        "Reduced Ukraine-specific demand if the war ends."
+      ],
+      "risk_mitigation": "Battlefield fitness advantage from a soldier-founder; securing a foothold in NATO via the Nordic-Ukraine joint investor network; the product itself addresses universal drone threats even after the war, limiting market shrinkage risk."
+    },
+    "related_links": [
+      {
+        "title": "Official Website"
+      },
+      {
+        "title": "LinkedIn Page"
+      },
+      {
+        "title": "Business Insider Article"
+      },
+      {
+        "title": "Kyiv Independent Article"
+      }
+    ],
+    "editor_pick_comment": "The fact that an active-duty officer co-founder tests the product directly on the battlefield is the biggest weapon—competitors are Estonian, French, and Norwegian startups, but none can match this real-world feedback loop."
+  },
+  "valkryn-2026": {
+    "tagline": "A company building a neutral test and evaluation infrastructure for defense robotics and autonomous systems",
+    "category": [
+      "Defense",
+      "Autonomous driving",
+      "Robot testing and evaluation"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Former Applied Intuition employee, experience in defense autonomous driving software"
+      },
+      {
+        "background": "Former Applied Intuition employee, experience in defense autonomous driving technology"
+      }
+    ],
+    "product": {
+      "summary": "Valkryn provides a 'Battle Lab' platform that neutrally tests and evaluates autonomous military systems (drones, robots) under realistic conditions before deployment on the battlefield. It installs instrumentation equipment at test sites, records system and operator performance, and scores results against government-defined criteria.",
+      "problem_statement": "The U.S. Department of Defense has accelerated the pace of purchasing and deploying autonomous weapon systems, but the test infrastructure to validate them under real battlefield conditions is so outdated that it relies on handwritten notes and PowerPoint. Existing companies test their own products, which lowers credibility.",
+      "solution": "Valkryn, as a neutral third party, provides test equipment, objectively measures and evaluates autonomous system performance, and produces auditable evidence. It has paid contracts with multiple testing organizations within the U.S. Department of Defense.",
+      "key_features": [
+        "Installation of test site instrumentation infrastructure",
+        "Recording of autonomous system and operator performance",
+        "Score calculation based on government criteria",
+        "Generation of auditable digital evidence"
+      ],
+      "tech_stack_or_innovation": "The core innovation is the business model of neutral test and evaluation (evaluation by an independent organization, not the product developer), with strengths in infrastructure and processes rather than a specific tech stack.",
+      "target_customer": "U.S. Department of Defense test organizations (e.g., DOT&E), program offices responsible for autonomous weapon system procurement, and defense contractors.",
+      "business_model": "Service revenue through paid contracts with government agencies and defense contractors."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Traditional defense test and evaluation organizations (e.g., U.S. DoD Test & Evaluation Directorate)",
+          "comparison": "Valkryn, as a private startup, provides digital and automated test infrastructure, and is faster and more flexible than existing bureaucratic organizations."
+        },
+        {
+          "name": "Autonomous system developers (e.g., Anduril, Shield AI)",
+          "comparison": "They test their own products internally, but Valkryn differentiates itself as a neutral evaluator."
+        }
+      ],
+      "key_differentiator": "A neutral role that focuses solely on testing and evaluation without building autonomous systems. The first test infrastructure startup to receive investment from a16z American Dynamism.",
+      "moat": "Existing contracts with government test organizations, trust in neutrality, and experience in building test infrastructure.",
+      "competitive_position_summary": "The autonomous weapon system test market is just forming, and Valkryn occupies a unique position as a frontrunner."
+    },
+    "trending_reason": {
+      "summary": "In November 2026, the company officially launched from stealth mode with a $15M seed investment led by a16z's American Dynamism fund. It captured the 'Why Now' moment where demand for test infrastructure surged as the U.S. DoD accelerated autonomous weapon system procurement.",
+      "catalysts": [
+        "The U.S. DoD FY2027 budget requests $53.6B for autonomous driving and drone platforms.",
+        "Establishment of the Autonomous Warfare Command increases test demand.",
+        "As the U.S. DoD accelerates the purchase of autonomous systems, the test bottleneck becomes highlighted."
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Some sources reported $17M, but officially announced as $15M (Seed).",
+      "valuation_estimate": "$80M (est.)",
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Ambition Capital participated."
+        }
+      ]
+    },
+    "market_outlook": {
+      "market_trend": "The U.S. and NATO are accelerating the adoption of autonomous weapon systems, and accordingly, demand for reliable test infrastructure is expected to explode.",
+      "growth_potential": "As an early mover in the neutral test and evaluation market, Valkryn is expected to see stable growth based on government contracts.",
+      "risks": [
+        "Government budget volatility",
+        "Potential entry of established defense conglomerates",
+        "Delay in market formation if test standardization is delayed"
+      ],
+      "risk_mitigation": "It has secured a stable revenue base by signing contracts with multiple government test organizations, and can leverage a16z's network and support."
+    },
+    "related_links": [
+      {
+        "title": "Valkryn official website"
+      },
+      {
+        "title": "Autonomy Wire - Valkryn coverage"
+      }
+    ],
+    "editor_pick_comment": "There are many startups building autonomous weapon systems, but Valkryn's insight was to target the lack of infrastructure to validate them. It can also be read as a sign that test infrastructure is starting to be seen as a 'money-making problem'."
+  },
+  "ionkraft-2026": {
+    "tagline": "A plasma barrier coating specialist for recycling plastic packaging",
+    "category": [
+      "Plasma Coating",
+      "Recyclable Packaging"
+    ],
+    "headquarters": {
+      "country_ko": "Germany"
+    },
+    "founders": [
+      {
+        "background": "PhD in Engineering from RWTH Aachen University, researching plasma coating technology",
+        "notable_achievement": "Spun off from the Institute of Plastics Processing (IKV), conducted pilot projects with Bayer and Greif"
+      }
+    ],
+    "team_highlights": "43 total (YoY +30%), key executives include VP Automation Daniel Rau and VP Business Development Jan Spiekermann",
+    "product": {
+      "summary": "Applies a silicon oxide (SiOx) plasma coating to plastic containers, maintaining gas and solvent barrier properties while enabling 100% recyclability. Instead of traditional multi-layer structures or fluorination, it coats single-material containers to drastically improve recyclability.",
+      "problem_statement": "In food, pesticide, and other industries, plastic containers use multi-layer structures (PET/PA/EVOH, etc.) or fluorination to block oxygen, moisture, and solvents. These methods are difficult to recycle or generate PFAS (per- and polyfluoroalkyl substances), facing environmental regulations.",
+      "solution": "Forms a several-nanometer-thick SiOx thin film on the inner and outer surfaces of containers using plasma-enhanced chemical vapor deposition (PECVD). The coating uses no fluorine and is seamlessly separated and processed in existing recycling streams.",
+      "key_features": [
+        "100% recyclable mono-material packaging",
+        "PFAS and fluorine-free",
+        "High barrier performance (oxygen permeability reduced by 100x or more)",
+        "Inline integration into existing production lines"
+      ],
+      "tech_stack_or_innovation": "Low-temperature plasma CVD technology with food contact approval; optimized for mass production with special vacuum chambers and electrode designs",
+      "target_customer": "Plastic container manufacturers, brand owners (chemical, agricultural, food, beverage), and companies operating filling and packaging processes",
+      "business_model": "Sales of coating equipment plus royalties, or Coating as a Service (CaaS). Pilot contracts signed with Greif and Bayer."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Traditional multi-layer structures",
+          "comparison": "Composite films (PET/PA/EVOH) offer good barrier properties but are non-recyclable and costly."
+        },
+        {
+          "name": "Fluorination",
+          "comparison": "Fluorine gas treatment provides barrier properties but faces tightening regulations due to PFAS issues; recycling is also limited."
+        }
+      ],
+      "key_differentiator": "A single plasma coating delivers multi-layer barrier performance on single-material substrates (HDPE, PP) while achieving 100% recyclability, completely eliminating fluorine.",
+      "moat": "Over 20 years of plasma coating research at RWTH Aachen, more than 10 patents, EU public funding including EIC Accelerator, and joint development experience with Greif and Bayer.",
+      "competitive_position_summary": "Few competitors offer identical technology in the market. The upcoming EU PFAS regulations (effective 2027) are expected to trigger a surge in demand for alternative solutions."
+    },
+    "trending_reason": {
+      "summary": "On December 15, 2026, IonKraft raised €9M in a Series A led by Planet A, moving toward full commercialization. The EU's PFAS regulations and mandatory recycling initiatives are key catalysts.",
+      "catalysts": [
+        "EU PFAS ban to take effect in 2027",
+        "Tightened recycling mandates under EU Packaging and Packaging Waste Regulation (PPWR)",
+        "Accelerated shift to sustainable packaging by global brands",
+        "Coating equipment nearing industrial deployment"
+      ],
+      "growth_metrics": "30% increase in headcount vs. 2024; pilot projects with Greif and Bayer completed; commercial contracts under discussion.",
+      "media_mentions": [
+        null,
+        {
+          "title": "Introduction of IonKraft and Bayer joint announcement"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Includes $3.7M seed and €5.2M EU grants. Series A €9M converts to approx. $9.7M.",
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "RWTH Aachen University investment"
+        },
+        null,
+        {
+          "note": "Additional EIC Accelerator grant"
+        },
+        {
+          "note": "HTGF, M Ventures participated"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global plastic packaging market ~$1T. SAM: Rigid plastic container market requiring barrier coatings ~$20B. SOM: Initial target – replacement market for pesticide and chemical containers in Europe ~$1B.",
+      "market_trend": "PFAS regulations, recycling mandates, and corporate ESG goals are accelerating the shift to sustainable packaging solutions, with Europe moving fastest.",
+      "growth_potential": "Expected CAGR exceeding 40% from 2026 to 2030. Customer conversion demand likely to surge sharply before and after PFAS bans take effect.",
+      "risks": [
+        "Risk of large packaging manufacturers developing their own plasma technology",
+        "Coating speed and cost must be competitive against existing methods",
+        "Delays or relaxation of regulatory timelines could slow market transition"
+      ],
+      "risk_mitigation": "Strengthen patent portfolio; field validation through collaborations with Greif and Bayer; R&D risk diversification via public funding from EIC and others."
+    },
+    "related_links": [
+      {
+        "title": "IonKraft Official Website"
+      },
+      {
+        "title": "IonKraft LinkedIn Page"
+      },
+      null,
+      {
+        "title": "Planet A Fund II €200m Announcement (related to IonKraft investment)"
+      }
+    ],
+    "editor_pick_comment": "In Europe, where plastic recycling regulations are tightening, IonKraft's plasma coating offers a clear alternative to traditional multi-layer structures."
+  },
+  "metafin-2026": {
+    "tagline": "A fintech providing solar loans to households and micro-entrepreneurs in rural India",
+    "category": [
+      "Solar financing",
+      "Micro-loans",
+      "Rural energy"
+    ],
+    "headquarters": {
+      "country_ko": "India"
+    },
+    "founders": [
+      {
+        "background": "Over 20 years of experience in finance and rural credit. Has worked to promote financial inclusion in rural India.",
+        "notable_achievement": "Secured early-stage investment from Vertex Ventures SE Asia & India"
+      }
+    ],
+    "team_highlights": "Among the 90 employees, many are responsible for solar installation and loan repayment management in rural areas.",
+    "product": {
+      "summary": "A platform that provides customized micro-loans to households and micro, small, and medium enterprises (MSMEs) in rural India for installing solar panels.",
+      "problem_statement": "250 million households in rural India face unstable power supply and high electricity costs, but the upfront cost of solar panels (approx. $800–$1,200) is prohibitive. Traditional banks reject loans due to lack of collateral and credit history.",
+      "solution": "Metafin uses its own assessment model to evaluate the creditworthiness of rural customers and offers unsecured solar loans. Loans are disbursed within 30 days of installation completion, and customers repay in installments over 3–5 years. Repayment is flexibly adjusted based on the customer's solar panel power generation.",
+      "key_features": [
+        "Unsecured solar micro-loans (₹15,000–₹1,50,000)",
+        "Customers without credit history can obtain loans through proprietary scoring",
+        "Flexible repayment based on power generation (premium during harvest, discount during rainy season)",
+        "One-stop service in partnership with installer networks"
+      ],
+      "tech_stack_or_innovation": "Uses a mobile app and AI credit assessment model to analyze informal income data (mobile usage, past loan history, family relationships) of rural customers.",
+      "target_customer": "Low-income households and micro-entrepreneurs (small shops, farmers, artisans) in rural India.",
+      "business_model": "Generates revenue from loan interest (18–24% per annum) and commissions from installers (5–10% of loan amount). To date, it has raised $33,303,989 and reached over 1 million customers."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A decentralized solar platform in India connecting equipment, financing, and installation for businesses and homeowners. It focuses more on corporate customers (EPC, factories) than Metafin and raised a $15M Series B in January 2026."
+        },
+        {
+          "comparison": "A startup providing residential and commercial solar financing. It focuses more on urban and suburban areas than Metafin and has raised a total of $81.5M."
+        },
+        {
+          "comparison": "Offers financing for various green assets including EVs, SMEs, and solar. Has a broader product range than Metafin and a larger workforce (448 employees)."
+        }
+      ],
+      "key_differentiator": "Metafin operates with unsecured solar loans specialized for rural areas and a proprietary credit assessment model for customers without credit history. Competitors focus on urban/commercial customers or diversified green lending.",
+      "moat": "The installer network built across 2,000 villages in 15 Indian states and rural customer data accumulated over 5 years (over 1 million loan histories) enhance the accuracy of the credit assessment model.",
+      "competitive_position_summary": "A leader in the rural solar loan market in India. The recent investment from Lightrock has strengthened its capital base, enabling faster geographic expansion compared to competitors."
+    },
+    "trending_reason": {
+      "summary": "On December 22, 2026, the company secured a ₹150 crore (approx. KRW 257B) Series B round led by London-based impact investor Lightrock. This investment is highlighted as a significant milestone for expanding rural renewable energy financing in India.",
+      "catalysts": [
+        "Expansion of the Indian government's rural solar subsidy (PM-KUSUM) policy since 2022",
+        "Surge in solar demand due to rising rural electricity costs in India after the Russia-Ukraine war",
+        "Impact investors like Lightrock focusing on rural energy access"
+      ],
+      "growth_metrics": "104.5% increase in employees (to 90) compared to 2025, 13.9% monthly growth rate. Raised $10M in debt from Zable in March 2026."
+    },
+    "funding": {
+      "total_raised_note": "USD 33,303,989 (est.). Based on YourStory article, the Series B of ₹150 crore converts to approximately $16.2M USD.",
+      "valuation_estimate": "$80M (est.)",
+      "latest_round": {
+        "note": "Based on YourStory article dated 2026-12-22, led by Lightrock. Names of other investors not yet disclosed."
+      },
+      "funding_history": [
+        {
+          "note": "Participants: AU Small Finance Bank, Northern Arc Capital, PrimeVP, Varanium Capital, Vertex Ventures"
+        },
+        {
+          "note": "Raised from Zable"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM for the rural solar market in India is approx. $50B (est.) as of 2026. SAM is low-income households needing unsecured loans (approx. $5B). SOM is 1 million households in 2,000 target villages (approx. $200M).",
+      "market_trend": "The Indian government expanded the Pradhan Mantri Kisan Urja Suraksha rural solar subsidy to ₹50 billion by 2026. Rural solar installations increased by 60% in 2026 compared to 2025 due to rising electricity costs.",
+      "growth_potential": "Only 10% of 250 million rural Indian households have adopted solar. Metafin has secured 1 million customers across 15 states, achieving a 5% market share, and plans to expand to 5 million customers by 2027.",
+      "risks": [
+        "Unstable power grids in rural areas and risk of solar panel theft",
+        "High default rates on micro-loans (est. 8–12%)",
+        "Possible tightening of micro-loan regulations by the Reserve Bank of India (RBI)"
+      ],
+      "risk_mitigation": "Metafin attaches GPS trackers to solar panels, links loan repayment to power generation to reduce defaults, and partners with insurers to compensate for theft."
+    },
+    "related_links": [
+      {
+        "title": "Metafin Official Site"
+      }
+    ],
+    "editor_pick_comment": "Rural solar lending is a market poised to explode in line with Indian government policy, but managing default rates and scaling up remain challenges. Lightrock's choice is drawing attention for a reason."
+  },
+  "jjcompanies-2026": {
+    "tagline": "A company achieving maritime decarbonization through alternative fuel control systems for ships.",
+    "category": [
+      "Maritime Decarbonization",
+      "Ship Automation",
+      "Alternative Fuel Control"
+    ],
+    "headquarters": {
+      "country_ko": "South Korea"
+    },
+    "founders": [
+      {
+        "background": "Bachelor's in Navigation from Korea Maritime and Ocean University (formerly Mokpo Maritime University), Master's in Maritime Automation from Korea Maritime and Ocean University. Served as a navigation officer at Hanjin Shipping (4 years), and worked as a project engineer and sales manager at Kongsberg Maritime for 10 years.",
+        "notable_achievement": "Learned ship control systems overall at Kongsberg Maritime, a Norwegian state-owned maritime plant company, and founded the company in 2019."
+      }
+    ],
+    "team_highlights": "Founder and CEO Joung-Ho Jeon, a former navigation officer, has over 20 years of maritime engineering experience. The team size is estimated at approximately 8 to 20 employees, with offices in Busan (headquarters), Seoul, Seattle, and Singapore.",
+    "product": {
+      "summary": "J-IAS is an automation solution that integrates control and monitoring of Fuel Gas Supply Systems (FGSS) for ships using alternative fuels such as LNG, ammonia, methanol, and hydrogen. It features a DCS (Distributed Control System)-based architecture supporting over 1,000 I/O points, and includes explosion-proof (Ex) zone remote I/O, real-time status monitoring, operation simulation, AI-based predictive maintenance, and cybersecurity (Secure-Boot, TLS) functions.",
+      "problem_statement": "As the International Maritime Organization (IMO) strengthens carbon regulations, demand is surging for ships using alternative fuels like LNG, ammonia, methanol, and hydrogen. However, because each alternative fuel requires different cryogenic and high-pressure conditions, existing fuel supply control systems struggle to provide safe and efficient supply. Only a few companies can develop integrated control systems that pass global classification society certifications (IMO, KR, DNV, ABS).",
+      "solution": "J-IAS controls multiple alternative fuels (LNG, ammonia, methanol, hydrogen) on a single integrated platform. It encompasses DCS-based distributed control, optimization for cryogenic and high-pressure environments, compliance with IMO and various classification society certifications, and AI-based predictive maintenance and cybersecurity utilizing cloud and satellite communication.",
+      "key_features": [
+        "DCS-based integrated control: 1,000+ I/O, explosion-proof remote I/O for integrated control of safe and hazardous (Ex) zones.",
+        "Multi-fuel support: Integrated control of FGSS for alternative fuels including LNG (-162°C), ammonia, methanol, and hydrogen.",
+        "Real-time monitoring & simulation: 24-hour fuel supply status monitoring and pre-verification and optimization of operating conditions.",
+        "AI predictive maintenance: Equipment health status prediction and management functions.",
+        "Cybersecurity: Secure-Boot, TLS encryption, firewall application.",
+        "International regulatory compliance: IMO convention compliance, minimized carbon emissions, KR, DNV, ABS, IACS E27 certifications."
+      ],
+      "tech_stack_or_innovation": "Combines a DCS-based integrated architecture with AI-based predictive maintenance and cloud/satellite communication bypass security technology. The technical core is implementing control logic on a single platform that responds to the properties of various fuels, from cryogenic (-162°C) LNG to ammonia, methanol, and hydrogen.",
+      "target_customer": "Global shipbuilders (South Korea, China, Singapore), shipowners (shipping companies), ship management and maintenance (MRO) companies, and smart port operators.",
+      "business_model": "Sales and delivery of J-IAS integrated control system hardware and software packages, MRO services, AI-based underwater inspection (SMART PORT) services, and future expansion into Bio-LNG production and bunkering infrastructure."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Kongsberg Maritime (Norway)",
+          "comparison": "The world's largest ship automation company. Former CEO Joung-Ho Jeon's previous employer, dominating the conventional ship control market. J-IAS differentiates with alternative fuel-specific control."
+        },
+        {
+          "name": "Wärtsilä (Finland)",
+          "comparison": "Provides comprehensive ship engine, propulsion, and automation solutions. Also handles alternative fuel FGSS but is strong in bundling with its own engines. JJ&Companies focuses on fuel-neutral control systems."
+        },
+        {
+          "name": "Høglund Marine Solutions (Norway)",
+          "comparison": "Specialist in LNG and ammonia FGSS integrated control. Possesses high technological prowess based on Nordic engineering but is estimated to have over 50% cost disadvantage compared to JJ&Companies."
+        }
+      ],
+      "key_differentiator": "The only South Korean company that supplies end-to-end (design → delivery → maintenance) multi-alternative fuel FGSS integrated control systems (LNG, ammonia, methanol, hydrogen), and has secured all major global classification society certifications including KR, DNV, ABS, and IACS E27. Reportedly has over 50% price competitiveness compared to Nordic competitors.",
+      "moat": "Ship FGSS integrated control involves high technical entry barriers as obtaining classification society certifications takes several years. J-IAS has delivery track record for 27 vessels of South Korean, Greek, and Singaporean nationality and holds multiple international classification society certifications. Additionally, CEO Jeon's experience at Kongsberg Maritime provides technical credibility and network advantages.",
+      "competitive_position_summary": "The global FGSS control market is dominated by Nordic giants like Kongsberg and Wärtsilä, but in the early stages of alternative fuel transition, JJ&Companies is carving a niche with price competitiveness and on-the-ground flexibility. Delivery contracts for 27 ships represent the fastest pace among new domestic and international entrants."
+    },
+    "trending_reason": {
+      "summary": "Amid a surge in orders for LNG, ammonia, methanol, and hydrogen-powered ships driven by the IMO 2030 and 2050 carbon neutrality roadmap, JJ&Companies attracted KRW 4.7B in Series A funding in December 2026 and accelerated its entry into the U.S. market. CEO Joung-Ho Jeon's background as a navigation officer and former Kongsberg Maritime employee, along with delivery track record for 27 ships, drew investor attention.",
+      "catalysts": [
+        "Announced KRW 4.7B (approx. $3.5M) Series A investment on December 16, 2026.",
+        "Secured J-IAS supply contracts for 27 ships (South Korean, Greek, and Singaporean shipowners).",
+        "Accelerating entry into the U.S. shipbuilding and maritime market, centered on the local subsidiary in Seattle.",
+        "Announced plans for business expansion into the Bio-LNG production and bunkering value chain.",
+        "Selected as a finalist for SWC 2026 (Startup World Cup)."
+      ],
+      "growth_metrics": "Recorded annual revenue of KRW 3.7B in 2025 (per Chosun Ilbo report). As of 2026, signed J-IAS supply contracts for 27 ships. Following an early Series A of KRW 3B in June 2026, an additional KRW 4.7B close in December brought total cumulative Series A to KRW 7.7B+ (est.).",
+      "media_mentions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "source": "The Chosun Daily",
+          "title": "Idea from former navigation officer that amazed the industry: giant LNG ships running on food waste"
+        },
+        {
+          "title": "JJ&Companies attracts KRW 3B Series A investment"
+        },
+        {
+          "title": "Ship alternative fuel control solution JJ&Companies attracts KRW 4.7B Series A"
+        },
+        {
+          "source": "Newstap",
+          "title": "Targeting the U.S. with ship alternative fuel control technology… JJ&Companies attracts KRW 4.7B investment"
+        },
+        {
+          "source": "Herald Economy",
+          "title": "JJ&Companies showcases maritime plant integrated control technology at 'NestRise Seoul 2026'"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "Approx. KRW 7.7B",
+      "total_raised_note": "Sum of two Series A rounds (KRW 3B in June, KRW 4.7B in December). CB Insights estimates $7.23M (approx. KRW 10B) including government grants (TIPS, etc.), but this is unconfirmed. The Chosun Daily reported 'cumulative funds up to KRW 7B through Series A'.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Announced December 16, 2026 per Business Wire. Exchange rate approx. 1,343 KRW/$. / Approx. $3.5M"
+      },
+      "funding_history": [
+        {
+          "stage": "Series A (Early)",
+          "note": "Per WowTale and Platum reports. Investors undisclosed. / Approx. $1.95M",
+          "lead_investor": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global ship FGSS market is expected to grow at a CAGR of 15-20% until 2030 due to IMO carbon regulations. TAM is the overall ship automation and control market (approx. $5B+), SAM is the alternative fuel FGSS control system market (approx. $1B+), and SOM can be estimated based on JJ&Companies' current delivery track record for 27 ships and marketing base in South Korea, the U.S., and Southeast Asia for a mid-term target (100 ships annually).",
+      "market_trend": "The IMO aims for a 40% reduction in carbon intensity from international shipping by 2030 compared to 2008, and net-zero by 2050. Consequently, orders for LNG, ammonia, methanol, and hydrogen-powered ships are surging, with cumulative global orders for LNG-powered ships surpassing 1,000 units as of 2024. LNG is expected to be the primary transition fuel for ships until 2040.",
+      "growth_potential": "South Korea is the world's No. 1 shipbuilding powerhouse, with a close collaboration ecosystem among HD Hyundai Heavy Industries, Samsung Heavy Industries, Hanwha Ocean, etc. Leveraging delivery track record to South Korean shipyards, JJ&Companies is expanding into the U.S., Singapore, and China. Vertical expansion into Bio-LNG production infrastructure could serve as an additional growth driver.",
+      "risks": [
+        "Intensifying competition from global giants like Kongsberg Maritime and Wärtsilä with strong capital and references.",
+        "Obtaining classification society certifications for ship FGSS control systems takes a long time, limiting entry into new markets.",
+        "Ammonia and hydrogen-powered ships are in early commercialization stages; market demand may materialize slower than expected.",
+        "Order volatility due to the cyclical nature of the shipbuilding industry (boom-bust cycles)."
+      ],
+      "risk_mitigation": "Emphasizes over 50% price competitiveness and on-the-ground flexibility compared to competitors. The fuel diversification roadmap from LNG to ammonia, methanol, and hydrogen reduces reliance on a single fuel, and expansion into Bio-LNG is pursuing vertical integration. Through the Seattle subsidiary, it also plans to access U.S. government shipbuilding demand (e.g., Navy, Coast Guard)."
+    },
+    "related_links": [
+      {
+        "title": "JJ&Companies Official Website"
+      },
+      {
+        "title": "J-IAS Product Page"
+      },
+      {
+        "title": "Business Wire Press Release (English)"
+      },
+      {
+        "title": "Chosun Ilbo Founder Interview"
+      },
+      {
+        "title": "Platum - June Series A Report"
+      },
+      {
+        "title": "Platum - December Series A Report"
+      },
+      {
+        "title": "Bioenergy Insight - Bio-LNG Business Expansion"
+      }
+    ],
+    "editor_pick_comment": "The sector that most directly benefits from IMO carbon regulations is not engines but fuel supply control systems. JJ&Companies is noteworthy in the process of global shipbuilder supply chain restructuring as it is the only South Korean company to control multiple alternative fuels on a single platform."
+  },
+  "pluto-payments-2026": {
+    "tagline": "Fintech that converts recurring credit card payments into bank transfers in Thailand",
+    "category": [
+      "Payments",
+      "Subscription Management"
+    ],
+    "headquarters": {
+      "country_ko": "Thailand"
+    },
+    "founders": [
+      {
+        "background": "Previously gained experience at fintech companies in the MENA region, expanding business between UAE and Thailand.",
+        "notable_achievement": "Founder of Pluto, which was acquired by Tamara, but this entity (Pluto Payments Thailand) is a separate legal entity."
+      },
+      {
+        "background": "As a tech lead, designed the architecture of a payment and expense management platform."
+      }
+    ],
+    "team_highlights": "Headquarters is in Bangkok, with approximately 60 total employees.",
+    "product": {
+      "summary": "Pluto Payments is a payment platform where individuals and SMEs pay recurring bills (utilities, telecom, rent, etc.) with credit cards, and merchants receive funds via bank transfer.",
+      "problem_statement": "Thai consumers and small businesses can only pay recurring bills with cash or bank transfers, with limited credit card options. Merchants face high credit card fees and settlement delays.",
+      "solution": "Customers pay with a credit card, and Pluto makes a bank transfer to the merchant, enabling shops without credit card infrastructure to accept card payments.",
+      "key_features": [
+        "Credit card-based recurring payments (auto-debit)",
+        "Instant merchant settlement to bank account",
+        "Expense control and reporting via an admin portal",
+        "Integration with ERPs (Oracle NetSuite, Zoho, Xero, etc.)"
+      ],
+      "tech_stack_or_innovation": "Built a proprietary gateway connecting credit card networks with Thailand's bank transfer system.",
+      "target_customer": "Individuals and SMEs in Thailand paying recurring bills, and small merchants wanting to accept card payments.",
+      "business_model": "Per-transaction fee (approx. 2–4%) per merchant plus a subscription-based monthly flat fee."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Beam is an online and offline payment platform focused on SoftPOS, not specifically on recurring bills."
+        }
+      ],
+      "key_differentiator": "Offers an exclusive card-to-bank layer in a market (Thailand) less accustomed to card payments, specializing in recurring bill payments over existing BEAM.",
+      "moat": "Exclusive partnerships with Thai banks and local regulatory experience create entry barriers.",
+      "competitive_position_summary": "Holds a first-mover position in a niche market with no significant competition yet."
+    },
+    "trending_reason": {
+      "summary": "Featured in the September 2026 WOWS Global report as a fintech expanding Thailand's digital payment infrastructure, and later announced a partnership with MyPinpad on December 9 to introduce Android SoftPOS to Thai businesses.",
+      "catalysts": [
+        "WOWS Global Investment Report (2026-09)",
+        "MyPinpad Android SoftPOS Partnership (2026-12-09)"
+      ],
+      "growth_metrics": "Employee count increased 1.7% year-over-year to 60 (est.), with estimated annual revenue of $2M."
+    },
+    "funding": {
+      "total_raised_note": "This amount is the cumulative raised by UAE-based Pluto Financial Services Inc. (now acquired by Tamara) and may differ from the Thai entity (Pluto Payments) funding. The Thai entity is estimated to have raised separately under $3M.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Large debt facility with Apollo Global Management and others, funding the UAE parent company, not the Thai entity."
+      },
+      "funding_history": [
+        {
+          "note": "2026-01, participated by Apollo and others"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Thailand's recurring bills market (utilities, telecom, rent, etc.) is estimated at $50B annually, with online payment share below 30% as of 2026.",
+      "market_trend": "Driven by the Thai government's PromptPay and digital payment promotion policies, along with surging contactless payment demand post-COVID.",
+      "growth_potential": "Offering credit card payment options in Thailand, where card penetration is low, can create new payment demand.",
+      "risks": [
+        "Regulatory risk: Potential tightening of electronic payment service license requirements by the Bank of Thailand (BOT).",
+        "Increased competition: Entry of global players (Stripe, PayPal) into Thailand could weaken competitiveness.",
+        "Credit risk: In a prepayment-to-transfer model, defaults may occur if customers have poor credit."
+      ],
+      "risk_mitigation": "Differentiates by specializing in recurring bills and secures regulatory entry barriers through exclusive local bank partnerships."
+    },
+    "editor_pick_comment": "It is intriguing that a seemingly simple feature—'paying bills with a card'—can disrupt Thailand's bank-transfer-centric market. The key is how quickly Pluto can fill this niche."
+  },
+  "ipid-2026": {
+    "tagline": "A fintech that verifies recipient accounts and identities in real time for international remittances.",
+    "category": [
+      "Payment Infrastructure",
+      "Identity Verification",
+      "Remittance Security"
+    ],
+    "headquarters": {
+      "country_ko": "Singapore"
+    },
+    "founders": [
+      {
+        "role": "CEO and Co-founder"
+      },
+      {
+        "role": "CCO and Co-founder"
+      },
+      {
+        "role": "Co-founder"
+      },
+      {
+        "role": "Co-founder"
+      }
+    ],
+    "team_highlights": "The core management team consists of four co-founders, CTO Ivan Chong, and directors for the Americas, Asia-Pacific, Europe, and the Middle East.",
+    "product": {
+      "summary": "iPiD is a global payment identity platform that enables banks and fintech companies to verify a recipient's account and name in real time before a transfer, via a single API.",
+      "problem_statement": "Without verifying recipient information in international transfers, fraud, misdirected payments, and regulatory violations occur. Verification systems vary by country, making them difficult to access from abroad.",
+      "solution": "iPiD provides a single API covering over 6,500 financial institutions in 50 countries and over 4 billion accounts, enabling real-time recipient verification (VoP/CoP) and fraud risk assessment.",
+      "key_features": [
+        "Real-time recipient account verification (Name Check, CoP, VoP)",
+        "Fraud risk assessment and anomaly detection",
+        "Regulatory compliance support (EU VoP, UK CoP, FATF Recommendation 16, Nacha)",
+        "Global coverage via single API (50 countries)"
+      ],
+      "tech_stack_or_innovation": "Provides real-time API responses based on a network directly connected to financial institutions and uses machine learning-based anomaly detection.",
+      "target_customer": "Banks, payment service providers (PSPs), fintech platforms, and enterprises.",
+      "business_model": "Usage-based subscription pricing (monthly flat fee or per-transaction charge)."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Thunes focuses on international remittance routing and payment infrastructure, whereas iPiD specializes in pre-transfer recipient verification."
+        },
+        {
+          "comparison": "Rapyd supports various payment methods and issuance, but does not offer a single API specialized for recipient identity verification like iPiD."
+        },
+        {
+          "comparison": "FOMO Pay is strong in digital payments in Asia, but iPiD provides a global recipient verification network."
+        }
+      ],
+      "key_differentiator": "A single API covering 50 countries and over 6,500 financial institutions globally, enabling access to approximately 90% of the world's banked population.",
+      "moat": "Network effect from direct connections with financial institutions: as more clients join, coverage and data accumulate, increasing accuracy.",
+      "competitive_position_summary": "iPiD holds a unique position as a global infrastructure specialized in recipient verification, addressing tighter regulations and rising remittance fraud."
+    },
+    "trending_reason": {
+      "summary": "In September 2026, iPiD raised a $16M Series A investment and is expanding its U.S. recipient verification coverage, accelerating global expansion.",
+      "catalysts": [
+        "Expanded mandatory recipient verification regulations (VoP/CoP) in the EU and UK",
+        "Rising demand for real-time verification driven by increased international remittance fraud",
+        "Participation of strategic investors such as Citi and HSBC in the Series A round"
+      ],
+      "growth_metrics": "77 employees (16.7% year-over-year increase), annual revenue $1.3M, monthly growth of 2.7%"
+    },
+    "funding": {
+      "total_raised_note": "Total: Seed $3.3M, Series A (2024) $5.3M, Series A (2026) $16M",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "As of September 1, 2026, Series A round"
+      },
+      "funding_history": [
+        null,
+        {
+          "note": "Estimated to be an early Series A round or bridge round"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global payment fraud prevention market (estimated at approx. $40B in 2026). SAM: Recipient verification and identity verification market (approx. $5B). SOM: Targeting approx. $500M within the 50 countries' financial institutions currently covered by iPiD.",
+      "market_trend": "As regulators worldwide make recipient verification mandatory, demand for real-time verification solutions is surging.",
+      "growth_potential": "With expansion into new markets (Middle East, Asia) and extended U.S. coverage, potential for over 50% annual growth in the next three years.",
+      "risks": [
+        "Costs to respond to regulatory changes in each country",
+        "Possibility of large fintechs (e.g., Wise, Stripe) developing their own verification features",
+        "Dependence on partnerships to maintain and expand connections with financial institutions"
+      ],
+      "risk_mitigation": "Flexible API design to adapt to regulatory changes, continuous country coverage expansion, and securing banking trust through strategic investors (Citi, HSBC)."
+    },
+    "related_links": [
+      {
+        "title": "iPiD Official Website"
+      },
+      {
+        "title": "iPiD LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "Amid rising remittance fraud, iPiD's focus on building competitive strength through data network effects beyond regulatory compliance is noteworthy."
+  },
+  "wealthq-2026": {
+    "tagline": "A personal finance platform answering Indian consumers' financial questions.",
+    "category": [
+      "Personal Finance",
+      "Financial Advisory Platform"
+    ],
+    "headquarters": {
+      "country_ko": "India"
+    },
+    "product": {
+      "summary": "A personal finance platform that lets users comfortably ask questions they've always wanted to ask about their money. Not yet launched; as of December 2026, it is in 'Coming soon' status.",
+      "problem_statement": "Indian consumers often postpone questions about their money because they don't know whom to ask, or hesitate because they're not sure if it's a smart question.",
+      "solution": "Builds a platform where users can ask financial questions and receive reliable answers. Specific features haven't been disclosed, but it's expected to leverage AI-based answers or an expert network.",
+      "tech_stack_or_innovation": "Specific tech stack has not been disclosed yet.",
+      "target_customer": "General Indian consumers with limited financial knowledge or who find it hard to ask experts, especially Millennials and Gen Z.",
+      "business_model": "Business model not yet disclosed, but likely premium subscription or transaction fee model."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "CheQ specializes in credit card payments and credit score management, while WealthQ focuses on answering general financial questions."
+        },
+        {
+          "comparison": "Trackk is a stock investment and trading platform, differentiating from WealthQ's question-centric approach."
+        },
+        {
+          "comparison": "Crowwd provides personalized investment recommendations based on behavioral patterns, while WealthQ delivers financial knowledge in a Q&A format."
+        }
+      ],
+      "key_differentiator": "Clear user value proposition: directly ask financial questions and get answers. Niche positioning with few similar services in the market yet.",
+      "moat": "Early stage; no clear moat yet. User data and community-driven answer database could become competitive advantages in the future.",
+      "competitive_position_summary": "Early market entry stage; started later than competitors but has potential to target a niche with specialized positioning."
+    },
+    "trending_reason": {
+      "summary": "Gained attention by raising a seed round of ₹22 Cr led by Chiratae Ventures in December 2026. Riding the growing demand for financial education and question-based services in the Indian fintech market.",
+      "catalysts": [
+        "Seed funding secured",
+        "Growing awareness of the lack of personal finance knowledge in India",
+        "Interest from top VCs despite early stage"
+      ],
+      "growth_metrics": "Product not yet launched, so no user or revenue metrics disclosed."
+    },
+    "funding": {
+      "total_raised_note": "Seed round single amount / Cr",
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The Indian personal finance services market is estimated at several billion dollars, but the TAM for a question-based financial platform is narrower.",
+      "market_trend": "Use of digital investment and personal finance management apps is surging in India, with particularly high demand for financial education among younger generations.",
+      "growth_potential": "As more consumers seek to reduce financial stress, there is significant potential demand for accessible Q&A services.",
+      "risks": [
+        "Pre-launch; cannot validate real user response yet",
+        "Late market entry compared to competitors",
+        "Need differentiation from existing platforms with similar functions (e.g., online communities, chatbots)"
+      ],
+      "risk_mitigation": "Seed funding secures development capital. Room for iterative product improvement based on early user feedback."
+    },
+    "editor_pick_comment": "Although still pre-launch, it secured a prominent VC at seed stage due to its clear positioning of 'answering financial questions.' Execution and user acquisition are the first hurdles."
+  },
+  "probabl-2026": {
+    "tagline": "A platform for building reliable AI models with enterprise tabular data",
+    "category": [
+      "AI Infrastructure",
+      "Data Science",
+      "Developer Tools"
+    ],
+    "headquarters": {
+      "country_ko": "France"
+    },
+    "founders": [
+      {
+        "background": "Co-creator of scikit-learn, research director at Inria, authority in machine learning and statistical learning",
+        "notable_achievement": "Created the scikit-learn library and maintains its community"
+      },
+      {
+        "background": "Experience in enterprise software leadership, former head of technology transfer at Inria",
+        "notable_achievement": "Founded Probabl and raised a seed round"
+      }
+    ],
+    "team_highlights": "Founded by the creators and core maintainers of scikit-learn, the company applies rigorous academic methodology to enterprise AI. The 60-person team is distributed across France, Germany, the US, and more.",
+    "product": {
+      "summary": "Skore is a statistical harness for data science agents, a platform for building, validating, and tracking models based on scikit-learn methodology.",
+      "problem_statement": "AI agents can write code quickly, but model reliability and validation remain bottlenecks. Enterprises need explainable, auditable, and safe models.",
+      "solution": "Skore combines coding speed with statistical methodology to detect data leakage and silent errors, apply appropriate metrics, and incorporate human judgment.",
+      "key_features": [
+        "Data leakage detection and silent error prevention",
+        "Automatic selection of optimal metrics per use case",
+        "Google Cloud Marketplace and BigQuery integration",
+        "Integration with IBM Bob and Gemini Agent Platform",
+        "scikit-learn performance optimization in collaboration with Intel"
+      ],
+      "tech_stack_or_innovation": "Based on scikit-learn ecosystem, Python, open-source benchmarks and performance analysis",
+      "target_customer": "Enterprise data scientists, ML engineers, organizations adopting AI agents",
+      "business_model": "SaaS subscription (Skore Team), Google Cloud Marketplace and direct sales"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "H2O is strong in AutoML and model operations; Probabl focuses on validation based on scikit-learn methodology"
+        },
+        {
+          "comparison": "DataRobot focuses on full automation; Probabl combines agent workflows with statistical rigor"
+        }
+      ],
+      "key_differentiator": "A commercial product built directly by the creators of scikit-learn, based on trust from the open-source community and academia",
+      "moat": "Dominance in scikit-learn ecosystem, close collaboration with Inria, open-source benchmarks and community contributions",
+      "competitive_position_summary": "Though early-stage, it has secured a differentiated position in the enterprise tabular AI market thanks to a strong academic and open-source foundation."
+    },
+    "trending_reason": {
+      "summary": "In November 2025, it attracted attention by announcing a $15.2M seed round alongside partnerships with IBM, Intel, and Google Cloud.",
+      "catalysts": [
+        "scikit-learn creator team's entry into enterprise",
+        "Growing need for validation tools in the age of AI agents",
+        "Secured distribution channels through partnerships with major cloud providers"
+      ],
+      "growth_metrics": "60 employees, 36% growth year-over-year, 16,380 LinkedIn followers"
+    },
+    "funding": {
+      "total_raised_note": "Total funding per LinkedIn: $21,295,377, including two seed rounds and pre-seed, including a corporate round from Inria",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "May be called Series A, but LinkedIn classifies it as Seed"
+      },
+      "funding_history": [
+        null,
+        {
+          "amount": "Undisclosed",
+          "lead_investor": "Undisclosed"
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "Inria investment"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global data science and machine learning platform market approx. $50B (2026 est.)",
+      "market_trend": "As enterprise AI adoption accelerates, demand for model reliability and governance grows, along with the spread of agent-based workflows.",
+      "growth_potential": "High potential to expand enterprise market share through scikit-learn community influence and open-source strategy.",
+      "risks": [
+        "Competition with native ML services from major cloud providers (AWS, GCP, Azure)",
+        "Difficulty maintaining strategic balance between open-source and commercial products",
+        "Early stage; product maturity and customer acquisition speed are key."
+      ],
+      "risk_mitigation": "Network effects from open-source community, distribution channels via major partnerships, close collaboration with academia."
+    },
+    "related_links": [
+      {
+        "title": "Official website"
+      },
+      null,
+      {
+        "title": "Intel collaboration benchmark results"
+      }
+    ],
+    "editor_pick_comment": "As it is built by the creators of scikit-learn, technical credibility is high, but the balancing act between open-source spirit and commercialization will determine its success."
+  },
+  "mawj-2026": {
+    "tagline": "A platform that automates enterprise customer service centers with Arabic AI agents",
+    "category": [
+      "Conversational AI",
+      "Customer Experience Automation",
+      "Arabic AI"
+    ],
+    "headquarters": {
+      "country_ko": "Saudi Arabia"
+    },
+    "founders": [
+      {
+        "background": "Computer science major, previously AI Project Lead at Saudi telecom STC"
+      },
+      {
+        "background": "Software engineering background, co-founded a voice technology startup"
+      }
+    ],
+    "team_highlights": "Engineering staff accounts for 45% of all employees, distributed across Saudi Arabia and Egypt.",
+    "product": {
+      "summary": "Mawj is an AI agent system specialized in Arabic, including the Saudi dialect, that automatically handles over 70% of enterprise customer inquiry calls without human intervention.",
+      "problem_statement": "Companies in the Middle East lack AI customer service systems that accurately understand Arabic and the Saudi dialect, leading to high customer center operating costs and long wait times.",
+      "solution": "Provides voice AI agents that understand even the Saudi dialect, enabling companies to fully automate phone customer responses.",
+      "key_features": [
+        "Arabic speech recognition including Saudi dialect",
+        "WhatsApp Business integration",
+        "24/7 unattended customer service",
+        "Customizable AI agent setup per company"
+      ],
+      "tech_stack_or_innovation": "Voice AI, Natural Language Processing (NLP), WhatsApp Business API, CRM integrations such as Odoo, Bitrix24, etc.",
+      "target_customer": "Over 100 large enterprises and government institutions in the Middle East",
+      "business_model": "SaaS based on monthly subscription fee, per-call additional charge (variable)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Multilingual support is a strength, but Mawj has the advantage in Arabic dialect optimization"
+        },
+        {
+          "comparison": "Strong in Asian markets, but Mawj leads in Saudi localization level"
+        },
+        {
+          "comparison": "Saudi-based chatbot startup, text-focused rather than voice"
+        }
+      ],
+      "key_differentiator": "Voice AI specialized in Saudi dialect with accuracy in automatically handling over 70% of customer calls",
+      "moat": "Continuous enhancement of dialect models with data validated by over 100 enterprise references and more than 2 million customers",
+      "competitive_position_summary": "The most widely adopted Arabic AI customer service platform in Saudi Arabia, securing a leading local position."
+    },
+    "trending_reason": {
+      "summary": "In November 2026, attracted Series A funding and simultaneously announced achievement of over 100 enterprise customers and 2 million users, drawing attention in the Middle East AI customer service market.",
+      "catalysts": [
+        "Acceleration of digital transformation under Saudi Vision 2030",
+        "Expansion of AI adoption by Middle Eastern companies",
+        "Blue ocean in Arabic voice AI market"
+      ],
+      "growth_metrics": "Employee count growing 25% monthly, over 100 enterprise customers, 2 million customers served (as of November 2026)"
+    },
+    "funding": {
+      "total_raised_note": "Seed (January 2025) and Series A (November 2026) combined, exact amount not disclosed",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "Following the seed round, the same investors made follow-on investment"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The Saudi AI customer center market is estimated at approx. $500M in 2026, and expanding to the entire Middle East, over $2B",
+      "market_trend": "Along with the Saudi government's digital transformation policy, companies' adoption of AI customer service is surging",
+      "growth_potential": "The penetration rate among large enterprises in Saudi Arabia is still low, leaving significant room for reference-based expansion",
+      "risks": [
+        "Limitations in handling Arabic dialects other than Saudi (Egyptian, Levantine, etc.)",
+        "Potential intensifying competition with local large telecom companies and global AI companies"
+      ],
+      "risk_mitigation": "Data partnerships and R&D investments for learning other dialects, leveraging lock-in effect with local customers"
+    },
+    "related_links": [
+      {
+        "title": "Mawj Official Website"
+      }
+    ],
+    "editor_pick_comment": "The key is that they have built a data moat with Saudi dialect AI that global big tech cannot easily replicate."
+  },
+  "supersonik-2026": {
+    "tagline": "A platform where AI agents directly demonstrate and explain software sales and onboarding",
+    "category": [
+      null,
+      "AI Agent",
+      "Sales Automation"
+    ],
+    "headquarters": {
+      "country_ko": "Spain"
+    },
+    "founders": [
+      {
+        "role": "Co-founder & CEO",
+        "background": "Unknown"
+      },
+      {
+        "role": "Co-founder & CTO",
+        "background": "Unknown"
+      }
+    ],
+    "team_highlights": "44 employees, 300% growth year-over-year, distributed across 7 countries, rapid expansion since founding in 2025",
+    "product": {
+      "summary": "A platform where AI agents manipulate real software in real time to automate pre-sales demos, new customer onboarding, and internal tool training",
+      "problem_statement": "Traditional sales demos require significant manpower and time, making it difficult to deliver personalized experiences to every prospect. Additionally, software training relies on recorded videos, lacking hands-on experience.",
+      "solution": "Supersonik's AI agent automatically generates and executes personalized demos by navigating the actual product screen, and responds to user questions in real time. It works across multiple languages and scales.",
+      "key_features": [
+        "Agent that directly manipulates the actual application UI",
+        "Real-time Q&A and personalization",
+        "Automated pre-sales demos and lead qualification",
+        "Automated new customer onboarding",
+        "Hands-on walkthroughs for enterprise internal tool training"
+      ],
+      "tech_stack_or_innovation": "AI technology that enables the agent to understand and manipulate actual software screens",
+      "target_customer": "Sales teams, customer success teams, and internal training personnel at B2B software companies",
+      "business_model": "Subscription-based (likely agent usage or session-based billing)"
+    },
+    "competitive_landscape": {
+      "key_differentiator": "Unlike explanations or recorded videos, the AI agent directly manipulates the actual product to deliver live demos",
+      "moat": "Specialized AI model for analyzing and manipulating real software screens, early market entry, and backing from a16z",
+      "competitive_position_summary": "Very early stage but rapidly capturing market share based on investment from a16z and major reference accounts like HubSpot"
+    },
+    "trending_reason": {
+      "summary": "Raised $4.9M seed round led by a16z in October 2025, 7x increase in HubSpot's own AI feature adoption rate, 300% employee growth",
+      "catalysts": [
+        "a16z investment and brand power",
+        "Growing demand for sales automation via AI agents",
+        "Proven customer results at HubSpot Unbound conference"
+      ],
+      "growth_metrics": "44 employees (+300% YoY), 7x increase in AI feature adoption among HubSpot customers"
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "BackFuture participated"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Not estimable",
+      "market_trend": "Surge in AI agent adoption for enterprise software sales and onboarding process automation",
+      "growth_potential": "High demand for B2B sales efficiency and potential follow-on investment from a16z, rapid growth expected",
+      "risks": [
+        "Barriers to entering large enterprise sales cycles",
+        "Intensifying competition from existing demo and training tools",
+        "Accuracy and security concerns with agents"
+      ],
+      "risk_mitigation": "HubSpot reference builds credibility; continuous model improvement; enhanced security and compliance features"
+    },
+    "related_links": [
+      {
+        "title": "Supersonik official website"
+      },
+      {
+        "title": "Supersonik LinkedIn page"
+      }
+    ],
+    "editor_pick_comment": "The platform captures the inflection point where AI agents 'directly manipulate' rather than 'explain', but success will hinge on securing a foothold in enterprise sales cycles."
+  },
+  "shigan-intelligent-2026": {
+    "tagline": "A console that connects children's movements to learning and play through 3D motion-sensing AI",
+    "category": [
+      "Educational game console",
+      "3D motion capture"
+    ],
+    "headquarters": {
+      "country_ko": "China"
+    },
+    "product": {
+      "summary": "An all-in-one console that recognizes children's body movements in the room via AI and translates them into learning games and fitness activities.",
+      "problem_statement": "Children are becoming less physically active and spending more time on screens, while traditional educational content fails to actively incorporate movement.",
+      "solution": "Using a 3D motion capture camera and AI engine, it recognizes children's movements in real time and offers quiz, exercise, and puzzle games that require full-body participation, simultaneously fulfilling learning and physical activity needs.",
+      "key_features": [
+        "High-speed 3D sensor-based motion tracking (latency < 50ms)",
+        "AI motion recognition for personalized feedback",
+        "Integration of educational content (language, math, science) with fitness games",
+        "Parent monitoring app to manage usage time and activity levels"
+      ],
+      "tech_stack_or_innovation": "An edge device with real-time 3D motion recognition AI that accurately tracks full-body movements without any wearable device.",
+      "target_customer": "Chinese middle-class families with children aged 5–12 who care about both learning and physical development.",
+      "business_model": "One-time hardware console sales + premium educational game subscription (monthly fee)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Nex targets a broader age range and focuses on party games, whereas Shigan is centered on learning for ages 5–12, with content directly tied to education."
+        },
+        {
+          "comparison": "PONGBOT is a hardware device specialized in table tennis training, targeting a different market from a general home learning-play console."
+        }
+      ],
+      "key_differentiator": "3D motion AI technology is combined with an educational curriculum so that the content itself has learning objectives, and a system for evaluating and rewarding movement is built in.",
+      "moat": "The founder's 3D pose estimation technology as a Tsinghua alumnus, secured educational partnerships, and optimization experience on edge devices.",
+      "competitive_position_summary": "The Chinese home edutainment console market is still in its early stage with limited competition, offering a first-mover advantage in technology-content integration."
+    },
+    "trending_reason": {
+      "summary": "On December 22, 2026, the company took its first step into the market by raising a 30M yuan (approx. KRW 5.7B) Angel round. Investors were attracted by the growing demand for edutainment in Chinese households and the founder's technical expertise.",
+      "catalysts": [
+        "Recent decline in 3D sensor component prices has improved the cost structure of home consoles",
+        "Rising interest in 'moving while learning' driven by Chinese government measures against childhood obesity and digital addiction",
+        "Credibility of a Tsinghua alumnus founder"
+      ],
+      "growth_metrics": "Currently secured an estimated 5,000 pre-orders, with first mass production scheduled for the first half of 2027."
+    },
+    "funding": {
+      "total_raised": "approx. KRW 5.7B",
+      "total_raised_note": "30M yuan, approx. KRW 5.7B based on exchange rate of 1 yuan = 190 won as of December 22, 2026",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "stage": "Angel",
+        "amount": "approx. KRW 5.7B"
+      },
+      "funding_history": [
+        {
+          "stage": "Angel",
+          "amount": "approx. KRW 5.7B",
+          "note": "Led by Chinese VC 01VC"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The Chinese home edutainment hardware market is estimated at approx. 20B yuan (approx. KRW 3.8T) as of 2026 (est.), growing at 15% annually.",
+      "market_trend": "Spending on 'smart play devices' that simultaneously address children's physical activity and learning is increasing among Chinese middle-class families.",
+      "growth_potential": "The combination of hardware margins and subscription revenue offers good unit economics, with potential for expansion into East Asian markets beyond China.",
+      "risks": [
+        "High marketing costs in a niche market",
+        "Possible entry of global competitors like Nex into China",
+        "Content licensing and educational curriculum regulatory risks"
+      ],
+      "risk_mitigation": "Initially secure distribution channels and credibility through partnerships with local Chinese educational institutions, and maintain hardware differentiation with proprietary AI technology."
+    },
+    "editor_pick_comment": "The key challenge for a hardware startup is 'continuous content supply'; success will depend on how quickly the Tsinghua alumnus founder secures educational partnerships in addition to technology."
+  },
+  "machina-games-2026": {
+    "tagline": "A mobile game studio pioneering new puzzle game genres",
+    "category": [
+      "Mobile Games",
+      "Puzzle Games"
+    ],
+    "headquarters": {
+      "country_ko": "Turkey"
+    },
+    "founders": [
+      {
+        "background": "Industry veteran who worked at Lion Studios and others before founding",
+        "notable_achievement": "Led the success of Card Shuffle Sort and Sort Dash"
+      }
+    ],
+    "team_highlights": "A small team of 8, with design making up 38% of the team, fostering a product-centric culture. Team members are located in Turkey, Germany, and France.",
+    "product": {
+      "summary": "Machina Games focuses on inventing new sub-genres of mobile puzzle games. Its first hits, 'Card Shuffle Sort' and 'Sort Dash', have grown rapidly worldwide, recording 654 monthly visitors as of December 2026.",
+      "problem_statement": "The existing mobile puzzle game market suffers from repetitive gameplay leading to user fatigue, and a lack of differentiated experiences.",
+      "solution": "Machina Games combines data-driven design with creative ideas to deliver unprecedented puzzle game experiences.",
+      "key_features": [
+        "Intuitive touch-based controls",
+        "Highly addictive gameplay loops",
+        "Data-driven user experience optimization"
+      ],
+      "tech_stack_or_innovation": "Uses modern game development tools such as Unity 3D, Python, Blender, and Adobe Photoshop. Continuously improves game balance and user experience through data analysis.",
+      "target_customer": "Global mobile game users, especially men and women in their 20s-40s who enjoy casual puzzle games.",
+      "business_model": "Generates revenue through in-app ads and item sales based on a free-to-play model."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A similar hybrid casual puzzle studio founded in 2025, backed by Arcadia Gaming Partners and acquired by Scopely."
+        },
+        {
+          "comparison": "An Istanbul-based mobile game studio that raised $6M in seed funding in July 2026, focusing on similar puzzle genres."
+        },
+        {
+          "comparison": "A puzzle game studio founded in 2024, which raised $4M in seed funding in March 2026."
+        }
+      ],
+      "key_differentiator": "Machina Games focuses on inventing 'new sub-genres,' offering original gameplay rather than replicating existing games.",
+      "moat": "Data-driven design and rapid prototyping and launch capabilities leveraging talent networks within the Turkish game ecosystem.",
+      "competitive_position_summary": "Operating as a small team in Turkey's emerging game hub, it pursues rapid innovation and is staking out niche puzzle genres that are difficult for larger studios to enter."
+    },
+    "trending_reason": {
+      "summary": "On December 4, 2026, Machina Games attracted attention by raising $5.25M in seed funding from Play Ventures, E2VC, and Arcadia Gaming Partners, driven by the rise of the Turkish game ecosystem and growing demand for new puzzle games.",
+      "catalysts": [
+        "Growing global VC interest in Turkish game studios",
+        "Continued growth of the mobile puzzle game market",
+        "Advances in AI-based game development tools expanding small teams' innovation potential"
+      ],
+      "growth_metrics": "654 monthly website visitors, 75% year-over-year employee growth"
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global mobile game market is approximately $100B in 2026, with the puzzle game segment estimated at about $10B. Machina Games is in an early stage, making specific market share estimates difficult.",
+      "market_trend": "Mobile puzzle games still show high user engagement and profitability, with the hybrid casual genre growing rapidly. AI adoption is increasing the competitiveness of small studios.",
+      "growth_potential": "Leveraging Turkey's game ecosystem strengths (talent pool, cost efficiency, global expansion experience), rapid growth is expected. If the ability to create new sub-genres is proven, there is high growth potential.",
+      "risks": [
+        "Scalability limitations due to small team size",
+        "High competition in the puzzle game market and rising user acquisition costs",
+        "Risk of business sustainability if no follow-up hit emerges"
+      ],
+      "risk_mitigation": "Minimizing risk through data-driven decisions, quick decision-making and adaptability of a small team, and support via investor networks."
+    },
+    "related_links": [
+      {
+        "title": "Machina Games Official Website"
+      },
+      {
+        "title": "LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "Amid the rise of Turkish game studios, Machina Games faces the challenge of proving its vague vision of 'new puzzle genres' with actual hits. Contrary to investor expectations, the success or failure of its next title will be the true test of the company's value."
+  },
+  "giant-2026": {
+    "tagline": "An interactive storytelling platform where children aged 4–12 use voice commands to create AI-generated animations",
+    "category": [
+      "Children's Content",
+      "AI Storytelling",
+      "Edutainment"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Former Zynga executive with experience producing global hit games including 'Words With Friends'",
+        "notable_achievement": "Launched 5+ top social games at Zynga, including 'Words With Friends'"
+      }
+    ],
+    "team_highlights": "Includes multiple creators from Disney, Pixar, and Zynga. Co-Founder & Chief Product Officer David Silverman has experience in animation and storytelling.",
+    "product": {
+      "summary": "Giant is a platform where children choose characters, backgrounds, and genres using voice commands, and AI generates an animated story in real time.",
+      "problem_statement": "Existing children's content is primarily passive viewing, lacking interactive and creative experiences that foster imagination.",
+      "solution": "Provides a safe creative environment where children can build and direct their own stories using an AI-powered voice interface.",
+      "key_features": [
+        "Select characters, backgrounds, and genres via voice commands",
+        "AI generates real-time animation",
+        "Age-specific content filtering for ages 4–12",
+        "Parental monitoring and usage time limits"
+      ],
+      "tech_stack_or_innovation": "Combines a proprietary large language model (LLM) with an animation generation engine, enabling children's voice commands to instantly drive character performance and story progression.",
+      "target_customer": "Families with children aged 4–12 (B2C)",
+      "business_model": "Monthly subscription and in-app sales of additional content"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "UK-based, screen-free voice storytelling device. Giant is app-based and differentiated by animated visualization."
+        },
+        {
+          "comparison": "MIT Media Lab spin-off, hardware using physical blocks to create stories. Giant is software-only for higher accessibility."
+        },
+        {
+          "name": "23segi Children",
+          "comparison": "Korean startup, AI-based interactive content. Giant targets the global market."
+        }
+      ],
+      "key_differentiator": "A 'zero-click' experience where animation is instantly generated with a single voice command, and a high-quality story library created by talent from Disney and Pixar.",
+      "moat": "Core talent from major game and animation studios, and accumulated AI safety and age-specific content expertise for children.",
+      "competitive_position_summary": "The fastest-growing early leader in AI storytelling for children's creative experiences, attracting strong interest from global investors."
+    },
+    "trending_reason": {
+      "summary": "Gained attention alongside the growth of the generative AI market for children after raising an $8M seed round in February 2026.",
+      "catalysts": [
+        "Rising demand for generative AI for children",
+        "Content quality differentiation through hiring creative talent from Disney and Pixar",
+        "Participation of prominent VCs including Matrix, Decasonic, and Griffin Gaming Partners"
+      ],
+      "growth_metrics": "Official website monthly visitors of 72,938, LinkedIn followers of 522 (as of December 2026)"
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global children's entertainment market: ~$100B; AI-based creative content market is growing rapidly (est.).",
+      "market_trend": "With the popularization of generative AI, demand for 'play + learning' convergent content for children is surging.",
+      "growth_potential": "Clear demand from children aged 4–12 and parents for AI-based creative experiences; subscription model enables stable revenue.",
+      "risks": [
+        "Risk of stricter regulations on children's privacy and AI safety",
+        "Possibility of similar services from big tech (Google, Meta)",
+        "Challenges in early user acquisition and retention"
+      ],
+      "risk_mitigation": "Built-in safety features such as age-specific content filtering and parental monitoring from the product design stage; differentiated by compliance with privacy regulations."
+    },
+    "related_links": [
+      {
+        "title": "Giant Official Website"
+      }
+    ],
+    "editor_pick_comment": "High-quality stories created by talent from Disney and Pixar are a key weapon, and the company is building its brand first in the children's AI creation tools market."
+  },
+  "zen-intelligence-inc-2026": {
+    "tagline": "Physical AI platform creating digital twins of construction sites",
+    "category": [
+      "Construction",
+      null,
+      "Computer Vision"
+    ],
+    "headquarters": {
+      "country_ko": "Japan"
+    },
+    "founders": [
+      {
+        "role": "CEO"
+      },
+      {
+        "role": "Co-founder & CTO"
+      },
+      {
+        "role": "Co-founder & Head of Sales"
+      },
+      {
+        "role": "Co-founder & Robotics Engineer"
+      }
+    ],
+    "team_highlights": "22 employees, 27% engineers, annual headcount growth of 15.8%",
+    "product": {
+      "summary": "zenshot is a platform that converts 360-degree camera footage into 3D space, enabling remote monitoring of construction sites. In April 2026, it launched the AI agent 'zenshot AI'.",
+      "problem_statement": "Japan's construction industry is expected to face a shortage of approximately 1.3 million skilled workers by 2035, making site management automation urgent.",
+      "solution": "Physical AI collects and analyzes site data to realize construction management and work automation.",
+      "key_features": [
+        "360-degree video-based 3D space reconstruction",
+        "AI-based construction management automation (zenshot AI)",
+        "Construction-specific VLM (Vision-Language Model) integration"
+      ],
+      "tech_stack_or_innovation": "In-house developed 3D computer vision engine, construction VLM, and world model (supported by GENIAC and NEDO)",
+      "target_customer": "Major Japanese home builders (Panasonic Homes, etc.) and mid-to-large construction companies",
+      "business_model": "SaaS-based subscription fee (est.)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Strong in video management platforms and low-latency remote crane operation. Zen Intelligence differentiates with 3D spatial models and AI agents."
+        },
+        {
+          "comparison": "Based in Korea, provides AI automation solutions. Zen Intelligence holds site data specialized for the Japanese market."
+        }
+      ],
+      "key_differentiator": "Offers AI agents based on site data through its own 3D reconstruction engine and construction-specific VLM",
+      "moat": "Data secured from over 8,000 sites, development of foundation models through GENIAC and NEDO projects",
+      "competitive_position_summary": "As the Physical AI startup with the most Japanese construction site data, it leads the market based on partnerships with major construction companies."
+    },
+    "trending_reason": {
+      "summary": "Raised $10M in Series A in September 2025, launched AI agent 'zenshot AI' in April 2026, selected for GENIAC and NEDO projects, experiencing rapid growth over the past year.",
+      "catalysts": [
+        "Growing automation demand due to worsening construction labor shortage in Japan",
+        "Japanese government's construction digital transformation support policies"
+      ],
+      "growth_metrics": "Over 8,000 sites in use, annual headcount growth of 15.8%, monthly headcount growth of 22.2%"
+    },
+    "funding": {
+      "total_raised_note": "Series A $10M + $6.7M in loans included",
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "Japan's construction market is approximately ¥60T, with low digitalization rate.",
+      "market_trend": "AI and automation demand rising due to construction labor shortage, Physical AI market expected to grow at over 20% CAGR",
+      "growth_potential": "Fast growth possible driven by government support and increased adoption by major construction companies",
+      "risks": [
+        "Dependence on major construction companies",
+        "Need for technology validation",
+        "Entry of overseas competitors into Japan"
+      ],
+      "risk_mitigation": "Pilots with multiple construction companies, participation in official government projects, development of models based on specialized data"
+    },
+    "related_links": [
+      {
+        "title": "Zen Intelligence Official Website"
+      },
+      {
+        "title": "LinkedIn Profile"
+      }
+    ],
+    "editor_pick_comment": "It is noteworthy that it is evolving from a 'Google Street View' for construction sites into an agent that automates actual work. A key candidate for digital transformation in the Japanese construction industry."
+  },
+  "felo-2026": {
+    "tagline": "A global platform that lets you search and create content without language barriers using AI",
+    "category": [
+      "AI Search",
+      "Content Creation"
+    ],
+    "headquarters": {
+      "country_ko": "Japan"
+    },
+    "product": {
+      "summary": "Felo is a platform that integrates multilingual AI search and content creation. Users can search in any language and automatically generate slides, mind maps, documents, images, web pages, and more based on search results.",
+      "problem_statement": "When searching for global information, language barriers exist, and creating content from search results takes a lot of time.",
+      "solution": "Felo uses AI to let users search in their preferred language, then summarizes and analyzes the results to automatically generate content in various formats.",
+      "key_features": [
+        "Multilingual search",
+        "Automatic generation of slides, mind maps, documents, images, and web pages",
+        null,
+        "Felo Enterprise AI Agent"
+      ],
+      "tech_stack_or_innovation": "Based on large language models (LLM), multimodal AI",
+      "target_customer": "Individual users, enterprises, and organizations",
+      "business_model": "Freemium, premium subscription, enterprise pricing"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Similar as an AI search engine, but Felo additionally offers content creation features."
+        },
+        {
+          "comparison": "An AI presentation tool, but Felo integrates from search to creation."
+        },
+        {
+          "comparison": "A document writing AI, but Felo supports multilingual search and various content formats."
+        }
+      ],
+      "key_differentiator": "Offers multilingual search and content creation in one platform, and also supports an enterprise AI agent.",
+      "moat": "3M user base, multilingual data, investment from Peak XV Partners",
+      "competitive_position_summary": "Occupies a differentiated position in the multilingual AI search and creation market, and is expanding into the enterprise market."
+    },
+    "trending_reason": {
+      "summary": "In July 2025, raised approx. $10.2M in Series A funding, surpassed 3M users, launched enterprise AI agent platform.",
+      "catalysts": [
+        "Series A funding",
+        "Rapid user growth",
+        "Enterprise product launch"
+      ],
+      "growth_metrics": "Monthly visitors 2M+, global rank 24,008 (SimilarWeb)"
+    },
+    "funding": {
+      "total_raised_note": "Includes only Series A round",
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The AI search market is estimated at approx. $10B in 2025, and Felo differentiates in the multilingual segment.",
+      "market_trend": "With the popularization of generative AI and the expansion of global business, demand for multilingual AI tools is increasing.",
+      "growth_potential": "With an expanding user base and entry into the enterprise market, it has high growth potential.",
+      "risks": [
+        "Competition with large tech companies (Google, Microsoft)",
+        "Language-specific accuracy and data bias issues"
+      ],
+      "risk_mitigation": "Responds to risks through development of multilingual-specific technology and continuous model improvement."
+    },
+    "related_links": [
+      {
+        "title": "Felo Official Website"
+      }
+    ],
+    "editor_pick_comment": "The trend of a multilingual AI search platform expanding beyond simple search into content creation and enterprise agents holds significant implications for Korean startups as well."
+  },
+  "sona8-2026": {
+    "tagline": "B2B SaaS that identifies work processes through employee interviews and provides context to AI agents",
+    "category": [
+      "Work Automation",
+      "AI Agents",
+      "Process Mining"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Previously founded Remberg (industrial IoT platform) and worked as a McKinsey consultant",
+        "notable_achievement": "Founded Remberg"
+      },
+      {
+        "background": "Simon-Kucher consulting, TUM (Technical University of Munich) background"
+      },
+      {
+        "background": "Experience at TUM Applied EdTech and Plug and Play",
+        "notable_achievement": "Head of Technology"
+      }
+    ],
+    "team_highlights": "All three co-founders are from Germany and Sweden, and drew attention as a European team in the YC F26 batch.",
+    "product": {
+      "summary": "Sona8 is a platform where an AI voice agent talks to employees and observes their work via screen and camera, automatically mapping real work processes and providing contextual data.",
+      "problem_statement": "Enterprises need to understand workflows to improve processes or adopt AI, but what employees actually do often relies on non-codified tacit knowledge.",
+      "solution": "Sona8's AI agent has employees explain their daily tasks (via voice calls, screen sharing, camera recording) and generates a process map based on that content. This map serves as a basis for improvement discussions and as a context layer needed when AI agents perform tasks.",
+      "key_features": [
+        "Listening to work through AI voice interviews",
+        "Observing actual work via screen sharing and camera recording",
+        "Automatic process map generation (including steps, decisions, exceptions)",
+        "Providing the generated map as a context layer for AI agents"
+      ],
+      "tech_stack_or_innovation": "An LLM-based voice interview agent converses with employees in natural language and transforms work into a structured process map. Designed to be used for internal audits for ISO 27001 certification.",
+      "target_customer": "Enterprises considering work automation (especially operations and IT departments of large companies)",
+      "business_model": "B2B SaaS subscription (estimated seat- or usage-based)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Leader in process mining but based on log data; Sona8 differentiates by capturing tacit knowledge through direct interviews"
+        },
+        {
+          "comparison": "Similar, but Sona8 focuses on a 'context layer' that provides context to AI agents"
+        },
+        {
+          "comparison": "Articul8 is a domain-specific GenAI platform, while Sona8 takes a bottom-up approach through employee interviews"
+        }
+      ],
+      "key_differentiator": "Directly extracts employees' tacit knowledge via AI interviews, mapping 'actual work flows' that cannot be known from existing system logs alone.",
+      "moat": "Initially, accumulated interview data in a consulting-style approach and process map data from pilot customers can create a competitive advantage.",
+      "competitive_position_summary": "Still in a very early stage, but attempting a unique positioning in the enterprise market where contextual data for AI agents is important."
+    },
+    "trending_reason": {
+      "summary": "Mentioned as 'the most notable startup' at Y Combinator F26 Demo Day, attracting investor and media attention after October 2026. The Financial Times reported a case of a Big 4 accounting firm using AI audits, drawing industry attention.",
+      "catalysts": [
+        "Over 200 angel investors attended the YC F26 Demo Day (2026-11-17)",
+        "FT report: A Big Four accounting firm conducted the first AI audit using Sona8's AI interview technology (2026-11-20)",
+        "Pitch and demo at the MIT AI Conference (2026-10-30)"
+      ],
+      "growth_metrics": "5 employees, 2,358 LinkedIn followers (as of 2026-12-23)"
+    },
+    "funding": {
+      "total_raised_note": "YC investment of standard $500K plus additional value; total undisclosed but some estimates at $12M",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Includes YC investment and individual investors. Exact amount undisclosed but appears to consist of YC F26 standard investment plus additional angel funding."
+      },
+      "funding_history": [
+        {
+          "note": "YC investment and angel investors. Amount undisclosed, estimated based on typical YC deal terms."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global process mining market is projected to grow from approx. $2.5B in 2025 to over $10B by 2030. The AI agent context layer market could open a larger TAM.",
+      "market_trend": "As enterprises adopt more AI agents, demand for infrastructure providing context to these agents is surging. There is a trend of combining process mining with AI agents.",
+      "growth_potential": "Unique approach of capturing tacit knowledge offers potential for early market capture. Partnerships with Big 4 could contribute to rapid trust building.",
+      "risks": [
+        "Possibility that competitors (especially Celonis, etc.) quickly add similar features",
+        "Integration burden with enterprises' existing process mining tools",
+        "Data security and regulatory risks (ISO 27001 in progress)"
+      ],
+      "risk_mitigation": "Pursuing ISO 27001 certification, building trust through collaboration with Big 4, securing early customers via YC network"
+    },
+    "related_links": [
+      {
+        "title": "Sona8 official website"
+      },
+      null,
+      {
+        "title": "YC F26 batch announcement"
+      }
+    ],
+    "editor_pick_comment": "The idea that AI directly mines the 'actual work flow' that only exists in employees' minds and uses it as a context layer is the infrastructure that large enterprises will most desperately need in the era of AI agents."
+  },
+  "grep-ai-2026": {
+    "tagline": "Enterprise AI agent platform that automates regulatory and compliance tasks",
+    "category": [
+      "Enterprise AI",
+      "Regulatory Compliance",
+      "Workflow Automation"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Served as engineering lead at Brex, driving 10x company growth, and led product and engineering at Coinbase, Salesforce, and Twitter.",
+        "notable_achievement": "Key engineer who drove Brex's rapid growth"
+      }
+    ],
+    "product": {
+      "summary": "GREP AI provides an enterprise platform that allows companies to instantly automate manual, repetitive tasks like compliance and operations using AI agents. These agents connect to existing enterprise systems to perform document verification, invoice processing, customer onboarding, support ticket classification, etc., and provide transparent control over cost and performance via the open-source agent operating system AgentRun.",
+      "problem_statement": "Regulatory and compliance tasks in enterprises involve a high proportion of manual work, and when adopting AI, 88% of failures stem from 'harness' (system integration infrastructure) issues, not model problems. Existing AI solutions remain at the pilot stage and are not deployed at production scale.",
+      "solution": "GREP AI, together with its open-source agent OS 'AgentRun', provides AI agents that directly connect to complex enterprise systems. Customers can automate multiple work areas simultaneously through Agent Swarm.",
+      "key_features": [
+        "AgentRun open-source agent OS: transparently monitor all agent calls, costs, and bottlenecks",
+        "Agent Swarm: a swarm of agents distributes, shares, and consolidates complex repetitive tasks",
+        "Enterprise connectivity: integrates directly with existing operational systems (CRM, ERP, etc.)",
+        "Quality analysis agent: independently evaluates the readiness of new models for deployment (e.g., evaluation of Meta Muse Spark 1.3)",
+        "Mission control: provides real-time dashboard for agent-level costs and progress"
+      ],
+      "tech_stack_or_innovation": "The core technical differentiator is the AgentRun open-source agent OS, which separates models and harness to trace failure causes, and includes built-in agent cost control.",
+      "target_customer": "Large enterprises (finance, insurance, healthcare, legal, etc.) and mid-sized companies that handle high volumes of regulatory and compliance tasks",
+      "business_model": "SaaS-based subscription model, charged based on number of agents used and workload processed. Builds community through open-source AgentRun, monetizes via premium features."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "nference focuses on AI for life sciences; GREP AI specializes in regulatory and compliance for general enterprises."
+        },
+        {
+          "comparison": "C3.ai is a comprehensive AI platform targeting large enterprises, while GREP AI's strength lies in lightweight and fast agent deployment."
+        }
+      ],
+      "key_differentiator": "Open-source AgentRun transparently reveals costs and failure causes, and by focusing on the 'harness' that directly connects agents to actual business systems, it eliminates the 88% failure factor.",
+      "moat": "Open-source community-based agent OS ecosystem, enterprise sales expertise from the Brex-originated team, domain-specific data and workflow know-how in regulatory compliance.",
+      "competitive_position_summary": "Among numerous enterprise AI platforms, GREP AI differentiates itself by focusing on the challenging area of 'regulatory and compliance' and expanding its ecosystem through open source. It excels at solving the pain point of large enterprises struggling to deploy AI agents into actual operations."
+    },
+    "trending_reason": {
+      "summary": "Selected for Y Combinator's F26 batch in September 2026, closing its seed round, and released the open-source agent OS AgentRun in November of the same year, attracting community attention. Since then, it has been active at events like the Puerto Rico AI Builder conference, establishing itself as a rising star in the enterprise AI agent space.",
+      "catalysts": [
+        "2026-09: Selected for Y Combinator F26 batch and $125,000 seed investment",
+        "2026-11-27: Open-sourced AgentRun (significant response on LinkedIn)",
+        "2026-10-30: Hosted Agent Swarm live demo",
+        "2026-08-20: Published whitepaper analyzing AI agent failure causes (88% harness issues)"
+      ],
+      "growth_metrics": "As of 2026, monthly employee growth rate 6.2%, annual growth rate 6.2%. 3,034 LinkedIn followers. Deploying agents with customers (specific figures undisclosed)."
+    },
+    "funding": {
+      "total_raised_note": "Est.: $5,125,000 (pre-seed $1.8M, seed $3.2M, YC seed $125,000 combined). Some sources cite total $5M.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "YC seed investment (2026-09)"
+      },
+      "funding_history": [
+        null,
+        null,
+        {
+          "note": "YC investment"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global enterprise AI agent market is projected to grow to over $20B by 2030, within which the regulatory compliance automation market is estimated at TAM approx. $10B, SAM approx. $3B, and SOM approx. $500M.",
+      "market_trend": "While enterprise AI adoption intent is high (79% running pilots), actual production-scale deployment is only 8.6–14%, making harness problem solving a key challenge. Regulatory compliance requirements are steadily increasing.",
+      "growth_potential": "While AI model performance is improving rapidly (5–6x performance gains), actual production deployment rates are stagnant, creating huge potential demand for harness solutions. GREP AI has precisely captured this niche.",
+      "risks": [
+        "Possibility that major cloud providers (AWS, Azure, GCP) embed similar AI agent services",
+        "High entry barriers in regulatory compliance (regulatory changes, customer security requirements)",
+        "Still early stage, needs customer acquisition and monetization validation"
+      ],
+      "risk_mitigation": "Through open-source strategy, it builds community and receives rapid feedback; increases entry barriers via domain-specific data; and creates real deployment cases through enterprise pilots."
+    },
+    "related_links": [
+      {
+        "title": "GREP AI Official Website"
+      },
+      {
+        "title": "AgentRun Open-Source Repository"
+      }
+    ],
+    "editor_pick_comment": "While many AI agent platforms focus on flashy demos, GREP AI's approach of solving the real reason companies abandon AI—the harness problem—through open source, albeit less glamorous, is impressive."
+  },
+  "axonnic-2026": {
+    "tagline": "A data collection platform that teaches human hand skills to robots",
+    "category": [
+      "Robot Data Collection",
+      "Robot Training",
+      "Sensors"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Previously built autonomous driving data pipelines at Tesla",
+        "notable_achievement": "Led the development of Tesla Autopilot data collection and labeling system"
+      }
+    ],
+    "product": {
+      "summary": "Axonnic provides an integrated hardware-software platform that records high-resolution human hand operations and converts them into robot training data.",
+      "problem_statement": "Current robotic manipulation models mostly rely on visual data, but cameras cannot capture contact, force, and slip information essential for actual manipulation, making it difficult to learn precise tasks.",
+      "solution": "Axonnic collects tactile-visual synchronized data via low-cost tactile gloves and an eye-tracking camera, and provides it in a format directly usable for robot training.",
+      "key_features": [
+        "Wearable tactile sensor gloves",
+        "First-person-view video via its own 'Eye2 Pro' camera",
+        "Time synchronization of tactile and visual data",
+        "Dataset output optimized for robot learning models"
+      ],
+      "tech_stack_or_innovation": "An end-to-end pipeline that combines tactile sensors and an eye-tracking camera to automatically convert human hand manipulation data into robot training data.",
+      "target_customer": "Research labs developing robotic manipulation models, robot startups, and manufacturing automation companies",
+      "business_model": "Hardware (gloves, camera) sales and periodic data subscription service"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Focuses on high-performance robotic hand hardware; Axonnic specializes in data collection gloves"
+        },
+        {
+          "comparison": "Provides tactile sensor modules but does not support full hand integration or visual synchronization"
+        }
+      ],
+      "key_differentiator": "Provides a complete dataset with synchronized tactile and visual data of human hand manipulation, immediately usable for robot training.",
+      "moat": "Hardware-software integrated system and early data partnerships through the YC network",
+      "competitive_position_summary": "Offers the most advanced end-to-end solution in robot manipulation data collection, with a competitive advantage in data quality and accessibility."
+    },
+    "trending_reason": {
+      "summary": "As a Y Combinator S26 batch graduate, it has quickly gained attention in the tactile-visual synchronized data field since Demo Day.",
+      "catalysts": [
+        "Growing recognition of the data shortage problem for robotic manipulation models",
+        "Rapid growth of the robot training data market in H2 2026",
+        "Early credibility secured via YC badge"
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Raised pre-seed funding from Crew Capital and Y Combinator",
+      "valuation_estimate": "$10M (est.)"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global robot data collection market is expected to grow to $5B by 2030.",
+      "market_trend": "Increasing demand for data for robotic manipulation models and growing importance of tactile information",
+      "growth_potential": "Expandable to all fields requiring precise manipulation, such as manufacturing, logistics, and healthcare",
+      "risks": [
+        "Hardware mass production and quality management",
+        "Data standardization and compatibility"
+      ],
+      "risk_mitigation": "Hardware stability validation through collaboration with early pilot customers, expansion of industry partnerships through YC network"
+    },
+    "related_links": [
+      {
+        "title": "Y Combinator S26 Batch Page"
+      }
+    ],
+    "editor_pick_comment": "It remains to be seen whether this attempt to translate human hand tactile data into a language robots can understand will solve the challenges of robotic manipulation."
+  },
+  "sinter-2026": {
+    "tagline": "A manufacturing startup producing plastic parts via 48-hour injection molding",
+    "category": [
+      "Plastic Manufacturing",
+      "Injection Molding",
+      "Rapid Prototyping"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Not available",
+        "notable_achievement": "Y Combinator F26 selection"
+      },
+      {
+        "background": "Not available",
+        "notable_achievement": "Y Combinator F26 selection"
+      }
+    ],
+    "team_highlights": "Currently only the two co-founders are working. They are Y Combinator F26 alumni.",
+    "product": {
+      "summary": "A service that delivers injection-molded parts within 48 hours using 3D-printed molds (additive tooling). Claims to be 10x faster and 10x cheaper than conventional methods.",
+      "problem_statement": "Traditional injection molding takes weeks to months for mold fabrication and costs tens of thousands of dollars, placing a heavy burden on early prototyping and low-volume production.",
+      "solution": "By using 3D printing to quickly produce molds and immediately putting them into injection molding, they dramatically cut lead time and costs.",
+      "key_features": [
+        "Part delivery within 48 hours",
+        "10x lower cost compared to traditional methods",
+        "Domestic production in the U.S. (El Segundo, CA)",
+        "API support for automated ordering"
+      ],
+      "tech_stack_or_innovation": "Proprietary process of fabricating injection molds using additive manufacturing. This eliminates traditional mold machining, enabling rapid iteration and low cost.",
+      "target_customer": "Hardware startups, product developers, R&D teams, and other customers needing small, fast plastic parts.",
+      "business_model": "Manufacturing service with per-part pricing or service fees. Orders are placed via website and API."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A digital manufacturing service that offers fast injection molding, but mold fabrication takes a few days to a week and costs are higher."
+        },
+        {
+          "comparison": "A platform that intermediates various manufacturing processes, including injection molding, but does not boast turnaround as fast as Sinter."
+        },
+        {
+          "comparison": "Offers rapid injection molding, but lead time is about 5–10 business days, longer than Sinter."
+        }
+      ],
+      "key_differentiator": "48-hour ultra-fast turnaround and significant cost savings using 3D-printed molds. Eliminates traditional mold machining, allowing rapid design iteration.",
+      "moat": "Know-how in additive mold manufacturing and an optimized production pipeline, plus early market access through the Y Combinator network.",
+      "competitive_position_summary": "Sinter is much faster and cheaper than existing rapid injection molding providers, giving it a competitive edge especially in early prototyping and low-volume production. However, it trails competitors in scale and brand awareness."
+    },
+    "trending_reason": {
+      "summary": "Opened its first manufacturing cell in October 2026 and unveiled its 48-hour injection molding service. It garnered attention at Y Combinator F26 Demo Day.",
+      "catalysts": [
+        "Increased manufacturing demand in the U.S. due to reshoring",
+        "Startup demand for prototyping speed",
+        "Lower mold fabrication costs as additive manufacturing technology matures"
+      ],
+      "growth_metrics": "437 LinkedIn followers, monthly web traffic approx. 3,900 visits (est.). Specific revenue and customer numbers are undisclosed."
+    },
+    "funding": {
+      "total_raised_note": "Y Combinator standard investment amount (est.). No other investors confirmed.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "YC F26 standard investment (est.)"
+      },
+      "funding_history": [
+        {
+          "note": "YC F26 standard investment (est.)"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global injection molding market is estimated at approx. $300B in 2025. The rapid prototyping and low-volume production segment that Sinter targets is estimated at several billion dollars.",
+      "market_trend": "Digital transformation in manufacturing and accelerated reshoring are driving demand for rapid manufacturing services in the U.S. Advances in 3D printing are also improving the quality and durability of additive molds.",
+      "growth_potential": "Though at an early stage, if it can provide a one-stop service from prototyping to production ramp-up, it could rapidly expand its market position. Synergy with the hardware startup ecosystem is especially promising.",
+      "risks": [
+        "Technological catch-up by established large manufacturing service providers (e.g., Protolabs)",
+        "Limitations in durability of additive molds make them unsuitable for mass production",
+        "Challenges in acquiring initial customers and building brand"
+      ],
+      "risk_mitigation": "Maintain a unique differentiation in speed and price, continuously improve mold technology based on customer feedback, and secure early references through the YC network."
+    },
+    "related_links": [
+      {
+        "title": "Sinter LinkedIn page"
+      }
+    ],
+    "editor_pick_comment": "Sinter lowers the barrier to entry for injection molding with 3D-printed molds. It's a tool that speeds up the 'fail fast' cycle for hardware startups, making it notable in the trend toward manufacturing democratization."
+  },
+  "tire-swing-2026": {
+    "tagline": "AI platform that automates affordable housing regulatory compliance",
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Experience in housing development and policy; participated in YC F26 batch"
+      }
+    ],
+    "team_highlights": "Small team centered around a solo founder; product development and market validation ongoing through YC accelerator program",
+    "product": {
+      "summary": "Tire Swing is AI agent software that automates compliance tasks related to affordable housing (e.g., LIHTC). It handles tenant income certification and recertification document collection and review, compliance verification, and audit-ready certification file generation automatically.",
+      "problem_statement": "Developers and managers of affordable housing projects in the U.S. must manually process tenant eligibility screening (income verification, asset checks, etc.) to meet federal and state regulations, leading to hundreds of hours of administrative labor and high error risk.",
+      "solution": "AI agents automatically extract data from tenant-submitted documents, verify compliance requirements, and generate audit-ready certification files within minutes. Human review is needed only for final confirmation.",
+      "key_features": [
+        "Automatic document collection and data extraction",
+        "Automatic income and eligibility verification",
+        "Generation of audit-ready certification files",
+        "Support for recertification processes"
+      ],
+      "tech_stack_or_innovation": "LLM-based AI agents extract key information from unstructured documents (pay stubs, bank statements, tax returns, etc.) and verify against regulations.",
+      "target_customer": "U.S. affordable housing developers, property management companies, and public housing authorities (PHAs)",
+      "business_model": "SaaS subscription model; per-user or per-unit pricing"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Large property management software not specialized in affordable housing compliance; limited AI automation capabilities"
+        },
+        {
+          "name": "Excel/manual processes used by landlords and managers",
+          "comparison": "The majority of the market relies on manual work without enterprise digital tools"
+        }
+      ],
+      "key_differentiator": "End-to-end AI automation specialized in affordable housing regulations—reducing dozens of manual hours to minutes, with audit-ready outputs",
+      "moat": "Deep domain knowledge of affordable housing regulations (LIHTC, Section 8, etc.) + AI agent data processing accuracy and an update system to respond to regulatory changes",
+      "competitive_position_summary": "Early stage but positioned to disrupt traditional inefficiencies as a YC alum; aims for first-mover advantage in a niche regulatory compliance space with little competition."
+    },
+    "trending_reason": {
+      "catalysts": [
+        "Increasing government and private policies to expand affordable housing supply in the U.S. due to housing shortage",
+        "Compliance costs directly lead to project delays or violation risks",
+        "AI agent technology maturity improving document processing accuracy"
+      ],
+      "summary": "Founded in 2025, the company was selected for the Y Combinator F26 batch shortly after its launch and recently raised a $500K pre-seed round. It is focused on shipping its product and acquiring its first customers. It is drawing attention as a solution that lowers compliance costs amid policy momentum to expand affordable housing supply."
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "lead_investor": "Undisclosed"
+      },
+      "funding_history": [
+        {
+          "note": "Investors not disclosed",
+          "lead_investor": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The U.S. affordable housing compliance market is estimated at billions of dollars annually and expanding with increasing government regulations",
+      "market_trend": "Both demand for and regulatory complexity of affordable housing programs like LIHTC are rising; efficient compliance tools are needed across private and public sectors",
+      "growth_potential": "Over 2 million affordable housing units in the U.S., with new projects increasing annually. Low digital conversion rate of current manual processes presents significant growth potential.",
+      "risks": [
+        "Need for rapid response to regulatory changes",
+        "Large property software vendors (Yardi, RealPage) could add similar features",
+        "Lack of early market awareness"
+      ],
+      "risk_mitigation": "Differentiation through AI pipeline specialized in core regulatory domains, logic for automatic reflection of regulatory changes, and early customer acquisition via YC network"
+    },
+    "editor_pick_comment": "It directly targets a narrow niche—regulatory compliance overlooked by big proptech players. Whether this approach to lowering administrative costs with AI can actually resolve bottlenecks in affordable housing supply is worth watching."
+  }
+}
