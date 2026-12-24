@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 249 183" role="img" aria-labelledby="title desc">
+  <title id="title">Deltic</title>
+  <desc id="desc">Teal delta formed by a straight-edged rising arm, a narrow descending arm and a shallow curved base.</desc>
+  <defs>
+    <linearGradient id="left" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#37D9D5"/>
+      <stop offset="0.52" stop-color="#239DAE"/>
+      <stop offset="1" stop-color="#08758B"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4DE2E8"/>
+      <stop offset="0.45" stop-color="#39C9D7"/>
+      <stop offset="1" stop-color="#08718B"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#42DCD9"/>
+      <stop offset="0.52" stop-color="#1B9DAE"/>
+      <stop offset="1" stop-color="#05546A"/>
+    </linearGradient>
+  </defs>
+  <!-- Dark left stroke: continuous straight outer side, tucked under the light stroke. -->
+  <path fill="url(#left)" d="M113 33 L29 159 L75 143 L133 56 Z"/>
+  <!-- Bottom sweep: rounded lower-left turn, continuous cubic curve without a corner or vertical segment. -->
+  <path fill="url(#base)" d="M75 143 C127 129 179 139 236 175 C175 158 103 160 48 176 C31 181 19 173 29 159 Z"/>
+  <!-- Light stroke: one continuous straight interior edge, no obtuse kink. -->
+  <path fill="url(#right)" d="M130 8 L236 175 L113 33 Z"/>
+</svg>
