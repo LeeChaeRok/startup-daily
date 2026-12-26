@@ -1,9 +1,9 @@
 {
-  "last_issue_date": "2026-12-25",
-  "issue_count": 70,
-  "generated_at": "2026-12-25T00:08:39.649Z",
+  "last_issue_date": "2026-12-26",
+  "issue_count": 71,
+  "generated_at": "2026-12-25T23:58:19.814Z",
   "models": [
     "deepseek/deepseek-v4-flash"
   ],
-  "pool_size": 33
+  "pool_size": 31
 }
