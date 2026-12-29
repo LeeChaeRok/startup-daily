@@ -1,0 +1,2157 @@
+{
+  "myriota-2026": {
+    "tagline": "Satellite IoT connectivity and monitoring platform for defense and industrial customers",
+    "category": [
+      "Satellite IoT",
+      "Industrial Monitoring",
+      "Defense"
+    ],
+    "headquarters": {
+      "country_ko": "Australia"
+    },
+    "founders": [
+      {
+        "background": "Satellite communications PhD from the University of South Australia",
+        "notable_achievement": "Key inventor of ultra-low-power satellite IoT technology"
+      }
+    ],
+    "team_highlights": "CEO Ben Cade, formerly of Inmarsat, brings extensive satellite communications experience. CTO David Haley leads technology, with a 76-person team headquartered in Adelaide, Australia, expanding globally.",
+    "product": {
+      "summary": "Myriota provides a low-power satellite IoT connectivity solution for real-time monitoring of remote industrial assets. Its own satellite constellation and edge devices enable data collection even where cellular coverage is absent.",
+      "problem_statement": "Industrial sites in energy, mining, and agriculture often lie beyond cellular range, making real-time asset visibility difficult, while traditional satellite communications are power-hungry and costly.",
+      "solution": "Combining the ultra-low-power satellite protocol (UltraLite) with a hybrid 5G NTN network (HyperPulse), Myriota delivers economical connectivity via edge devices with a 10-year battery life and wireless installation.",
+      "key_features": [
+        "Global coverage with 30+ satellites",
+        "Hybrid 5G NTN (satellite + cellular) network HyperPulse",
+        "Ultra-low-power protocol UltraLite",
+        "Edge devices with up to 10-year battery life (e.g., AssetHawk)",
+        "RF geospatial analytics"
+      ],
+      "tech_stack_or_innovation": "Software-defined satellite network, patented direct-to-satellite communication technology, multi-frequency band support",
+      "target_customer": "Energy & utilities, agriculture, logistics, defense & intelligence agencies, infrastructure management companies",
+      "business_model": "Recurring revenue from device sales + connectivity subscriptions, indirect sales through partner ecosystem (system integrators, device manufacturers)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Australian peer specialized in mineral exploration; Myriota targets a broader range of industries"
+        },
+        {
+          "comparison": "Netherlands-based, offers similar low-power satellite IoT but Myriota has an edge in satellite count and coverage"
+        },
+        {
+          "comparison": "Acquired by SpaceX; uses nano-satellites, Myriota's strengths are battery life and partner ecosystem"
+        },
+        {
+          "comparison": "Switzerland-based, focused on European market; Myriota concentrates on APAC and defense markets"
+        },
+        {
+          "comparison": "Kenya-based, owns its satellite constellation; recently raised $430M Series D, difference in funding capacity"
+        }
+      ],
+      "key_differentiator": "Integrated platform offering ultra-low power (10-year battery) + hybrid 5G NTN + RF analytics, with market credibility underpinned by defense contracts and Australian government support",
+      "moat": "Patented technology, independent constellation of 30+ satellites, partnerships with the Australian government and defense department, integration cases with partners (e.g., Cartrack)",
+      "competitive_position_summary": "A leading global satellite IoT company based in Australia, with a strong foothold in the APAC market and differentiated capabilities in defense and national security. May trail in funding and satellite count compared to Kepler and others, but its low-power specialization and partner ecosystem are key strengths."
+    },
+    "trending_reason": {
+      "summary": "The biggest news is the A$60M (approx. $56M) Series C investment in November 2026. Existing investors Main Sequence and National Reconstruction Fund Corporation led the round, with participation from Hostplus and Funds SA. The funds will be used for next-generation satellite launches and global industrial market expansion.",
+      "catalysts": [
+        "A$60M Series C closing (2026-11)",
+        "Entry into the Australia-New Zealand asset tracking market through a partnership with Cartrack",
+        "Growing data demand combined with AI-driven physical operations",
+        "Defense contracts and government support (e.g., Australian Space Agency)"
+      ],
+      "growth_metrics": "76 employees (up 5.6% year-over-year), annual revenue $15M, operating 30+ satellites",
+      "media_mentions": [
+        null,
+        null,
+        {
+          "source": "LinkedIn (Myriota Official)"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Estimated. Public rounds sum: A$60M (Series C) + $31.2M (Venture 2024) + $1.5M (Grant) + A$6.5M (Grant 2021). The 2022 venture round amount is undisclosed and excluded. USD conversion at 1 AUD = 0.67 USD.",
+      "valuation_estimate": "$200M (est.)",
+      "latest_round": {
+        "note": "First close completed in November 2026. Additional close possible."
+      },
+      "funding_history": [
+        null,
+        null,
+        null,
+        {
+          "amount": "Undisclosed",
+          "note": "InterValley Ventures participated"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The satellite IoT market is expected to grow at over 20% CAGR through 2030, with a surge in demand from energy, mining, and defense sectors. TAM is in the billions of dollars.",
+      "market_trend": "Key drivers include declining LEO satellite communication costs, 5G NTN standardization, and increasing industrial automation demand combined with AI-driven edge computing.",
+      "growth_potential": "Australia's space industry policy and defense contracts provide a stable growth foundation. Global expansion into North American and European markets is critical.",
+      "risks": [
+        "Intensifying competition from direct-to-cell services of large satellite operators like Starlink",
+        "Regulatory and spectrum licensing issues",
+        "Technology scalability and satellite launch delays"
+      ],
+      "risk_mitigation": "Differentiation from large operators through low-power, narrowband specialization; stable revenue from Australian government support and defense contracts; risk distribution via partner network"
+    },
+    "related_links": [
+      {
+        "title": "Myriota Official Website"
+      }
+    ],
+    "editor_pick_comment": "Whether the close cooperation with the Australian government and defense department leads to defense contracts is the key point to watch."
+  },
+  "inspire-robots-2026": {
+    "tagline": "Developer of precision actuators and robotic hands for humanoid robots",
+    "category": [
+      "Robot Components",
+      "Precision Actuators",
+      "Humanoid Robots"
+    ],
+    "headquarters": {
+      "country_ko": "China"
+    },
+    "product": {
+      "summary": "Inspire Robots develops and manufactures micro linear servo actuators, electric grippers, and five-fingered robotic hands for humanoid robots. Products are used in robotics, renewable energy, 3C electronics, semiconductors, and biomedical fields.",
+      "problem_statement": "In humanoid robots and precision automation, there is a lack of drive components that meet miniaturization, high precision, and high torque requirements.",
+      "solution": "Provides self-developed micro servo actuators and direct-drive robotic hands, achieving high force control and flexibility in compact sizes.",
+      "key_features": [
+        "RH5MK1 Series: 5Hz open/close speed, 1:1 human hand size, 0.05N·m backdriving torque",
+        "RH37D1: 3-finger fully direct-drive hand",
+        "Micro linear servo actuators: ultra-compact, high precision"
+      ],
+      "tech_stack_or_innovation": "Full direct-drive technology reduces backdriving torque for compliant interaction. Certified CE, RoHS, FCC.",
+      "target_customer": "Humanoid robot developers, industrial automation equipment manufacturers, medical device manufacturers, semiconductor equipment companies",
+      "business_model": "B2B component sales (actuators, hands, grippers individually and customized solutions)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Specializes in modular intelligent actuators, strong in industrial applications"
+        },
+        {
+          "comparison": "Provides eRob rotary actuators and eCoder encoders, targeting medical and service robots"
+        },
+        {
+          "comparison": "High-DOF robotic hands and high-torque actuators, specializing in humanoid robot components"
+        },
+        {
+          "comparison": "Specializes in planetary roller screws and linear actuators"
+        }
+      ],
+      "key_differentiator": "Combination of five-fingered hand optimized for humanoid robots and micro actuators, full direct-drive technology",
+      "moat": "Over 10 years of robot hand development experience, 22 dedicated engineers, multiple patents, CE and FCC certifications",
+      "competitive_position_summary": "Considered a leading player in China's humanoid robot hand field, recently winning the LeadeRobot 2026 Technology Innovation Award."
+    },
+    "trending_reason": {
+      "summary": "On December 27, 2026, Inspire Robots attracted a Series C3 investment of several hundred million yuan. The investment will be used to expand production of actuators and harmonic drives. It also received the LeadeRobot 2026 Dexterous Hand Technology Breakthrough Award in December 2026, recognizing its technological capability.",
+      "catalysts": [
+        "Rapid growth of the humanoid robot market",
+        "Chinese government policies supporting the robotics industry",
+        "Formation of a premium market where robot hand prices exceed KRW 8M (40,000 yuan)"
+      ],
+      "growth_metrics": "22 employees in 2026, a 37.5% increase year-over-year. Participated in SPS 2026. Signed strategic agreement with Belief Origin."
+    },
+    "funding": {
+      "total_raised_note": "C3 round known to be several hundred million yuan, but exact amount undisclosed / Excludes C3 from previous round total",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "Exact amount not disclosed; intended for production expansion"
+      },
+      "funding_history": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "amount": "Undisclosed",
+          "note": "Investors: Boyuan Capital, Primavera Capital Group, Qiming Venture Partners, 深创投"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global robot hand market expected to grow to several billion dollars by 2030",
+      "market_trend": "Accelerating commercialization of humanoid robots driving surging demand for precision drive components",
+      "growth_potential": "Chinese robotics market growing at over 20% CAGR, benefiting from localization",
+      "risks": [
+        "Actual adoption of humanoid robots slower than expectations",
+        "Intensifying competition in China",
+        "Barriers to entering overseas markets"
+      ],
+      "risk_mitigation": "Diversifies portfolio by applying products to various industries (semiconductors, medical), blocks competitor pursuit with technology patents"
+    },
+    "related_links": [
+      {
+        "title": "Company Website"
+      }
+    ],
+    "editor_pick_comment": "A robot hand costs KRW 8M (40,000 yuan) — could component suppliers become the most certain beneficiaries of the humanoid robot ecosystem?"
+  },
+  "kello-2026": {
+    "tagline": "An AI-powered headhunting platform that handles the entire recruitment process",
+    "category": [
+      "AI Recruitment",
+      "Headhunting",
+      "Talent Search"
+    ],
+    "headquarters": {
+      "country_ko": "India"
+    },
+    "founders": [
+      {
+        "background": "Built Kello's own AI-based people search engine from scratch; previously worked at Upraised and other companies",
+        "notable_achievement": "Developed Kello's proprietary people search engine to a world-leading level"
+      },
+      {
+        "background": "Has technology and product development leadership experience"
+      }
+    ],
+    "team_highlights": "A small team of 4, but from Peak XV Partners' Surge program",
+    "product": {
+      "summary": "An AI agent-based recruiting service that recommends the top 10 candidates within 2 hours based on a company's needs, and handles the entire process until final hiring",
+      "problem_statement": "Traditional headhunting relies on outdated networks, charges a percentage of salary as fees—making it expensive—and takes weeks to deliver results",
+      "solution": "Using its own world-leading people search engine, Kello analyzes the entire career history of global talent to recommend 10 candidates within 2 hours, at a fixed fee of $9,000 (approx. KRW 11.7M)",
+      "key_features": [
+        "AI understands the founder's needs without a job description and searches for suitable talent",
+        "First 5 candidates offered for free",
+        "Fixed fee of $9,000 (approx. KRW 11.7M) – not a percentage of salary",
+        "Real-time updates on candidate trends, interview schedules, rejection reasons, etc."
+      ],
+      "tech_stack_or_innovation": "Kello's proprietary people search engine achieved 94.4% precision on the Exa public benchmark, ranking first globally",
+      "target_customer": "Early-stage startups (especially founders needing to hire their first 20 people)",
+      "business_model": "Fixed fee of $9,000 (approx. KRW 11.7M) per hire, payable only upon successful recruitment"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "AI recruitment platforms focused on large enterprises, charging percentage-based fees"
+        },
+        {
+          "comparison": "AI-based talent matching, but not a customized service for founders, and a different fee structure"
+        }
+      ],
+      "key_differentiator": "Understands the founder's intent without a JD, recommends 10 candidates within 2 hours, fixed fee, first 5 candidates free",
+      "moat": "World-leading precision in its proprietary people search engine; ultra-lean cost structure enabling operation with a small team",
+      "competitive_position_summary": "In India's early-stage startup recruitment market, Kello differentiates itself through speed, accuracy, and fixed costs, becoming the only AI recruiting agent selected by Peak XV's Surge"
+    },
+    "trending_reason": {
+      "summary": "Secured $3.7M seed investment from Peak XV in December 2026; its world-leading people search engine and AI-native approach to replacing traditional headhunting have drawn attention",
+      "catalysts": [
+        "AI understands founder needs without a JD and recommends 10 candidates within 2 hours—time and cost innovation",
+        "Selection and investment from Peak XV Partners' Surge program enhances credibility",
+        "Achieved 94.4% precision, ranking first on the Exa public benchmark—proven technology"
+      ],
+      "growth_metrics": "3,126 monthly visitors, global rank 3,679,703 (as of December 2026)"
+    },
+    "funding": {
+      "total_raised_note": "Single seed round, led by Peak XV",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Investment through Peak XV Partners' Surge program, with participation from Kunal Shah and Day Zero Ventures"
+      }
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global recruitment market size approx. $300B; AI-based recruitment market growing at 12% CAGR",
+      "market_trend": "Surge in demand from startups and SMEs to find talent using AI without formal job descriptions; fixed-fee model gaining traction",
+      "growth_potential": "With India's startup ecosystem expanding, Kello's service tailored to the first 20 hires has high potential for early market capture",
+      "risks": [
+        "Small team (4 people) poses risks to scaling, workforce, and technology maintenance",
+        "Intensifying competition from large headhunting firms and AI platforms (e.g., LinkedIn)"
+      ],
+      "risk_mitigation": "Proprietary search engine and free initial offering lower entry barriers; network and funding from the Surge program provide support"
+    },
+    "related_links": [
+      {
+        "title": "Kello Official Website"
+      },
+      null,
+      {
+        "title": "The Economic Times Article (2026-12-17)"
+      },
+      {
+        "title": "Moneycontrol Article (2026-12-24)"
+      }
+    ],
+    "editor_pick_comment": "An AI agent that reads the founder's intent without a job description signals the first step in replacing traditional headhunting. Peak XV's choice comes down to speed and fixed costs."
+  },
+  "tradomate-2026": {
+    "tagline": "AI-based trading analysis platform for Indian retail investors",
+    "category": [
+      "Trading",
+      "Fintech"
+    ],
+    "headquarters": {
+      "country_ko": "India"
+    },
+    "founders": [
+      {
+        "background": "Holds CFA charter, previously worked at MathCo and Evalueserve"
+      }
+    ],
+    "team_highlights": "A total of 33 employees (est.), 88% based locally in India, with headcount concentrated in product and technology",
+    "product": {
+      "summary": "Tradomate is an AI-powered trading analysis platform targeting the Indian stock markets (NSE/BSE). It helps retail traders find high-probability trade setups, backtest strategies, and screen stocks in real time. It obtained an SEBI securities broker license in December 2026 and plans to offer formal brokerage services.",
+      "problem_statement": "Indian retail traders find it difficult to identify meaningful trading opportunities amid vast data, and lack the time and expertise to use complex analytical tools. Existing platforms are either bloated with excessive features or overly simplistic.",
+      "solution": "Leveraging AI to filter trends, price movements, and indicators in real time, providing personalized high-probability trade setups. Also offers backtesting functionality to validate strategies.",
+      "key_features": [
+        "Real-time stock screener (trends, price action, indicator filters)",
+        "AI-based trade setup recommendations",
+        "Strategy backtesting",
+        "Formal brokerage service based on SEBI license (obtained December 2026)"
+      ],
+      "tech_stack_or_innovation": "AI/machine learning-based pattern recognition and real-time data processing",
+      "target_customer": "Retail traders in India, particularly day traders and swing traders",
+      "business_model": "Premium subscription (Pro plan) + brokerage fees (post broker service launch)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Trackk is a comprehensive investment platform targeting young investors, with a broader user base and larger seed funding. In contrast, Tradomate specializes in trading analysis."
+        },
+        {
+          "comparison": "SAHI is a high-speed execution platform offering trading in F&O, equities, ETFs, etc. on a single screen, already providing broker services. Tradomate differentiates through its analysis features."
+        },
+        {
+          "comparison": "Mochatrade specializes in US stock token trading, so it has limited direct competition with Tradomate, which focuses on the Indian market."
+        }
+      ],
+      "key_differentiator": "Integrates AI-based screening and backtesting in one platform, and has recently secured an SEBI license to enhance credibility.",
+      "moat": "SEBI license, accuracy of AI models, personalized recommendation system based on user data",
+      "competitive_position_summary": "As an AI-specialized platform in the Indian trading analysis market, it is at an early stage but is strengthening its market position through license acquisition and recent funding."
+    },
+    "trending_reason": {
+      "summary": "In December 2026, it attracted attention by securing a $2.5M (approx. KRW 3.6B) seed investment led by Roots Ventures, along with an SEBI securities broker license. The increase in retail traders in India and growing demand for AI-based investment tools are key growth drivers.",
+      "catalysts": [
+        "Acquisition of license from SEBI, India's securities market regulator (2026-12-26)",
+        "Seed investment of $2.5M from Roots Ventures (2026-12-28)",
+        "Surge in number of retail traders in India and rising demand for AI-based analysis tools"
+      ],
+      "growth_metrics": "Employee count increased 120% year-over-year from 2025 (15 → 33, est.)"
+    },
+    "funding": {
+      "total_raised_note": "Including previous pre-seed/seed round of $0.48M, total raised is $3M (est.)",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Exact size is $2.5M; some sources report the same $2.5M"
+      },
+      "funding_history": [
+        null,
+        {
+          "note": "Previous seed round in December 2024"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The Indian retail trading market has approximately 10M active traders as of 2025, with an estimated annual growth rate of over 15%.",
+      "market_trend": "The number of day traders in India is surging, and with stricter SEBI regulations, the need for reliable AI-based analysis tools is growing.",
+      "growth_potential": "With a broker license, it can expand from an analysis platform to a full-fledged broker, creating significant potential to generate both premium subscription and fee-based revenue.",
+      "risks": [
+        "Trust issues regarding the accuracy of AI-based recommendations",
+        "Potential changes in SEBI regulations",
+        "Intensifying competition (SAHI, Trackk, and other major players)"
+      ],
+      "risk_mitigation": "The SEBI license has partially mitigated regulatory risk, and the company focuses on ensuring accuracy through continuous improvement of AI models and updates based on user feedback."
+    },
+    "related_links": [
+      {
+        "title": "Tradomate official website"
+      },
+      {
+        "title": "LinkedIn page"
+      }
+    ],
+    "editor_pick_comment": "In the Indian day trader market, hybrid players like Tradomate that blur the line between 'analysis tool' and 'broker' are likely to emerge as winners."
+  },
+  "wondermind-2026": {
+    "tagline": "Indonesia's after-school AI + offline small-group learning platform",
+    "category": [
+      "EdTech",
+      "AI Education",
+      "After-School Education"
+    ],
+    "headquarters": {
+      "country_ko": "Indonesia"
+    },
+    "founders": [
+      {
+        "background": "Over 15 years of experience in the education and training industry"
+      }
+    ],
+    "team_highlights": "The management team, including founder Elon Han, has an average of over 15 years of experience in the education industry in Singapore and China.",
+    "product": {
+      "summary": "An after-school education platform for Indonesian primary and secondary students that combines offline small-group classes with AI adaptive learning.",
+      "problem_statement": "The Indonesian after-school education market suffers from a lack of high-quality services and cost issues.",
+      "solution": "Adds AI-based personalized learning to small offline classes to provide an effective learning experience.",
+      "key_features": [
+        "Offline small-group classes (1:4–6)",
+        "AI adaptive learning system",
+        "English, Chinese, math, and science curriculum",
+        "Offline centers in Jakarta and Tangerang"
+      ],
+      "tech_stack_or_innovation": "Provides personalized learning paths using a self-developed AI adaptive learning engine",
+      "target_customer": "Indonesian elementary and middle school students",
+      "business_model": "Tuition-based paid service"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "While competitors are online-focused platforms, WonderMind is an offline+AI hybrid"
+        },
+        {
+          "comparison": "Mainly focused on online video lectures"
+        }
+      ],
+      "key_differentiator": "Combination of offline small-group classes and AI adaptive learning, simultaneously providing offline social interaction and AI personalization",
+      "moat": "Local offline infrastructure (6 centers in Jakarta and Tangerang), accumulated learning data, and an experienced local team",
+      "competitive_position_summary": "Differentiating with a hybrid model in the Indonesian after-school education market, growing rapidly"
+    },
+    "trending_reason": {
+      "summary": "Announced a multi-million dollar Series A investment on December 28, 2026. Funds will be used to expand offline centers and advance the AI platform.",
+      "catalysts": [
+        "Accelerating digital transformation of the Indonesian education market",
+        "Increasing demand for AI-based adaptive learning",
+        "Recovery of demand for offline education"
+      ],
+      "growth_metrics": "87 employees (64.2% increase YoY), operating over 6 offline centers in Jakarta and Tangerang"
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "total_raised_note": "Seed round amount undisclosed, Series A is estimated to be multi-million dollars",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "Specific amount not disclosed",
+        "lead_investor": "Undisclosed"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Indonesia's K12 private education market is estimated at approximately $10B in 2025, with the online and hybrid segments growing rapidly",
+      "market_trend": "Hybrid models combining AI-based personalized learning and offline education are gaining attention",
+      "growth_potential": "High growth potential due to Indonesia's young demographic structure and increasing education spending",
+      "risks": [
+        "Cost burden from offline expansion",
+        "Intensifying local competition",
+        "Potential regulatory changes"
+      ],
+      "risk_mitigation": "Capital-efficient operations, cost reduction through AI technology, and building local partnerships"
+    },
+    "related_links": [
+      null,
+      {
+        "title": "163.com article"
+      }
+    ],
+    "editor_pick_comment": "It remains to be seen whether a hybrid model that combines offline cram schools with AI will succeed in Indonesia. The key will be how the founding team's experience in the Chinese education market creates synergy with localization."
+  },
+  "applied-impact-robotics-2026": {
+    "tagline": "A company building industrial robots that inspect crude oil storage tanks without shutting them down.",
+    "category": [
+      "Industrial Robots",
+      "Non-Destructive Testing",
+      "Oil and Gas"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Expert in robotics and automation",
+        "notable_achievement": "Led the development of patented sludge-penetrating robot technology"
+      },
+      {
+        "background": "Executive in industrial equipment and energy sectors",
+        "notable_achievement": "Led the company's transition to commercialization and successfully raised Series A funding"
+      }
+    ],
+    "team_highlights": "Of the estimated 14 total employees, 57% are technical staff, and many engineers are from Virginia Tech.",
+    "product": {
+      "summary": "An autonomous robot that inspects the interior of crude oil storage tanks without shutdown, penetrating sludge and sediment to examine the tank bottom plate.",
+      "problem_statement": "Traditional crude oil storage tank inspection requires emptying the tank and human entry, causing days to weeks of downtime and exposing workers to serious safety hazards from oil vapors and sludge.",
+      "solution": "A compact autonomous robot deployed directly into the tank, navigating beneath the viscous sludge layer to perform non-destructive testing such as ultrasonic thickness measurement. It enables inspection without stopping tank operation, reducing downtime costs by over 90%.",
+      "key_features": [
+        "Traction system capable of penetrating sludge and sediment",
+        "Real-time data transmission and AI-based defect analysis",
+        "Intrinsically safe design for safe operation in hazardous environments",
+        "Combined remote control and autonomous driving modes"
+      ],
+      "tech_stack_or_innovation": "Patented coupling mechanism and propulsion system effectively navigate through sticky sludge accumulated on the tank bottom for inspection. The robot's posture control and acoustic sensor fusion technology are key.",
+      "target_customer": "Storage tank operators and inspection service companies at crude oil terminals, refineries, and petrochemical plants.",
+      "business_model": "Offered as robot hardware sales and inspection services (Robot as a Service, RaaS). Initial market entry via service model, with a planned transition to equipment sales model at scale."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Provides similar tank internal inspection robots, but Square Robot uses unmanned submersibles (ROVs) specialized for water or light liquids. Applied Impact Robotics excels in viscous sludge environments."
+        },
+        {
+          "comparison": "Integrates tank cleaning, inspection, and data analysis with strength in AI-based predictive maintenance. Applied Impact Robotics is more specialized in sludge-penetrating hardware."
+        },
+        {
+          "comparison": "Specializes in wall-crawling robots for floating roof tanks, limiting applicable tank types. Applied Impact Robotics focuses on bottom plate inspection."
+        }
+      ],
+      "key_differentiator": "It is the first commercial robot in the industry capable of actually penetrating high-viscosity sludge layers to inspect the tank bottom plate. Competitors are mostly limited to clear liquid environments or tank wall inspection.",
+      "moat": "Patents on sludge-penetrating mechanisms, preemptive safety certifications through field trials with oil majors, and accumulated know-how based on real on-site data.",
+      "competitive_position_summary": "Holds a dominant position in the niche yet essential area of inspecting sludge-laden crude oil storage tanks. First-mover advantage is critical as the market is still in its early stages."
+    },
+    "trending_reason": {
+      "summary": "On December 7, 2026, announced $5M Series A funding and secured its first commercial customer, gaining attention due to tightening safety regulations and digital transformation demand in the oil and gas industry.",
+      "catalysts": [
+        "Strengthened OSHA regulations on oil vapor exposure drive demand for unmanned inspection.",
+        "Mandatory periodic inspection of aging crude oil storage tanks and pressure to reduce inspection costs.",
+        "Series A funding enables product development and sales team expansion for commercialization."
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Includes Series A $5M, Seed $1.5M, and grants $1.9M. Total amounts vary across sources; $8.4M is the sum of individual rounds.",
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "note": "Seed round; details are undisclosed"
+        },
+        null,
+        null,
+        {
+          "amount": "Undisclosed",
+          "note": "Specific amount undisclosed; Chrysalix Venture Capital participated"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global crude oil storage tank inspection market estimated at over $2B. SAM: Approximately 100,000 tanks subject to mandatory periodic inspection in North America and the Middle East. SOM: Target of 1,000 tank inspection contracts within 5 years.",
+      "market_trend": "Adoption of unmanned inspection robots is accelerating at global refineries and petrochemical plants to optimize worker safety and operational uptime. In particular, aging storage tanks in the U.S. are driving a surge in replacement and inspection demand.",
+      "growth_potential": "Although an early market, it shows an estimated annual growth rate of over 20%. Applied Impact Robotics, as the first to commercialize sludge-penetrating inspection, is expected to hold a first-mover advantage for 1–2 years.",
+      "risks": [
+        "Long sales cycles due to stringent safety approval processes from oil majors.",
+        "Potential development and market entry of similar robots by existing maintenance companies (e.g., TechCorr).",
+        "Possible reduction in facility investment budgets during crude oil price downturns."
+      ],
+      "risk_mitigation": "Already completed Proof of Concept (PoC) with multiple oil majors and has an engineering team specialized in regulatory compliance. Additionally, adopting a service model besides hardware sales lowers customers' initial investment burden."
+    },
+    "related_links": [
+      {
+        "title": "Applied Impact Robotics Official Website"
+      }
+    ],
+    "editor_pick_comment": "It is impressive that the robot proves it can replace the most inefficient and dangerous inspection site—crude oil storage tanks. This is a good example of how an industrial robotics startup can carve a niche in a traditional market like oil and gas."
+  },
+  "newtype-industries-2026": {
+    "tagline": "A defense AI company that digitizes artillery radio voice into AI to assist commanders' decisions.",
+    "category": [
+      "Defense AI",
+      "Artillery Command and Control",
+      "Voice Recognition"
+    ],
+    "headquarters": {
+      "country_ko": "South Korea"
+    },
+    "founders": [
+      {
+        "background": "Graduated from Korea Military Academy (66th class). Served as an artillery officer for 12 years (discharged as Major). While commanding a self-propelled howitzer unit, he directly witnessed the inefficiency of the radio voice fire request system and decided to start a company. Completed the regular course at the U.S. Army Artillery School in 2014, and after participating in the ROK-U.S. Combined Fire Operations in 2017, he learned technology in the private sector, worked at Myungsin Information & Communication's in-house venture, and spun off in June 2025.",
+        "notable_achievement": "A 12-year veteran artillery officer, with combat experience participating in response operations during the Cheonan sinking and the Yeonpyeong Island shelling."
+      }
+    ],
+    "team_highlights": "The core team consists of former active-duty officers from front-line units. Members include an infantry specialist who retired alongside the founder from KMA, a retired colonel who served as a communications officer for 24 years, and an American lawyer who handled U.S. Forces Korea weapons systems. A key strength is that most of the product-building team has actual battlefield experience.",
+    "product": {
+      "summary": "BARBARA is software that uses AI to convert voice fire requests from forward observers via radio into digital target information in real time and transmit it to the fire direction center. It automates steps previously handled manually, dramatically shortening the observe-strike decision cycle. It is interoperable with the U.S. military standard tactical system ATAK (Android Tactical Assault Kit). An additional product, MARIO, an AI-based multi-drone reconnaissance platform, is also under development.",
+      "problem_statement": "In modern artillery operations, when forward observers report target information by voice over radio, the process of manual recording and assessment at the fire direction center causes delays, information omissions, and transcription errors. Even though artillery has a range of tens of kilometers, fire requests still depend on radio and manual recording, creating a contradiction.",
+      "solution": "BARBARA receives radio voice in real time, uses AI voice recognition to extract digital target information (azimuth, distance, target type, etc.), and automatically processes it to support commander decision-making. This accelerates the 'kill chain' from observation to target processing to strike decision to fire execution.",
+      "key_features": [
+        "Real-time digital conversion of radio voice (AI voice recognition-based)",
+        "ATAK (Android Tactical Assault Kit) integration",
+        "Operable in offline environments",
+        "Domain-specific AI optimized for artillery fire direction procedures (e.g., ADP 3-09)",
+        "Automatic conversion to U.S. and ROK military standard tactical data formats"
+      ],
+      "tech_stack_or_innovation": "Developed proprietary voice recognition AI specialized for military radio environments (high noise, compressed voice, military terminology). The technical core is learning the audio quality and specialized terminology of tactical radio networks, which are difficult for general commercial voice recognition APIs to handle. Also adopted an edge AI architecture that operates independently on the battlefield without relying on civilian cloud services.",
+      "target_customer": "ROK Army artillery units (brigade-level and below tactical echelons), U.S. military and NATO allied artillery units, defense contractors (system integrators), and national militaries requiring operational deployment, such as Ukraine.",
+      "business_model": "Software license sales and maintenance contracts. In addition to supply through military force modernization projects, direct sales to foreign defense ministries are being pursued. The goal is to transition to a regular procurement contract after completing demonstrations for the U.S. military."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Dominant in data analysis and command decision platforms (Gotham), but not specialized in artillery radio voice; focuses on large-scale organizations and high-value contracts."
+        },
+        {
+          "comparison": "Provides AI-based battlefield management systems (Lattice), but lacks voice recognition features specialized for artillery fire control; strong mainly in drone and C2 systems."
+        },
+        {
+          "comparison": "A U.S. startup developing a voice-based military operations interface (Anura). Most similar positioning to BARBARA, but not yet a product specialized for artillery fire control."
+        },
+        {
+          "comparison": "Provides AI-based signals intelligence (SIGINT) and document processing solutions for the U.S. Department of Defense, but not specialized in voice processing for artillery tactical echelons."
+        }
+      ],
+      "key_differentiator": "The founder and core team are all former active-duty artillery and communications officers, so problem definition and product design are based on actual battlefield experience. Compared to competitors, the company precisely targets the front-line niche of 'brigade-level and below tactical echelons,' and has secured real combat data through U.S. military demonstrations and a battle experiment with Ukraine's 92nd Brigade, which is a key differentiator.",
+      "moat": "Key moats include real combat data secured in the closed domain of military radio networks and specialized training of voice recognition models, integration experience with U.S. and NATO standard systems (ATAK), and high entry barriers from defense licensing and security regulations.",
+      "competitive_position_summary": "The company has preempted a specific niche—'artillery tactical echelon voice processing'—that large players like Palantir and Anduril do not cover in the global defense AI market. Although small in scale, it holds an unrivaled position in speed of real-world validation and overseas expansion."
+    },
+    "trending_reason": {
+      "summary": "With a pre-Series A investment led by Strong Ventures in December 2026, the company is accelerating overseas expansion, including establishing a Finland subsidiary and conducting U.S. military demonstrations. Amid a surge in global defense AI demand since the Russia-Ukraine war, the company attracted attention as the first South Korean startup to conduct a battle experiment with a Ukrainian unit. Investment in South Korean defense and drone startups from January to November 2026 reached KRW 402.2B, an all-time high.",
+      "catalysts": [
+        "December 2026: Pre-Series A led by Strong Ventures (cumulative KRW 2.2B)",
+        "December 2026: Established Finland subsidiary as a bridgehead into the NATO market",
+        "Demonstrated BARBARA and MARIO at the U.S. Army Field Artillery School's Fires Symposium 2026",
+        "Completed battle experiment with Ukraine's 92nd Brigade (first South Korean startup)",
+        "Selected for the Ministry of SMEs and Startups' TIPS R&D project (approx. KRW 800M over 2 years)"
+      ],
+      "growth_metrics": "Cumulative investment raised: KRW 2.2B (approx. $1.5M). Total investment in South Korean defense and drone startups from January to November 2026 was KRW 402.2B, up from the previous year. Specific revenue and user numbers are undisclosed.",
+      "media_mentions": [
+        {
+          "source": "Chosun Biz",
+          "title": "[Startup] From soldier's words to fire direction center... Newtype Industries' Defense AI"
+        },
+        null,
+        {
+          "source": "Seoul Economic Daily"
+        },
+        {
+          "source": "Maeil Business Newspaper"
+        },
+        {
+          "source": "Money Today",
+          "title": "Defense AI Created by Frontline Veterans... Secured KRW 2.2B in 'Ammunition' in Just 1.5 Years of Founding"
+        },
+        {
+          "title": "[AI Leaders] Newtype: 'In Defense AI, Product Competitiveness Matters More Than Technology'"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "Approx. KRW 2.2B",
+      "total_raised_note": "TIPS R&D grant (approx. KRW 800M over 2 years) is a government subsidy separate from equity investment. Multiple sources agree on the KRW figure.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "The round size and valuation have not been disclosed. Led by Strong Ventures, with existing investor Bluepoint Partners reportedly participating."
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Led by Bluepoint Partners. Estimated as a seed investment when spinning off from Myungsin Information & Communication's in-house venture."
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "Led by Strong Ventures. Cumulative investment reached KRW 2.2B ($1.5M), but the specific amount of this round has not been disclosed."
+        },
+        {
+          "amount": "Approx. KRW 800M",
+          "note": "Selected for the Ministry of SMEs and Startups' TIPS (Tech Incubator Program for Startups). R&D funding over 2 years. Government subsidy separate from equity investment.",
+          "lead_investor": "Ministry of SMEs and Startups"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global defense AI market expected to grow from approx. $9B in 2025 to $38B in 2030, CAGR 27%. SAM: Estimated at approx. $1.5B for NATO allied artillery command and control (C2) software. SOM: Initial penetration target for ROK, U.S., and some NATO artillery tactical echelons estimated at $5M–10M annually.",
+      "market_trend": "Since the Russia-Ukraine war, the importance of precision artillery strikes using drones and AI has surged. NATO members are increasing defense spending to over 2% of GDP and accelerating adoption of AI-based C2 systems. Nordic countries like Finland and Denmark are competitively offering incentives, such as supporting local entity establishment, to attract defense AI startups. In 2026, investment in South Korean defense startups reached KRW 402.2B, an all-time high.",
+      "growth_potential": "Growth is possible through three pillars: ROK military force modernization projects, U.S. military procurement contracts, and exports to NATO allies. Notably, as the first case of the U.S. military demonstrating South Korean defense software, it is expected to have a strong reference effect for other allies. The Finland subsidiary will be used as a hub for NATO market entry.",
+      "risks": [
+        "Risk of delayed revenue recognition due to long procurement cycles in the defense market (spanning several years)",
+        "Potential for direct competition with large defense AI companies like Palantir and Anduril",
+        "Market entry barriers due to military security and export regulations (e.g., ITAR)",
+        "Limited domestic market in South Korea—sustained growth is difficult with only domestic artillery force modernization projects"
+      ],
+      "risk_mitigation": "Reduced dependence on the domestic market by targeting global markets (U.S. military demonstrations, Finland subsidiary, Ukraine battle experiment) from the start. Clearly defined a 'niche positioning' (voice processing for brigade-level and below tactical echelons) to differentiate from competitors, and maintains product differentiation through domain expertise of the veteran team. TIPS government grants alleviate early R&D burden."
+    },
+    "related_links": [
+      {
+        "title": "Newtype Industries Official Website"
+      },
+      {
+        "title": "Chosun Biz Startup UP article (2026.11.14)"
+      },
+      {
+        "title": "Moneytoday pre-A investment article (2026.12.23)"
+      },
+      {
+        "title": "ZDNet Korea AI Leaders interview (2026.07.20)"
+      }
+    ],
+    "editor_pick_comment": "The only defense AI startup in South Korea founded by a former artillery officer that simultaneously conducts U.S. military demonstrations and a battle experiment in Ukraine. As the first case of NATO members seeking to attract South Korean defense startups, the company's expansion into Finland carries significance beyond simple overseas expansion."
+  },
+  "forward-deployed-2026": {
+    "tagline": "A defense startup providing real-time chemical threat detection technology for military and security sites.",
+    "category": [
+      "Defense",
+      "Chemical Detection"
+    ],
+    "headquarters": {
+      "country_ko": "Australia"
+    },
+    "founders": [
+      {
+        "background": "Business development experience in the military/defense sector."
+      },
+      {
+        "background": "Experience in tech startups and chemical sensor research."
+      },
+      {
+        "background": "Optical/sensor technology engineer."
+      }
+    ],
+    "team_highlights": "Two of the three founders serve as CTO and Head of Growth; three of the four total team members are founders.",
+    "product": {
+      "summary": "Develops DINGO, a portable chemical threat detection platform that identifies and alerts on gases, vapors, and aerosols in real time.",
+      "problem_statement": "Existing chemical detection equipment is large, heavy, requires expert use, has high false-positive rates, or requires consumables. Rapid and accurate on-site detection in military/security settings is difficult.",
+      "solution": "DINGO is compact, lightweight, and consumable-free, allowing flexible deployment with soldiers, robot platforms, or fixed points. It identifies chemical substances in seconds and provides color-coded alerts.",
+      "key_features": [
+        "Based on Cavity Ring-Down Spectroscopy (CRDS).",
+        "No consumables or expert training required.",
+        "Two software modes: Operator and Expert.",
+        "Product lineup includes DINGO Tactical, DINGO Lab, and DINGO Decon."
+      ],
+      "tech_stack_or_innovation": "Core technology is CRDS (Cavity Ring-Down Spectroscopy), enabling differentiation of chemicals over a wide concentration range and minimizing false-positive rates.",
+      "target_customer": "Ministries of Defense, Special Operations Command (SOCOM), CBRND agencies, and security agencies (military, police, fire departments).",
+      "business_model": "Equipment sales and maintenance contracts, government R&D agreements (CRADA), and supply contracts."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Focused mainly on indoor mapping/robot platforms and spatial awareness, not chemical detection."
+        },
+        {
+          "comparison": "Specializes in military robots/exoskeletons; chemical detection capabilities are limited compared to DINGO."
+        },
+        {
+          "comparison": "Focuses on industrial robot grippers/sensors; not directly competing in defense or chemical detection."
+        }
+      ],
+      "key_differentiator": "CRDS technology enables compact, lightweight, consumable-free design, immediate field use, and non-expert operation via Operator mode.",
+      "moat": "Already engaged in contracts and trials in all three AUKUS nations (Australia, US, UK), building trust with governments and military. Secured field feedback through participation in Dragon Shield 2026 for special forces.",
+      "competitive_position_summary": "Still in the early market stage, but leveraging early contracts and government collaboration in AUKUS countries to gain first-mover advantage. Strengths include specialized chemical detection technology and flexible deployment options compared to competitors."
+    },
+    "trending_reason": {
+      "summary": "Gaining attention in the defense sector by securing consecutive contracts and trial opportunities in the three AUKUS nations (Australia, US, UK). Notably, it received official funding with a A$1M seed investment from Innovation Victoria and Swinburne University in October 2026.",
+      "catalysts": [
+        "Expansion of AUKUS partnership: strengthened cooperation with defense ministries of Australia, US, and UK.",
+        "Participation in Dragon Shield 2026 (SOCOM-hosted CBRN defense experiment) in 2026.",
+        "CRADA signed with the U.S. Army DEVCOM Chemical Biological Center (September 2026)",
+        "Participation in Tech23 deep-tech event in 2026, networking with government and industry."
+      ],
+      "growth_metrics": "A small team of 4 people but secured contracts in all three AUKUS countries. Completed A$1M seed investment as of October 2026."
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global CBRN defense market is estimated at approx. $20B in 2025, with the portable chemical detection equipment segment growing to several billion dollars.",
+      "market_trend": "Increasing demand for CBRN threat response with strengthening military alliances like AUKUS; rising demand for compact, lightweight sensors for drones and robots.",
+      "growth_potential": "Currently an early-stage team of 4, but has laid a growth foundation with early contracts in AUKUS countries. Future scale-up of production and entry into additional countries are key.",
+      "risks": [
+        "High dependence on government budgets due to the nature of the defense sector.",
+        "Small team lacks capacity for large-scale production and distribution.",
+        "Technology and price competition from rivals in overseas markets like the US and UK."
+      ],
+      "risk_mitigation": "Secures technology validation and trust through government joint R&D agreements (CRADA); expands market access via AUKUS network; potential for production partnerships."
+    },
+    "related_links": [
+      {
+        "title": "Forward Deployed Official Website"
+      },
+      {
+        "title": "LinkedIn Company Page"
+      }
+    ],
+    "editor_pick_comment": "Riding the geopolitical momentum of AUKUS precisely, but the real test is whether a 4-person team can handle global defense contracts."
+  },
+  "meine-electric-2026": {
+    "tagline": "An iron-air battery company that enables stable 24-hour use of solar and wind power.",
+    "category": [
+      "Long-duration energy storage",
+      "Iron-air battery"
+    ],
+    "headquarters": {
+      "country_ko": "India"
+    },
+    "founders": [
+      {
+        "background": "Previous career details not confirmed; presumed to be a young founder.",
+        "notable_achievement": "Founded India’s first iron-air battery long-duration storage company with support from IRENA, ARAI-AMTIF, and TechnoServe."
+      },
+      {
+        "background": "Detailed history not confirmed."
+      }
+    ],
+    "team_highlights": "22 members including VP Testing & Validation Utkarsh Kambli and VP Engineering Harsh Barde.",
+    "product": {
+      "summary": "A long-duration energy storage system that discharges for 12–24 hours using only iron, air, and water. Unlike lithium-ion batteries, it is non-flammable and recyclable, with a target long-duration storage cost of $0.05/kWh.",
+      "problem_statement": "Solar and wind power output fluctuates greatly with weather, but lithium-ion batteries, optimized for under 4 hours of discharge, struggle to fill long gaps during the night or cloudy days.",
+      "solution": "Developing iron-air batteries capable of 12–24 hours of continuous discharge to stabilize renewable energy output on a daily cycle.",
+      "key_features": [
+        "FCLD (Fast Charge Long Discharge) technology: independently verified for 6-hour charge followed by 18-hour discharge.",
+        "Non-flammable, non-toxic materials (iron + air + water)",
+        "Target storage cost of $0.05/kWh (LCOS basis)",
+        "Recyclable, no rare earths needed"
+      ],
+      "tech_stack_or_innovation": "An FCLD (Fast Charge Long Discharge) iron-air cell designed and manufactured locally in India. The 6-hour charge, 18-hour discharge cycle was verified through Customised Energy Solutions.",
+      "target_customer": "Indian central and state power utilities (e.g., NTPC), industrial captive power plants, and renewable energy developers.",
+      "business_model": "System sales and operations & maintenance (O&M) contracts for utilities."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Ore Energy (Germany)",
+          "comparison": "An ETH Zurich spin-off that raised €38M in Series A in 2024, targeting up to 100 hours of discharge, aiming for longer storage than Meine."
+        },
+        {
+          "name": "Iron Energy AG (Switzerland)",
+          "comparison": "Developing high-temperature iron-air batteries; signed a strategic partnership with Fischer in September 2026."
+        },
+        {
+          "name": "Form Energy (US)",
+          "comparison": "The most advanced iron-air battery company, with 100-hour discharge; raised $40M in 2023. Later stage than Meine."
+        },
+        {
+          "name": "Inlyte Energy (US)",
+          "comparison": "Iron-sodium battery targeting commercial, industrial, and utility sectors; secured NYSERDA support in November 2026."
+        },
+        {
+          "name": "Sthyr Energy (India)",
+          "comparison": "Founded by IIT Madras alumni; zinc-air battery, a different chemistry."
+        },
+        {
+          "name": "Proteon Energy (India)",
+          "comparison": "Specializes in peak power with its proprietary FeRON iron-air hybrid pack; founded in 2024."
+        }
+      ],
+      "key_differentiator": "A low-cost, fast-charging iron-air battery tailored for the India and APAC markets, with a collaboration pathway with local utilities secured through NTPC demonstration.",
+      "moat": "Patented FCLD (Fast Charge Long Discharge) technology, manufacturing based on local supply chains, and funding and certification advantages from government RDI support.",
+      "competitive_position_summary": "Relatively early stage compared to global leaders like Form Energy, but as India’s first iron-air battery startup, has high potential to capture the local market."
+    },
+    "trending_reason": {
+      "summary": "On December 24, 2026, secured ₹25 crore (approx. $3M) from the Indian government's RDI (R&D and Development Incentive) scheme for battery demonstration and scale-up. In August of the same year, began a utility demonstration pilot at NTPC's Simhadri thermal power plant. The Indian government's renewable energy storage mandate (e.g., 4-hour storage obligation) is rapidly opening the market.",
+      "catalysts": [
+        "2026-12-24 ₹25 crore RDI grant (central government)",
+        "2026-08 NTPC Simhadri demonstration pilot launched",
+        "Acceleration of Indian government's ESS (Energy Storage System) mandate policy",
+        "Soaring demand for long-duration storage due to renewable energy variability"
+      ],
+      "growth_metrics": "Approx. $15M in annual revenue as of 2026 (est.), 22 employees"
+    },
+    "funding": {
+      "total_raised_note": "Including the RDI grant of ₹25 crore (approx. $3M), total is approx. $4.085M",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "The RDI of ₹25 crore (approx. $2.7M) is a government grant/incentive, separate and not a typical seed investment size."
+      }
+    },
+    "market_outlook": {
+      "tam_sam_som": "India's renewable energy storage market is projected to reach about 200 GWh by 2030 (IEC), with long-duration (6+ hours) storage expected to account for 30–40%. Meine's addressable market is estimated at about 50 GWh for utility and industrial long-duration storage.",
+      "market_trend": "Since 2025, the Indian government has mandated 4+ hours of storage for new renewable projects, and is discussing expanding to 6+ hours in 2026. Also, with a 500 GW renewable energy target by 2030, storage needs are surging.",
+      "growth_potential": "Iron-air batteries can achieve price competitiveness through low-cost raw materials (iron, water, air) and safety. If $0.05/kWh is achieved in the short term, they could replace coal power.",
+      "risks": [
+        "Lack of technical large-scale production verification (pilot stage)",
+        "Global competitors like Form Energy and Ore Energy with greater capital and patent advantages",
+        "Possibility that falling lithium-ion prices could dilute the long-duration storage advantage"
+      ],
+      "risk_mitigation": "Secured collaboration channels with government and public enterprises through NTPC demonstration and RDI; differentiated by focusing on low cost and safety rather than next-generation systems; reduced tariff and logistics risks through local production in India."
+    },
+    "related_links": [
+      {
+        "title": "Meine Electric official website"
+      },
+      {
+        "title": "LinkedIn company page"
+      }
+    ],
+    "editor_pick_comment": "As India’s first iron-air battery startup, it is noteworthy that it has secured both government RDI funding and a local anchor through NTPC demonstration. Although it started later than global competitors, it has a solid launchpad within India’s large protected market."
+  },
+  "naysor-2026": {
+    "tagline": "A climate tech startup producing black pellets from palm oil waste as a coal alternative.",
+    "category": [
+      "Biomass Energy",
+      "Resource Circulation",
+      "Climate Tech"
+    ],
+    "headquarters": {
+      "country_ko": "South Korea"
+    },
+    "founders": [
+      {
+        "role": "CEO",
+        "background": "Former investment associate at Bluepoint Partners. Leveraging experience in discovering tech startups, he directly embarked on technology commercialization.",
+        "notable_achievement": "Served as an investment associate for multiple deep tech startups at Bluepoint Partners"
+      }
+    ],
+    "team_highlights": "Conducting joint research with Professor Udin Hasanudin’s team at Universitas Lampung, Indonesia. Received torrefaction technology from Dr. Hogyeong Choi’s team at the Korea Institute of Energy Research (KIER).",
+    "product": {
+      "summary": "NAYSOR produces black pellets, a solid fuel alternative to coal, by linking two byproducts from Indonesian palm oil mills: empty fruit bunches (EFB) and palm oil mill effluent (POME). It washes EFB with POME to create pre-treated feedstock with reduced inorganic content, then processes it using torrefaction technology transferred from KIER.",
+      "problem_statement": "In Indonesia, the world’s largest palm oil producer, tens of millions of tons of EFB are generated annually, but high moisture and inorganic content make it difficult to use as fuel. POME from the same mills releases methane during treatment, posing an environmental burden. Meanwhile, coal-fired power plants, cement manufacturers, and steel mills are seeking stable baseload fuel alternatives to coal amid decarbonization pressure.",
+      "solution": "By connecting two byproducts from the same mill, black pellets are produced through a single pre-treatment and torrefaction process. In the pre-treatment stage, POME is used to wash EFB, reducing ash content without separate chemicals or high-temperature, high-pressure equipment. The subsequent torrefaction increases calorific value and yields a solid fuel with physical properties similar to coal.",
+      "key_features": [
+        "EFB pre-treatment using POME — no need for separate chemicals or high-temperature, high-pressure equipment",
+        "Torrefaction technology secures calorific value comparable to coal",
+        "Improved ash deposition and corrosion issues compared to conventional biomass",
+        "Can be co-fired or fully fired in power plants without modification"
+      ],
+      "tech_stack_or_innovation": "The core technology is a pre-treatment process that washes EFB with POME to remove inorganic components (K, Cl, etc.), co-developed with researchers at Universitas Lampung and pending patent. The subsequent stage uses a direct-contact pyrolysis reactor technology developed by KIER, transferred under license. Biomass directly contacts high-temperature gas for heat transfer, offering higher energy efficiency and shorter processing times than conventional drying and carbonization equipment.",
+      "target_customer": "Domestic and international coal-fired power plants, cement manufacturers, steel mills, and other industrial facilities using coal as a base fuel. Initially targets the Japanese biomass fuel market as its first export destination.",
+      "business_model": "B2B fuel supply model. Builds a pilot production facility at an Indonesian palm oil mill to produce black pellets and exports to overseas biomass fuel markets (primarily Japan). Plans to expand product lines to biochar and agricultural materials in the medium to long term."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Publicly listed UK company producing wood-based 'CoalSwitch' pellets. Uses forestry byproducts rather than palm oil byproducts and owns proprietary torrefaction technology."
+        },
+        {
+          "comparison": "Company producing TG2 pellets from palm oil EFB via washing and steam explosion. Overlaps with NAYSOR in feedstock (EFB) and end market, but pre-treatment methods differ."
+        },
+        {
+          "comparison": "Palm oil mill in Sabah, Malaysia, producing its own EFB black pellets. Unlike NAYSOR, it follows a vertically integrated model where the producer itself manufactures the fuel."
+        },
+        {
+          "comparison": "Swedish wood pellet manufacturer, acquired in 2024. Its feedstock is limited to forestry byproducts, differing from NAYSOR’s use of palm oil byproducts in sourcing."
+        }
+      ],
+      "key_differentiator": "NAYSOR has independently developed a pre-treatment process linking two byproducts (EFB + POME) from the same palm oil mill. Using wastewater to wash feedstock without additional chemicals or energy input reduces ash content at a cost advantage over competitors. The combination of technology from a Korean public research institute and a research network with an Indonesian university is another differentiator.",
+      "moat": "Patent-pending POME-based EFB pre-treatment, exclusive license for KIER’s torrefaction technology, joint research network with Universitas Lampung, and the founder’s deep tech commercialization experience from Bluepoint Partners are key barriers.",
+      "competitive_position_summary": "NAYSOR is at a very early (Seed) stage, pre-commercialization. While the global biomass pellet market has many established players, few startups possess an integrated pre-treatment and torrefaction process specialized for palm oil byproducts. Proving production stability and cost competitiveness at the pilot facility will be a critical inflection point for its market position."
+    },
+    "trending_reason": {
+      "summary": "NAYSOR raised seed investment from Bluepoint Partners in December 2026 (amount undisclosed). That same month, it received biomass pyrolysis technology from KIER, drawing attention as a case of public research commercialization. Throughout 2026, it quickly built a local base by signing an LOI with Indonesia’s National Research and Innovation Agency (BRIN), being selected as a KOICA CTS Seed 0 outstanding enterprise, and reaching the Top 3 in the Circular Economy Track at CIIC 2026.",
+      "catalysts": [
+        "December 2026: Seed investment from Bluepoint Partners",
+        "December 2026: Technology transfer of biomass pyrolysis from Korea Institute of Energy Research (KIER)",
+        "October 2026: Reached the Top 3 finals of the Circular Economy Track at CIIC 2026",
+        "July 2026: Signed LOI with Indonesia’s National Research and Innovation Agency (BRIN) for black pellet testing and development",
+        "April 2026: Discussed Korea-Indonesia green energy cooperation with Indonesia’s Ministry of Energy and Mineral Resources (ESDM)",
+        "February 2026: Selected as a KOICA CTS Seed 0 outstanding enterprise"
+      ],
+      "growth_metrics": "A very early-stage startup with no revenue yet. As of 2026, it is at the stage of building a pilot production facility in Indonesia. Specific performance metrics have not been disclosed.",
+      "media_mentions": [
+        {
+          "source": "Money Today",
+          "title": "'Developing alternative fuel from palm oil byproducts'... NAYSOR attracts Bluepoint investment"
+        },
+        {
+          "source": "Edaily",
+          "title": "[VC's Pick] 'Sprout companies' targeting global markets... Seed investment boom at year-end"
+        },
+        {
+          "source": "Asia Economy",
+          "title": "NAYSOR attracts seed investment from Bluepoint... Resource utilization of Indonesian palm oil byproducts"
+        },
+        {
+          "source": "VentureSquare",
+          "title": "NAYSOR turns Indonesian palm oil byproducts into industrial fuel... Attracts seed investment from Bluepoint"
+        },
+        {
+          "source": "Korea Economic Daily",
+          "title": "NAYSOR receives seed investment from Bluepoint... Turns palm oil byproducts into fuel"
+        },
+        {
+          "source": "Herald Economy"
+        },
+        {
+          "source": "Platum",
+          "title": "NAYSOR, a company creating coal alternative fuel from palm oil byproducts, attracts seed investment from Bluepoint"
+        },
+        {
+          "title": "Climate tech startup NAYSOR receives seed investment from Bluepoint Partners"
+        },
+        null,
+        {
+          "source": "VentureSquare (English)"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "total_raised_note": "Seed investment size not disclosed. Bluepoint Partners is confirmed as the sole investor.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "Bluepoint Partners invested alone. Proceeds will be used to build a pilot production facility at an Indonesian palm oil mill.",
+        "lead_investor": "Bluepoint Partners"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "lead_investor": "Bluepoint Partners"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM: Global coal market (approx. $1T in 2025) — steam coal for power generation and industry. SAM: Global biomass pellet market (approx. $15B in 2025) — black pellets from palm oil byproducts. SOM: Initial target is a minority share of Japan’s biomass power generation fuel market (approx. 20M tons annually).",
+      "market_trend": "Global decarbonization regulations are accelerating the co-firing transition at coal power plants. Demand for biomass fuel is steadily increasing in Japan, South Korea, and the EU. Japan, in particular, is expanding biomass power capacity as part of its plan to increase renewable energy’s share to 36–38% by 2030. The Indonesian government also promotes energy utilization of palm oil byproducts through supportive policies.",
+      "growth_potential": "NAYSOR’s black pellets offer advantages over conventional wood pellets, including fewer ash issues and similar physical properties to coal, enabling co-firing without facility modifications. Indonesia generates tens of millions of tons of EFB annually, ensuring stable feedstock supply. If successful in entering the Japanese market after pilot verification, sales on the order of hundreds of thousands of tons per year are feasible. In the medium to long term, expansion into the biochar market (linked to carbon removal credits) is possible.",
+      "risks": [
+        "Continuous production stability and target cost achievement at the pilot facility have yet to be verified",
+        "Obtaining international certifications (e.g., ISCC, SGS) for black pellets may take time",
+        "A decline in international coal prices could weaken the price competitiveness of biomass fuel",
+        "Regulatory and permitting risks in Indonesia",
+        "ESG risks associated with the palm oil industry (e.g., deforestation) could negatively affect the biomass fuel market"
+      ],
+      "risk_mitigation": "Cooperation channels with Indonesia’s Ministry of Energy and Mineral Resources (ESDM) and National Research and Innovation Agency (BRIN) help mitigate regulatory risks. The KOICA program also provides a local network asset. The torrefaction technology, transferred from KIER, has been validated, reducing technology risk. The Japanese market, with high biomass fuel demand and government support policies, is suitable as an initial market."
+    },
+    "related_links": [
+      {
+        "title": "NAYSOR official website (Korean)"
+      },
+      {
+        "title": "NAYSOR official website (English)"
+      },
+      {
+        "title": "THE VC - NAYSOR company info"
+      }
+    ],
+    "editor_pick_comment": "As a case where a former investment associate directly jumped into technology commercialization, the speed of fund execution and local pilot facility construction will be a measure of actual business capability."
+  },
+  "grokalp-h2cnt-2026": {
+    "tagline": "A clean materials company that converts methane into carbon nanotubes for batteries.",
+    "category": [
+      "Carbon nanotubes",
+      "Battery materials",
+      "Hydrogen"
+    ],
+    "headquarters": {
+      "city": "Jodhpur",
+      "country_ko": "India"
+    },
+    "founders": [
+      {
+        "role": "Founder",
+        "background": "A researcher from IIT Delhi with years of research in catalysis and nanomaterials.",
+        "notable_achievement": "Commercialized patented technology in collaboration with IIT Delhi's FITT."
+      }
+    ],
+    "product": {
+      "summary": "Developed technology to produce low-cost hydrogen and high-purity multi-walled carbon nanotubes from methane or biogas feedstock. The MWCNTs are processed into a conductive paste for lithium-ion battery cathodes, improving battery performance.",
+      "problem_statement": "CNTs are essential for increasing energy density and charging speed of lithium-ion batteries, but conventional CNT production is costly and has limited supply chains. Methane emissions are a major source of greenhouse gases but are not effectively utilized.",
+      "solution": "GroKalp uses a proprietary fluidized bed reactor to decompose methane and biogas, synthesizing high-purity MWCNTs at low cost. The CNTs are dispersed and supplied as a conductive additive for battery electrodes.",
+      "key_features": [
+        "Production of high-purity multi-walled carbon nanotubes from methane/biogas",
+        "Proprietary fluid bed reactor technology reduces production costs",
+        "Supplies CNT dispersion (paste) directly to battery customers"
+      ],
+      "tech_stack_or_innovation": "The process of synthesizing CNTs via methane decomposition in a fluid bed reactor has low energy consumption, enables continuous production, and allows the recovery of hydrogen as a byproduct.",
+      "target_customer": "Lithium-ion battery manufacturers (especially for EVs), battery material companies, defense and aerospace sectors",
+      "business_model": "Sells MWCNT dispersion (paste) and CNT powder, alongside hydrogen sales."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "A Bangalore-based Indian startup that also produces CNTs from methane emissions, but founded in 2014, it is in an earlier stage than GroKalp and has smaller production scale."
+        },
+        {
+          "comparison": "An Estonian company that produces carbon nanomaterials and graphite from CO₂. It handles various carbon materials beyond CNTs and has strengths in the European market."
+        },
+        {
+          "comparison": "A Canadian startup that uses photocatalysis to convert methane into CNTs and hydrogen. The technology differs and it was founded in 2025, earlier stage."
+        },
+        {
+          "comparison": "A Thailand-based startup that produces graphene and CNTs from methane and carbon dioxide. Targets the Southeast Asian market."
+        }
+      ],
+      "key_differentiator": "Uses methane directly as low-cost feedstock to produce CNTs, with hydrogen as a byproduct. Also developing specialized applications for the Indian domestic market and defense/aerospace sectors.",
+      "moat": "Proprietary fluid bed reactor technology and patents secured through collaboration with IIT Delhi, plus capability to source low-cost feedstock (methane/biogas).",
+      "competitive_position_summary": "Still in early stage (8 employees), but gained attention as India's first methane-derived CNT startup after seed funding from YourNest. Smaller scale than global peers but has potential to leverage local market and defense demand."
+    },
+    "trending_reason": {
+      "catalysts": [
+        "YourNest Venture Capital's seed investment announcement (2026-12-10)",
+        "Announcement of collaboration with IIT Delhi's FITT"
+      ],
+      "summary": "In December 2026, the company raised a seed investment of approx. ₹600M (approx. KRW 950M) from YourNest Venture Capital. It is drawing attention as the first institutional investment in an Indian startup producing CNTs from methane."
+    },
+    "funding": {
+      "total_raised_note": "According to press reports, single seed round size / Cr",
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global CNT market is estimated at approx. $5B in 2026, with battery CNTs being the largest growth driver. The Indian battery materials market is growing rapidly with EV adoption.",
+      "market_trend": "Demand for CNT conductive additives is surging due to high-performance EV batteries, and the need for alternatives to the CNT supply monopoly (OCSiAl etc.) is growing.",
+      "growth_potential": "High growth potential driven by India's EV/battery manufacturing policies and defense localization requirements. Additionally, stricter regulations on methane emissions are a positive factor.",
+      "risks": [
+        "Still at pilot scale production; mass production and quality consistency need verification",
+        "Competition from global CNT leaders (OCSiAl, LG Chem, etc.)",
+        "Volatility in methane feedstock supply"
+      ],
+      "risk_mitigation": "Technology advancement through IIT Delhi collaboration, securing alternative feedstocks like biogas, and creating initial demand through defense contracts."
+    },
+    "related_links": [
+      {
+        "title": "GroKalp H2CNT Homepage"
+      },
+      {
+        "title": "GroKalp H2CNT LinkedIn"
+      }
+    ],
+    "editor_pick_comment": "The CNT market is effectively a monopoly by OCSiAl, but this team's strategy is to use low-cost methane for price competitiveness. Whether they can first break into the Indian defense niche is worth watching."
+  },
+  "nanotrix-2026": {
+    "tagline": "A company making memory-on-processor chips that lower AI inference costs",
+    "category": [
+      "Semiconductors",
+      "AI Infrastructure"
+    ],
+    "headquarters": {
+      "city": "Shanghai",
+      "country_ko": "China"
+    },
+    "founders": [
+      {
+        "background": "Ph.D. in Electronic Engineering from Tsinghua University; formerly a senior engineer at Samsung Electronics' memory design team",
+        "notable_achievement": "Published 5 papers at the International Solid-State Circuits Conference (ISSCC)"
+      }
+    ],
+    "product": {
+      "summary": "NanoTrix's 'memory-on-processor' architecture, which integrates memory and computation into a single chip, eliminates the data movement bottleneck in AI inference and reduces power consumption by over 70%.",
+      "problem_statement": "In conventional AI accelerators, memory and processor are separate, and the time and power spent on data movement account for 60–80% of total inference cost.",
+      "solution": "Its 3D V-CIM (Compute-in-Memory) technology, which stacks compute units directly on top of memory cells, increases bandwidth by 10x and reduces latency to one-fifth.",
+      "key_features": [
+        "3D stacked SRAM-based compute-in-memory",
+        "Power per token below 0.3mW during LLM inference (approx. 1/3 of competitors)",
+        "Software stack that runs existing PyTorch/TensorFlow models without modification"
+      ],
+      "tech_stack_or_innovation": "Proprietary 3D V-CIM architecture and dedicated compiler",
+      "target_customer": "Cloud data center operators, edge AI service providers, autonomous driving robot companies",
+      "business_model": "Chip licensing + reference board sales. First customers are three Chinese cloud companies (mass production scheduled for 2027)."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "Reexen Technology (China)",
+          "comparison": "Reexen also develops SRAM-based compute-in-memory, but NanoTrix gains an edge in bandwidth through its 3D stacking approach."
+        },
+        {
+          "name": "Ternell (South Korea)",
+          "comparison": "Ternell focuses on reducing area and power with T-SRAM (Ternary SRAM), while NanoTrix focuses on compute integration."
+        }
+      ],
+      "key_differentiator": "Memory bandwidth is more than 2x higher than competitors thanks to 3D stacking technology, and compatibility with existing AI frameworks is maximized.",
+      "moat": "Proprietary 3D V-CIM design IP, over 20 patent applications, and exclusive technology collaboration with Tsinghua University lab.",
+      "competitive_position_summary": "Among Chinese CIM startups, it is the fastest to approach mass production, and it differentiates itself with a different approach from global CXL-based memory expansion solutions (e.g., XCENA)."
+    },
+    "trending_reason": {
+      "summary": "On December 28, 2026, it announced it raised several hundred million yuan (approx. $40M est.) in Pre-A and Pre-A+ rounds to accelerate mass production of its memory-on-processor chip.",
+      "catalysts": [
+        "Explosive increase in data center demand for AI inference cost reduction",
+        "Leveraging the Chinese government's semiconductor self-sufficiency policy, collaborating with local fabs to target mass production in the first half of 2027."
+      ],
+      "growth_metrics": "After launching prototypes in 2025, conducted PoCs with 10 customers, secured pre-orders for initial volume of 50K units (est.)."
+    },
+    "funding": {
+      "total_raised": "Approx. CNY 360M",
+      "total_raised_note": "Sum of Pre-A and Pre-A+ rounds. Based on press release. At an exchange rate of 1 yuan = $0.14, approx. $50M.",
+      "valuation_estimate": "$150M (est.)",
+      "latest_round": {
+        "amount": "Approx. 200M yuan"
+      },
+      "funding_history": [
+        {
+          "amount": "Approx. 160M yuan"
+        },
+        {
+          "amount": "Undisclosed",
+          "note": "January 2025, Tsinghua University Venture Fund participated."
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "Global AI semiconductor market $350B (as of 2026), of which the inference memory solution market is approx. $80B.",
+      "market_trend": "Data center power consumption exceeds 3% of total IT power, driving surging demand for efficient AI acceleration. CIM chips that interface with various accelerators via standard interfaces like CXL/USB are gaining attention.",
+      "growth_potential": "Signed agreements with China's three largest cloud companies, targeting sales of over 100K units annually at mass production in 2027. Expected to surpass 100M yuan in revenue by 2028.",
+      "risks": [
+        "Uncertainty in 3D stacking process yield",
+        "Intensified competition from large fabless (IDM) companies launching CIM products",
+        "Equipment procurement risk due to US-China semiconductor export controls"
+      ],
+      "risk_mitigation": "Partnerships with verified 12-inch fabs in China (e.g., Hua Hong Semiconductor), building patent barriers with proprietary core design IP."
+    },
+    "related_links": [
+      {
+        "title": "NanoTrix Official Website"
+      },
+      {
+        "title": "Sina Finance article: Meituan invests in Reexen"
+      }
+    ],
+    "editor_pick_comment": "The most aggressive among Chinese CIM startups in approaching mass production. With no collaboration with global big tech, the key is whether it can grow on domestic demand alone."
+  },
+  "tianqu-xingmai-2026": {
+    "tagline": "Company making optoelectronic I/O interconnect chips for AI clusters",
+    "category": [
+      "Semiconductors",
+      "Data Center Infrastructure"
+    ],
+    "headquarters": {
+      "country_ko": "China"
+    },
+    "founders": [
+      {
+        "background": "Former Senior Engineer at Marvell's Optical Communications Division",
+        "notable_achievement": "Led development of 800G optical modules while at Marvell"
+      },
+      {
+        "background": "Former Team Leader at Huawei's Silicon Photonics Lab",
+        "notable_achievement": "Holds over 20 patents on 3D integrated optoelectronic chips from Huawei"
+      }
+    ],
+    "team_highlights": "Of the ~30 core team members, 70% are PhD-level engineers from Marvell, Huawei, and Inphi",
+    "product": {
+      "summary": "Tianqu Xingmai develops hybrid optoelectronic I/O interconnect chips for high-speed data transmission within AI data center GPU clusters. The chip reduces power consumption by 60% and increases bandwidth by 4x compared to traditional electrical signal-based interconnects.",
+      "problem_statement": "In large-scale AI training clusters, data transfer between GPUs is a bottleneck, and electrical signal-based connections suffer from severe power consumption and physical distance limitations. In clusters with over 100K GPUs, interconnect power accounts for 30% of total power.",
+      "solution": "It places an ultra-fast optoelectronic conversion chip based on silicon photonics near the GPU package to transmit data directly as optical signals. Integrating microring resonators and wavelength division multiplexing (WDM) inside the chip, it transmits 1.6Tbps over a single optical fiber.",
+      "key_features": [
+        "Achieves power consumption below 1pJ/bit through on-chip optoelectronic conversion",
+        "1.6Tbps bandwidth per single fiber (8 wavelengths × 200Gbps)",
+        "Ultra-compact form factor (5×5mm) that can be placed right next to the GPU package",
+        "Maintains pin compatibility with existing electrical interconnects"
+      ],
+      "tech_stack_or_innovation": "Combines silicon photonics, microring resonators, and 3D heterogeneous integration packaging to solve the high cost and low yield issues of conventional CPO (Co-Packaged Optics). It secures over 90% yield with its self-developed optical design automation tool.",
+      "target_customer": "Hyperscale data centers (AWS, Microsoft Azure, Google Cloud, Alibaba Cloud) and AI semiconductor companies (NVIDIA, AMD, Intel). Initial customers are Chinese Tier-1 CSPs and domestic/international AI chip startups.",
+      "business_model": "Chip IP licensing + reference design provision; mass production outsourced to foundry (TSMC 7nm). Sample release expected in H1 2027."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "LightLink (China)",
+          "comparison": "LightLink started earlier in optoelectronic I/O solutions and has raised over RMB 1.5B (approx. $200M), but Tianqu Xingmai claims to lead in chip yield and power efficiency."
+        },
+        {
+          "name": "nEye (USA)",
+          "comparison": "nEye develops MEMS-based optical circuit switches and has reached Series C. Tianqu Xingmai differentiates by specializing in GPU direct-attach chips rather than switches."
+        },
+        {
+          "name": "Ayar Labs (USA)",
+          "comparison": "Ayar Labs raised over $100M in a 2024 Series C for its TeraPHY™ optical I/O chiplet. Tianqu Xingmai is still at an early stage but targets lower cost and higher integration."
+        }
+      ],
+      "key_differentiator": "Ultra-compact optoelectronic chiplet that can be placed right next to GPU cores, plus proprietary yield management technology, reducing cost by 40% compared to conventional CPO.",
+      "moat": "Know-how in microring resonator manufacturing on silicon photonics processes and 3D integrated packaging patents (10 filed, 3 granted). Core engineers have mass production experience from Huawei and Marvell.",
+      "competitive_position_summary": "As the AI interconnect market grows rapidly, Tianqu Xingmai is considered the most likely candidate in China to mass-produce optoelectronic I/O chips the fastest. However, the gap with global leader Ayar Labs remains significant."
+    },
+    "trending_reason": {
+      "summary": "On December 22, 2026, it attracted $14.9M (approx. KRW 20.5B) in seed investment, drawing attention in the AI data center interconnect market. This signals that optoelectronic I/O technology is on the verge of commercialization.",
+      "catalysts": [
+        "GPU counts in AI training clusters exceeding 100K make solving interconnect bottlenecks essential",
+        "Chinese government policy to foster domestic semiconductor technology boosts investment in local silicon photonics startups",
+        "NVIDIA and AMD actively participate in optoelectronic interconnect standardization discussions in H2 2026"
+      ],
+      "growth_metrics": "After the seed round, headcount doubled from 20 to 45 (as of Q4 2026). Negotiating contracts with first three customers after sample release in 2027.",
+      "media_mentions": [
+        {
+          "title": "Optoelectronic I/O chip startup 'Tianqu Xingmai' raises $149M in seed funding"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised_note": "This is the seed round single amount; convertible notes or grants are not included.",
+      "valuation_estimate": "$60M (est.)"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The overall AI data center interconnect semiconductor market is projected to grow to $12B by 2027. Among that, the optoelectronic I/O chip market is estimated at $3B. Tianqu Xingmai's initial target is the $500M market for Chinese CSPs.",
+      "market_trend": "As GPU cluster sizes grow exponentially, electrical interconnects are hitting limits; the industry is shifting toward CPO/OIO (Optical I/O). Industry standardization efforts accelerated in 2026.",
+      "growth_potential": "Targeting all three major Chinese CSPs as customers by 2028 after first product launch in 2027. Global expansion expected after 2029.",
+      "risks": [
+        "Stabilizing silicon photonics mass production yield may take time",
+        "Possible restricted access to foundries due to US semiconductor export controls on China",
+        "Intensifying competition with global leaders like Ayar Labs"
+      ],
+      "risk_mitigation": "Established partnerships with alternative foundries in China (SMIC, Hua Hong Semiconductor) to replace TSMC. Owns core IP to bypass regulations. Yield management software minimizes process variation."
+    },
+    "related_links": [
+      {
+        "title": "36kr Article - Seed Round Coverage"
+      }
+    ],
+    "editor_pick_comment": "Optoelectronic I/O is gaining attention as the next-generation bottleneck solver for AI infrastructure. Tianqu Xingmai is a case of a team with mass production experience in China moving most aggressively. Although there is a technology gap with global leaders, given Chinese CSPs' preference for domestic solutions, it could achieve faster-than-expected results in B2B sales."
+  },
+  "weifan-2026": {
+    "tagline": "A semiconductor startup building AI chips specialized for industrial robots",
+    "category": [
+      "Semiconductor",
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "headquarters": {
+      "country_ko": "China"
+    },
+    "founders": [
+      {
+        "background": "Previously served as semiconductor design team lead at Horizon Robotics",
+        "notable_achievement": "Led the architecture design of Horizon Robotics' AI chip for autonomous driving"
+      },
+      {
+        "background": "PhD in Electronic Engineering from Tsinghua University, expert in AI accelerator design",
+        "notable_achievement": "Published multiple papers on low-power AI chips at IEEE international semiconductor conferences"
+      }
+    ],
+    "team_highlights": "The core team consists of engineers from Horizon Robotics, Cambricon, and Black Sesame Technologies, with a total R&D headcount of over 50.",
+    "product": {
+      "summary": "Weifan is developing a ultra-low-latency AI inference chip called Quadrant. It is embedded in robots to handle real-time object recognition, path planning, and grasping functions at sub-watt power levels.",
+      "problem_statement": "Current AI chips for robots are based on general-purpose GPUs, which consume high power and have long latency, making stable real-time decision-making in industrial settings difficult.",
+      "key_features": [
+        "Ultra-low power implementation at 0.5W–2W",
+        "Simultaneous processing of stereo vision, LiDAR, and inertial measurement unit (IMU) data",
+        "Built-in hardware-level security enclave",
+        "Direct interface support for RTOS (Real-Time Operating System)"
+      ],
+      "tech_stack_or_innovation": "The self-developed 'Phoenix Architecture' leverages spatio-temporal sparsity to skip computation on inactive neurons, maximizing energy efficiency.",
+      "target_customer": "Manufacturers and system integrators of collaborative robots (cobots), logistics robots, and humanoid robots",
+      "business_model": "Chip licensing and module sales, plus an SDK for edge-side model optimization",
+      "solution": "Weifan designs a dedicated neural processing unit (NPU) for robot motion control, delivering the same performance as conventional GPUs at less than one-tenth of the power consumption."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "They focus on autonomous driving, while Weifan focuses on industrial robots, differentiating on power efficiency"
+        },
+        {
+          "comparison": "They emphasize cloud AI chips, while Weifan is dedicated to edge robots"
+        },
+        {
+          "comparison": "GPU-based with high performance but relatively high power consumption"
+        }
+      ],
+      "key_differentiator": "Hardware-software integrated design that directly interfaces with the robot's real-time control loop",
+      "moat": "12 patent applications related to the Phoenix Architecture (under review in China) and joint development agreements with robot manufacturers",
+      "competitive_position_summary": "Although in early stage, it is gaining attention in the domestic and international robot chip market due to its differentiated positioning."
+    },
+    "trending_reason": {
+      "summary": "On December 7, 2026, Weifan closed a seed round amounting to tens of billions of yuan (undisclosed amount) with participation from Yanchuang Group and a subsidiary of Leju Robotics. This marks an unusual direct investment from a robot manufacturer into a startup, validating its business viability.",
+      "catalysts": [
+        "Acceleration of China's government policies to foster the 'Robot + AI' industry",
+        "40% year-on-year increase in China's collaborative robot shipments in H2 2026",
+        "Expanding local chip demand due to global semiconductor supply chain diversification"
+      ],
+      "growth_metrics": "Prototype chip (as of Q1 2026) achieved a 99.2% success rate during a live demonstration of real-time gripping tasks. Currently has pilot agreements with three robot manufacturers.",
+      "media_mentions": [
+        {
+          "title": "Chip startup 'Weifan' dreaming of robot brains raises seed round"
+        }
+      ]
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "total_raised_note": "The seed round amount is only known as 'tens of billions of yuan' (approximately hundreds of millions of yuan range)",
+      "valuation_estimate": "$30M–$60M (est.)",
+      "latest_round": {
+        "amount": "Undisclosed",
+        "note": "The investment amount is estimated to be tens of billions of yuan (approx. KRW 1.4B–14B)"
+      },
+      "funding_history": [
+        {
+          "amount": "Undisclosed"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "TAM $1.2B (2026 global AI chip market for industrial robots), SAM $300M (collaborative and logistics robots in China), SOM $40M (target within 3 years)",
+      "market_trend": "China's industrial robot installations maintained the world's largest share in 2026, with ongoing policies to increase local semiconductor self-sufficiency.",
+      "growth_potential": "Expected to grow at a CAGR of 30% from 2025 to 2030. Demand for edge AI chips is projected to explode with the commercialization of humanoid robots.",
+      "risks": [
+        "Lack of large-scale manufacturing experience may pose challenges in achieving initial yield rates",
+        "Potential pricing pressure from global tech giants like NVIDIA in the edge chip market"
+      ],
+      "risk_mitigation": "Strategic collaboration with robot manufacturers like Leju Robotics enables immediate incorporation of real-world data and feedback into products, enhancing market adaptability."
+    },
+    "related_links": [
+      {
+        "title": "36Kr article: 'Chip startup Weifan dreaming of robot brains'"
+      }
+    ],
+    "editor_pick_comment": "The name may be unfamiliar, but the combination of a founding team from Horizon Robotics and strategic investment from a robot manufacturer appears to be a carefully crafted strategy to capture both technology and market."
+  },
+  "tuner-2026": {
+    "tagline": "Analytics and observability platform that ensures voice AI agent reliability",
+    "category": [
+      "Voice AI",
+      "AI Infrastructure"
+    ],
+    "headquarters": {
+      "country_ko": "United Kingdom"
+    },
+    "founders": [
+      {
+        "background": "Software engineering background; prior experience in Voice AI agent QA automation",
+        "notable_achievement": "Selected for Alchemist Accelerator"
+      },
+      {
+        "background": "Product leadership experience"
+      },
+      {
+        "background": "Technical leader"
+      }
+    ],
+    "team_highlights": "Team of 11, distributed across Egypt (45%) and the UK (27%), with 45% in technical roles",
+    "product": {
+      "summary": "Tuner is an all-in-one analytics and observability platform for monitoring, measuring, and improving voice AI agents. It offers various features such as CLI, CI/CD integration, test suites, compliance checkers, and a diagnostic agent (MCP).",
+      "problem_statement": "Voice AI agents combine prompts, workflows, tool calls, and models, so a change in one part can reintroduce old bugs. Most teams deploy after a few manual tests and lack quantitative quality standards.",
+      "solution": "Tuner ensures voice agent reliability through scenario-based automated testing, CI/CD pipeline integration, real-time call analysis and diagnostics, and compliance checks.",
+      "key_features": [
+        "Scenario-based automated voice testing",
+        "CLI and CI/CD integration (e.g., GitHub Actions)",
+        "Test suite: batch execution of grouped scenarios",
+        "Compliance checker (34 built-in checklists)",
+        "Diagnostic Agent V2: MCP-based call analysis and fix suggestions",
+        "PLG (product-led growth) model"
+      ],
+      "tech_stack_or_innovation": "Diagnostic agent based on MCP (Model Context Protocol), supports various Voice AI stacks including Vapi, Retell, ElevenLabs, LiveKit, Pipecat, Dograh",
+      "target_customer": "B2B startups operating their own voice AI agents, and AI engineering teams at enterprises",
+      "business_model": "PLG, usage-based pricing (est.)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "E2E Networks (est.)",
+          "comparison": "India-based AI infrastructure startup, lacks Tuner's voice-agent-specific analytics and observability features"
+        },
+        {
+          "comparison": "Call center AI analytics; Tuner is more technical and developer-focused"
+        }
+      ],
+      "key_differentiator": "Voice-agent-specific CI/CD pipeline automation, automated compliance checks, and MCP-based diagnostic agent that identifies bug causes and suggests fixes",
+      "moat": "Integration with multiple Voice AI platforms, proactive compliance readiness (e.g., EU AI Act), and developer-experience-focused product",
+      "competitive_position_summary": "First mover in voice agent observability, early market capture with relatively few competitors"
+    },
+    "trending_reason": {
+      "summary": "On December 6, 2026, the company raised a $1.5M pre-seed round and conducted a five-day 'Launch Week' with major product updates (CLI, CI/CD, test suite, compliance checker, Diagnostic Agent V2), drawing market attention.",
+      "catalysts": [
+        "Rapid growth of the voice AI agent market",
+        "Demand for automated compliance verification due to tightening regulations such as the EU AI Act",
+        "A new approach applying traditional software QA methodologies to voice AI"
+      ],
+      "growth_metrics": "LinkedIn followers: 2,256, monthly growth rate: +10%"
+    },
+    "funding": {
+      "total_raised_note": "Pre-seed round",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Includes Alchemist Accelerator investment"
+      },
+      "funding_history": [
+        {
+          "note": "Includes Alchemist Accelerator"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global AI agent observability market is estimated at approx. $1.5B in 2026, projected to grow to $10B+ by 2030. Tuner's SAM is voice AI agent-specific tools, SOM is early adopter companies via PLG.",
+      "market_trend": "As voice AI agents expand into call centers, healthcare, finance, etc., reliability and compliance requirements are increasing.",
+      "growth_potential": "High; quality monitoring is expected to become essential with the rapid growth of the Voice AI market.",
+      "risks": [
+        "Large cloud/monitoring companies (Datadog, New Relic) launching similar features",
+        "Dependence on initial channels in the PLG model",
+        "Stack dependency risk (policy changes from partners like Vapi, Retell, etc.)"
+      ],
+      "risk_mitigation": "Mitigating by supporting multiple Voice AI stacks to spread dependency, and building strong lock-in through a developer community."
+    },
+    "editor_pick_comment": "The era of voice AI agents 'just working' is over. What's notable about Tuner is that it brings the textbook of QA automation to the voice domain for the first time."
+  },
+  "hardshell-2026": {
+    "tagline": "Data security platform that enables enterprises to securely connect sensitive data to AI tools",
+    "category": [
+      "AI Security",
+      "Data Security",
+      "Enterprise Security"
+    ],
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "founders": [
+      {
+        "background": "Expected to graduate from UVA Darden MBA in 2026; won the Virginia Cup",
+        "notable_achievement": "Co-founded Hardshell and led the $5M seed investment round"
+      },
+      {
+        "background": "Ph.D. from UVA, holds Professional Engineer (PE) license, researches AI security",
+        "notable_achievement": "Developed Hardshell's patent-pending platform based on UVA Ph.D. research"
+      }
+    ],
+    "team_highlights": "15 employees, 200% YoY growth. Key hire: Steven Fazzio (former senior data engineer at Indeed and RStudio). Many UVA alumni on the team.",
+    "product": {
+      "summary": "Hardshell is a platform that provides security at the data layer, enabling enterprises to safely use sensitive data with AI systems.",
+      "problem_statement": "Enterprises are hesitant to adopt AI tools like ChatGPT, Claude, and Copilot because inputting internal data into these tools creates data leakage risks.",
+      "solution": "Positioned between existing systems and AI, it applies access controls without moving data, anonymizes personal information, and logs all queries. Data remains in its original location and user permissions stay intact.",
+      "key_features": [
+        "Real-time measurement of data leakage from AI knowledge bases",
+        "Live extraction detection and blocking",
+        "Data hardening capabilities",
+        "Model-agnostic (supports Claude, ChatGPT, Copilot, Gemini, etc.)",
+        "No data migration required",
+        "Audit logging for all queries"
+      ],
+      "tech_stack_or_innovation": "TypeScript, Python, React, TensorFlow, PyTorch, GraphQL, microservices architecture. Patent-pending technology based on UVA Ph.D. research.",
+      "target_customer": "Enterprises that have adopted AI assistants (ChatGPT, Claude, Copilot, Gemini) or are building their own agents.",
+      "business_model": "SaaS subscription (est.)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Boston-based, raised $22M total. Focuses on automatic recovery from data exposure. Hardshell is more specialized in data-layer access control and auditing."
+        },
+        {
+          "comparison": "Governance platform for AI agent data access. Hardshell provides data-layer security for all AI tools, not just agents."
+        },
+        {
+          "comparison": "Strong in shadow AI detection and blocking. Hardshell emphasizes proactive security at the data layer."
+        },
+        {
+          "comparison": "Runtime compliance for regulated industries (insurance, healthcare). Hardshell focuses on data security regardless of industry."
+        },
+        {
+          "comparison": "Focuses on custom enterprise agent security. Hardshell covers all AI tools."
+        },
+        {
+          "comparison": "Data security automation solution. Hardshell differentiates with real-time auditing and extraction detection at the data layer."
+        }
+      ],
+      "key_differentiator": "Combines access controls and real-time auditing at the data layer, integrates with existing systems without data migration, and is model-agnostic.",
+      "moat": "Patent-pending technology from UVA Ph.D. research, rapid headcount growth (200% YoY), early credibility from winning the Virginia Cup.",
+      "competitive_position_summary": "Early-stage (Seed) but gaining attention for its clear positioning in data-layer security and original technology; it aims to capture a niche in the competitive AI security market."
+    },
+    "trending_reason": {
+      "summary": "Noticed for raising $5M in seed funding in December 2026, winning the Virginia Cup, and being named a Tech100 Rising Star. Driven by surging demand for data security as enterprises expand AI adoption.",
+      "catalysts": [
+        "Accelerating enterprise adoption of generative AI increases data leakage risk",
+        "Growing compliance needs due to stricter regulations (e.g., Personal Information Protection Act, HIPAA)",
+        "Increased VC investment in the AI security space"
+      ],
+      "growth_metrics": "15 employees, 200% growth from 2025. Over 1,200 monthly LinkedIn followers."
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global AI security market is estimated to be worth tens of billions of dollars in 2026, with data-layer security emerging as a key segment (est.).",
+      "market_trend": "As enterprise generative AI adoption becomes widespread, demand is exploding for data leakage prevention, regulatory compliance, and AI agent security.",
+      "growth_potential": "As AI adoption continues to expand, the market for data-layer security solutions like Hardshell is expected to see high growth over the next several years.",
+      "risks": [
+        "Entry of large security firms like CrowdStrike and Palo Alto Networks into the AI security market",
+        "Intensifying competition from similar startups like Ray Security and TrustLogix",
+        "Enterprise security budgets may be locked into existing solutions, slowing adoption of new startups"
+      ],
+      "risk_mitigation": "Differentiated technology specialized in the data layer, patents from UVA research, building references through early customer acquisition, and ensuring compatibility with multiple AI platforms."
+    },
+    "related_links": [
+      {
+        "title": "Hardshell Official Website"
+      },
+      {
+        "title": "Seed Round Press Release (EIN Presswire)"
+      },
+      {
+        "title": "Hardshell LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "It is interesting that patent-pending technology born from UVA Ph.D. research is entering the commercialization stage. The key will be whether it can capture the narrow niche of data-layer security first."
+  },
+  "turnleaf-analytics-2026": {
+    "tagline": "A fintech providing inflation prediction data to capital markets",
+    "category": [
+      "Economic Forecasting",
+      "Alternative Data",
+      "Fintech Analytics"
+    ],
+    "headquarters": {
+      "country_ko": "United Kingdom"
+    },
+    "product": {
+      "summary": "A service that offers economic inflation and financial market prediction datasets.",
+      "problem_statement": "Existing economic forecasting models fail to properly reflect complex variable relationships, resulting in low accuracy.",
+      "solution": "Integrates various data sources using machine learning and performs multi-time series forecasting.",
+      "key_features": [
+        "Integration of diverse data sources",
+        "Short-term, medium-term, and long-term inflation forecasting",
+        "Financial market variable analysis"
+      ],
+      "tech_stack_or_innovation": "Machine learning modeling based on scipy, Python, and AMP",
+      "target_customer": "Capital market participants such as hedge funds, asset managers, and investment banks",
+      "business_model": "Subscription-based data licensing"
+    },
+    "competitive_landscape": {
+      "key_differentiator": "A proprietary inflation forecasting approach combining alternative data and machine learning",
+      "moat": "Technical barriers built with proprietary datasets and sophisticated prediction models",
+      "competitive_position_summary": "Still in early stages but demonstrating differentiated value in a niche market."
+    },
+    "trending_reason": {
+      "summary": "In December 2026, it attracted attention by raising a €4.8M Seed investment from Fuel Ventures and BrightCap Ventures.",
+      "catalysts": [
+        "Increased demand for accurate forecasting due to rising inflation volatility",
+        "Growing interest in machine learning-based economic analysis"
+      ]
+    },
+    "funding": {
+      "total_raised_note": "Approx. $5.0M in USD (est.)",
+      "valuation_estimate": "Undisclosed"
+    },
+    "market_outlook": {
+      "tam_sam_som": "Undisclosed",
+      "market_trend": "Demand for economic forecasting is rising due to inflation and geopolitical risks.",
+      "growth_potential": "Rapid growth is expected through customer expansion and diversification of data products.",
+      "risks": [
+        "Weakening differentiation due to intensifying competition",
+        "Need to build trust in model accuracy"
+      ],
+      "risk_mitigation": "Managing risks through continuous R&D and strategic partnerships."
+    },
+    "related_links": [
+      {
+        "title": "Turnleaf Analytics Official Website"
+      },
+      null,
+      {
+        "title": "The Recursive Article"
+      }
+    ],
+    "editor_pick_comment": "Given that the accuracy of inflation forecasting hinges on data originality, it will be interesting to see whether their approach using alternative data resonates in the market."
+  },
+  "trueengage-2026": {
+    "tagline": "All-in-one customer conversation platform based on Genesys Cloud",
+    "category": [
+      null,
+      "Customer Engagement",
+      "Contact Center Solutions"
+    ],
+    "headquarters": {
+      "country_ko": "Poland"
+    },
+    "founders": [
+      {
+        "background": "Alex Wiercinski built years of partner and SI experience in the Genesys Cloud ecosystem. He previously founded a startup 'Live Engage,' which was transformed into TrueEngage.",
+        "notable_achievement": "As an official Genesys Cloud AppFoundry partner, attracted global customers (travel, banking, home appliances, staffing firms) in just two years."
+      }
+    ],
+    "team_highlights": "11–50 employees. In addition to the Warsaw headquarters, has local staff in Mexico and the U.S. Key executives include CTO Piotr Huk, Marketing Director Sebastian Kajzer, and Sales Director Olek Urbanik.",
+    "product": {
+      "summary": "TrueEngage is a B2B SaaS platform built on Genesys Cloud that consolidates customer inquiries from all channels—web, app, kiosk—into a single queue. It enables real-time switching between text, voice, and video interactions.",
+      "problem_statement": "Companies were running their contact centers and digital channels (web chat, app, kiosk) separately, causing fragmented customer experiences, poor operational efficiency, and underutilization of Genesys Cloud's full capabilities.",
+      "solution": "TrueEngage offers web messaging, WebRTC voice/video calls, callback requests, and Facebook Messenger/WhatsApp integration on a single platform. Users can freely switch between text, voice, and video mid-conversation for a true omnichannel experience. Fully integrated with Genesys Cloud, it requires no custom development.",
+      "key_features": [
+        "Web messaging & WebRTC voice/video calls",
+        "Callback requests and Facebook/WhatsApp integration",
+        "In-interaction switching: text ↔ voice ↔ video",
+        "Kiosk-specific call flows (branch-level routing)",
+        "Direct integration with Genesys Cloud's wait time, quality evaluation, and reporting"
+      ],
+      "tech_stack_or_innovation": "An official app listed in the Genesys Cloud AppFoundry marketplace, built on Genesys API and WebRTC. In kiosk scenarios, it supports call flow, real-time queuing, and quality surveys without separate Genesys development.",
+      "target_customer": "Companies using Genesys Cloud (banks, travel agencies, staffing firms, home appliance manufacturers, etc.) and Genesys implementation partners.",
+      "business_model": "Sales through partner channels (no hard-selling sales team). Genesys partners bundle the solution for end customers, and TrueEngage charges on a license or usage basis."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Provides custom chatbot/messaging platforms but with lower integration with Genesys Cloud and no kiosk video switching capability."
+        },
+        {
+          "comparison": "Supports omnichannel communication but is not Genesys Cloud-specific and lacks real-time video switching."
+        }
+      ],
+      "key_differentiator": "The only AppFoundry app optimized exclusively for Genesys Cloud. Text, voice, and video switching happens in a single queue, and kiosk scenarios can leverage all Genesys capabilities (queuing, routing, recording, reporting) without customization.",
+      "moat": "Exclusivity in the Genesys AppFoundry marketplace and reference customers in 30+ countries. The partner-dependent sales structure within the Genesys ecosystem enables rapid expansion.",
+      "competitive_position_summary": "Offers the cleanest all-in-one omnichannel solution for Genesys Cloud customers, with significant headroom as many Genesys customers still rely solely on basic built-in features."
+    },
+    "trending_reason": {
+      "summary": "On December 15, 2026, closed a seed round of $1.5M (approx. KRW 2B). Investors: 24Ventures and Digital Ocean Ventures. Funds will accelerate product development and global expansion, especially in North America and Mexico.",
+      "catalysts": [
+        "Benefiting from Genesys Cloud's global expansion (especially Europe and North America) as an official partner",
+        "Growing corporate investment in omnichannel customer experience",
+        "Rising demand for non-face-to-face and video consultations (kiosks, remote specialists)"
+      ],
+      "growth_metrics": "Customers: global travel group (web chat), European staffing firm (callback/messaging), global home appliance company (video support in 30 countries), major bank (branch kiosk video consulting). Employee count: 11 (+37.5% YoY)."
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "note": "The round was announced in December 2026, but likely closed in July 2026."
+        }
+      ]
+    },
+    "market_outlook": {
+      "market_trend": "Enterprises are migrating from on-premise contact centers to cloud-based platforms (Genesys Cloud, Five9, Talkdesk), with omnichannel and video becoming key requirements.",
+      "growth_potential": "Driven by Genesys Cloud's 30%+ annual revenue growth and partner channel expansion, TrueEngage is likely to reach $1M ARR within 2–3 years.",
+      "risks": [
+        "Platform risk if Genesys launches similar features natively",
+        "Large contact center migration projects have long sales cycles and heavy partner dependency",
+        "Low brand awareness due to early stage"
+      ],
+      "risk_mitigation": "AppFoundry exclusivity and deep integration create barriers to entry even for Genesys itself. Focus on partner training and support improves sales efficiency.",
+      "tam_sam_som": "TAM: Global contact center market (est. $360B in 2025). SAM: Genesys Cloud customers (15K+ companies in 2025). SOM: Approx. 500–1,000 mid-sized to large enterprise customers accessible through Genesys partners."
+    },
+    "related_links": [
+      {
+        "title": "TrueEngage Official Site"
+      },
+      {
+        "title": "LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "A company fully betting on the massive Genesys ecosystem. If it succeeds, it can ride Genesys's growth directly, but the platform risk is equally large. The key question this year is whether the 'sales-less' approach through partner channels actually translates into ARR."
+  },
+  "wippi-2026": {
+    "tagline": "Screenless AI story hardware where kids talk to characters and choose story paths.",
+    "category": [
+      "EdTech",
+      "KidsTech"
+    ],
+    "headquarters": {
+      "country_ko": "India"
+    },
+    "team_highlights": "Sameer Kumar Sinha (Head of Engineering), Rishvi Pragasam (Head of Content), Shubham Sehrawat (Firmware Head), Mueen (Head of Operations). Hired a Principal Product Manager in November 2026.",
+    "product": {
+      "summary": "A screenless AI story player for children aged 4-10. Kids talk to the device, characters respond, and they can choose story developments. It's a Bluetooth speaker form factor; parents can check conversation content and learning stats via a parent app.",
+      "problem_statement": "Prolonged exposure to smartphones or tablets negatively impacts young children's eye health, attention, and creativity. Existing audio stories (audiobooks, podcasts) are not interactive, leading to low engagement. Indian parents are seeking alternatives for a 'safe, screen-free digital experience'.",
+      "solution": "Wippi is hardware with a built-in generative AI voice agent. It lets kids converse in natural language with characters (e.g., Krishna from Ramayana, animal friends) and make choices at story branch points. It transforms passive listening into active play where they 'speak and choose'.",
+      "key_features": [
+        "Screen-free voice interaction (eye protection)",
+        "Character voices and responses tailored to children's developmental stages",
+        "Branching narratives where children choose story developments",
+        "Bluetooth speaker form factor, rechargeable, portable",
+        "Parent dashboard: reports on what topics the child talked about and what values (honesty, kindness, etc.) they learned",
+        "Understands mixed Indian languages (Hindi, English, Hinglish, etc.)"
+      ],
+      "tech_stack_or_innovation": "Voice conversation agent based on large language models, recognition of mixed Hindi-English speech, emotion tone adjustment by age group, offline basic operation support (est.).",
+      "target_customer": "Upper-middle-class Indian families with children aged 4-10 (urban, high digital literacy, parents interested in education). Also selling B2B through schools, kindergartens, and online education channels.",
+      "business_model": "Hardware device sales (standalone, est. INR 1.2M) + premium content subscription (monthly fee, new stories and character updates). Partnered with India's Blinkit quick commerce for delivery channel."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "name": "iCurious AI",
+          "comparison": "Same Bengaluru-based screenless AI companion. Targets ages 4-10, founded by an AIIMS doctor and IIT Kanpur graduate. Received MEITY TIDE 2.0 grant in February 2026. Smaller marketing scale than Wippi, less polished hardware design."
+        },
+        {
+          "name": "Coozie",
+          "comparison": "Based in Kanpur, targets ages 3-12. A plush toy with a button to initiate conversation. Pilot of 100 units ongoing (October 2026). Wippi is specialized in storytelling with a speaker form factor, while Coozie is more toy-like."
+        },
+        {
+          "name": "Jules Stories",
+          "comparison": "UK-based screenless voice storyteller. Raised a £712K Seed round in October 2026. Targets families in the UK, Europe and the US, so its market is separate from Wippi's. Has not yet entered the Indian market."
+        },
+        {
+          "name": "Hey Minie",
+          "comparison": "Based in Andhra Pradesh, voice interactive story platform for ages 5-12. App-based (no hardware) with high accessibility but no hardware lock-in effect like Wippi. Founded 2025, no funding info yet."
+        },
+        {
+          "name": "Bondu",
+          "comparison": "India-based AI toy. Raised $5.3M seed in October 2025 (Boost VC, Makers Fund). Larger investment than Wippi, strong Silicon Valley connections. However, Wippi is more specialized in Indian languages and storytelling."
+        },
+        {
+          "name": "Miko",
+          "comparison": "Leading Indian AI robot. Raised up to Series C, global sales. Wippi differentiates with simpler, lower-cost hardware lowering price barrier."
+        },
+        {
+          "name": "Kanoki",
+          "comparison": "Small AI companion in 6cm pendant form. Ages 6+. Published November 2026. Focuses on emotional care. Wippi's core is storytelling."
+        }
+      ],
+      "key_differentiator": "Stories and characters optimized for Indian local culture (e.g., Ramayana, Diwali greetings) and languages (mixed Hindi/English), plus the simplicity of the speaker form factor.",
+      "moat": "1) Know-how in embedding Indian-specific content IP (mythology, folk tales, value education) into AI. 2) Partnerships with local distribution networks like Blinkit. 3) Tech stack optimizing generative AI models for hardware edge.",
+      "competitive_position_summary": "India's screenless edutainment market is fragmented, but Wippi has secured early leadership with three advantages: a $1.2M seed round in August 2026, local character IP, and quick commerce distribution. However, global expansion plans remain unclear."
+    },
+    "trending_reason": {
+      "summary": "Growing parental concern over screen time combined with increased accessibility of generative AI voice technology has made 'screenless AI kids devices' a hot category in the Indian startup ecosystem. Wippi raised a $1.2M seed round in August 2026, gaining attention as an early mover in this trend.",
+      "catalysts": [
+        "$1.2M seed funding in August 2026 (12 Flags, Warmup Ventures, Ventana Ventures, Ruvento Ventures)",
+        "Listed on Blinkit quick commerce (October 2026)",
+        "Launched hardware product within 24 months, grew to 30-person team (+150% YoY)",
+        "Hired Principal Product Manager and other key executives"
+      ],
+      "growth_metrics": "30 employees (+150% YoY). LinkedIn followers: 15,959. Exact sales volume and revenue as of December 2026 are undisclosed.",
+      "media_mentions": [
+        {
+          "source": "LinkedIn (Wippi official page)"
+        },
+        {
+          "source": "Inc42 (unofficial source, est.)"
+        },
+        {
+          "source": "LinkedIn (Wippi official page)"
+        },
+        {
+          "source": "LinkedIn (Wippi official page)"
+        }
+      ]
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "note": "Angel / Seed round"
+      },
+      "funding_history": [
+        {
+          "note": "Angel / Seed round"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "India's edtech market size is approx. $7.5B in 2026 (est.), within which the screenless/audio-based kids segment is growing rapidly. Wippi's immediately addressable SAM is approx. 20 million urban households (est.)",
+      "market_trend": "Indian parents' preference for digital detox, government tightening of screen time guidelines, declining costs of generative AI voice technology, and development of offline distribution infrastructure like ONDC.",
+      "growth_potential": "India's population aged 4-10 is approx. 180 million (est.), so just 1% penetration could sell 1.8 million units. Expanding overseas (Southeast Asia, Middle East) would increase TAM by 5x.",
+      "risks": [
+        "Hardware manufacturing and logistics risk: unstable component supply chain in India, currency volatility",
+        "AI voice safety risk: if inappropriate content is generated for children, regulatory and trust collapse",
+        "Big company entry: if Reliance, Google, etc. launch similar products, Wippi may be outfunded",
+        "Technical limitations: maintaining AI voice quality offline, accuracy of multilingual/accent recognition"
+      ],
+      "risk_mitigation": "Strengthen content filtering and parent monitoring app, lightweight offline edge AI models, long-term contracts with local manufacturers, and partnerships with government/schools to build trust.",
+      "tam_sam_som_source": "Estimate"
+    },
+    "related_links": [
+      {
+        "title": "Wippi Official Website"
+      },
+      {
+        "title": "Wippi LinkedIn Page"
+      }
+    ],
+    "editor_pick_comment": "Wippi has already embodied the lesson that screenless kids devices will fail in India if they don't authentically capture local culture, as shown by its use of Ramayana characters."
+  },
+  "routerplus-2026": {
+    "tagline": "A marketplace that connects AI model inference via a single API and offers it at optimal prices.",
+    "category": [
+      "AI Infrastructure",
+      "LLM Routing",
+      "Inference Marketplace"
+    ],
+    "headquarters": {
+      "country_ko": "USA"
+    },
+    "founders": [
+      {
+        "background": "Y Combinator F26 batch founder"
+      },
+      {
+        "background": "Y Combinator F26 batch founder"
+      }
+    ],
+    "team_highlights": "Approximately 4 employees total (est.), including 2 founders. Engineering-focused team.",
+    "product": {
+      "summary": "RouterPlus is an AI inference marketplace that connects various LLM inference providers through a single API, allowing users to choose the optimal model at the cheapest price.",
+      "problem_statement": "AI teams face increasing complexity in managing more LLM providers (OpenAI, Anthropic, open-source hosting, etc.), issuing and integrating API keys per model, and comparing costs and performance. With the rapid increase in open-source models, it's difficult to determine which model is best and most cost-effective for a specific task.",
+      "solution": "RouterPlus provides access to over 100 providers and hundreds of models (LLM, multimodal, search, image generation, etc.) with a single API key compatible with OpenAI. Users can compare cost, latency, and performance of each model, and select the best model through rule-based or automatic routing. It also operates a 'Time Window Inference' marketplace that trades idle GPU time.",
+      "key_features": [
+        "Access 400+ models via a single API (total number of models not disclosed)",
+        "OpenAI-compatible API (can be connected without modifying existing code)",
+        "Automatic model routing and cost optimization",
+        "Time Window Inference: Reserve providers' idle GPU time at up to 65% discount",
+        "Unified billing and data compliance support"
+      ],
+      "tech_stack_or_innovation": "A proprietary routing engine measures latency, cost, and availability of each provider in real time and selects the optimal path. Time Window Inference is a novel pricing model that efficiently utilizes idle GPU resources.",
+      "target_customer": "Startups building AI applications and AI/ML engineering teams at enterprises, especially those quickly experimenting with multiple models or running cost-sensitive production environments.",
+      "business_model": "Usage-based pricing (per-token fee). Time Window Inference is transaction fee-based (est.)."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "From YC S26. Offers an inference service that guarantees token SLA regardless of hardware via a distributed GPU cloud, up to 90% cheaper than AWS. More infrastructure-level than RouterPlus."
+        },
+        {
+          "comparison": "Founded in 2025. Similar 'managed AI gateway' providing access to multiple models via a single API with policy-based routing. Similar in scale and market exposure, but RouterPlus is an early-stage YC batch company."
+        },
+        {
+          "comparison": "Open-source model-exclusive serverless inference platform offering over 50,000 models. Community-driven. RouterPlus combines a wider range of providers (commercial + open-source) with marketplace trading features."
+        },
+        {
+          "comparison": "Unified inference and orchestration layer for building AI products. Manages multiple providers, monitors cost and latency. Direct competitor."
+        }
+      ],
+      "key_differentiator": "Beyond a simple API gateway, it operates a 'Time Window Inference' marketplace that trades idle GPU capacity, offering price efficiency to both suppliers and demanders.",
+      "moat": "Network effects: more providers lead to more models and more competitive pricing, attracting more users. Time Window Inference is a unique feature addressing GPU resource inefficiency.",
+      "competitive_position_summary": "An early-stage YC batch startup quickly securing provider partnerships. While there are many direct competitors and the market is rapidly maturing, it stands out with its differentiated 'inference market' approach."
+    },
+    "trending_reason": {
+      "summary": "A company recognized in the Y Combinator Fall 2026 batch, solving two key problems simultaneously: AI inference cost optimization and idle GPU utilization. Recently launched the 'Time Window Inference' marketplace and is rapidly expanding partnerships with various providers (Sarvam, DeepSeek, Krea, etc.).",
+      "catalysts": [
+        "Initial recognition from Y Combinator F26 batch participation",
+        "Launch of Time Window Inference marketplace (2026-11-20)",
+        "Onboarding key providers such as Sarvam, E2E Networks, and ScaleDown"
+      ],
+      "growth_metrics": "857 LinkedIn followers (as of 2026-12-29). 4 employees. Over 300M tokens per second of capacity reserved in Time Window Inference private beta.",
+      "media_mentions": [
+        {
+          "source": "LinkedIn (RouterPlus official account)"
+        },
+        {
+          "source": "LinkedIn (RouterPlus official account)"
+        },
+        {
+          "source": "LinkedIn (RouterPlus official account)"
+        }
+      ]
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed (est. $5M-$10M)",
+      "funding_history": [
+        {
+          "note": "Standard investment amount for Y Combinator Fall 2026 batch"
+        }
+      ]
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global AI inference market was approximately $10B in 2026 and is expected to grow at over 30% CAGR through 2030. The LLM routing and gateway market is a rapidly forming subsegment.",
+      "market_trend": "Enterprises are adopting 'multi-model strategies' to reduce dependence on a single provider and optimize performance and cost by mixing multiple LLMs. With the surge in open-source models, demand for middleware that efficiently connects them is exploding.",
+      "growth_potential": "Although early stage, given the YC brand and rapid partnership expansion, it is likely to attract larger investments in a future Series A round. Innovative features like Time Window Inference can serve as a market differentiator.",
+      "risks": [
+        "Highly competitive space (OpenRelay, Concentrate AI, Vantafold, Featherless, etc.)",
+        "Possibility of large cloud providers (AWS, GCP) launching similar integrated services",
+        "Small initial team size (4) limits product development and sales capabilities"
+      ],
+      "risk_mitigation": "Rapid customer acquisition and partnerships via the YC network. Differentiated product positioning with Time Window Inference. Small but agile team enables fast product iteration."
+    },
+    "related_links": [
+      {
+        "title": "RouterPlus official website"
+      },
+      {
+        "title": "RouterPlus LinkedIn page"
+      }
+    ],
+    "editor_pick_comment": "The AI inference market may seem like a 'red ocean' of endless competition, but RouterPlus has created a new axis—the 'Time Window Inference' for trading idle GPU time. It will be interesting to see whether this unique approach transcends a simple API gateway to become a new layer in the infrastructure market."
+  },
+  "spine-2026": {
+    "tagline": "Free payroll, benefits, and compliance automation platform for startups",
+    "headquarters": {
+      "country_ko": "United States"
+    },
+    "team_highlights": "As of end of 2026, 25% of the 16 employees are in consulting and 25% in tech.",
+    "product": {
+      "summary": "Spine is an all-in-one platform that helps startups manage payroll, benefits, HR operations, and compliance. The basic service is free, with AI and a dedicated expert team providing real-time support.",
+      "problem_statement": "Early-stage startups lack the headcount and budget to handle back-office tasks like benefits, payroll, and compliance, making it hard to focus on core business. Existing PEOs (Professional Employer Organizations) and HR software are either expensive or complicated to set up.",
+      "solution": "Spine is a free PEO alternative that integrates with existing HRIS (Rippling, Deel, Gusto, ADP, etc.). Dedicated HR and benefits experts provide direct support via Slack, and as an insurance broker, it finds better health insurance plans and reduces costs.",
+      "key_features": [
+        "Payroll processing",
+        "Benefits management and insurance brokerage",
+        "Compliance automation",
+        "HR operations support",
+        "Mobile app available",
+        "Integration with existing HRIS",
+        "AI-powered option evaluation and strategy formulation"
+      ],
+      "tech_stack_or_innovation": "Uses AI to evaluate health insurance options and recommend optimal strategies.",
+      "target_customer": "Startups from Seed to Series A (including YC batch alumni).",
+      "business_model": "Basic service is free. Revenue model is estimated to be health insurance brokerage commissions, among others."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "AI-powered benefits brokerage startup from YC F26 batch. Provides health risk analysis and modern enrollment and management features."
+        },
+        {
+          "comparison": "AI-native employee management platform. Automates payroll, compliance, benefits, and IT; AI agents handle tax filings and regulatory compliance across all 50 states."
+        },
+        {
+          "comparison": "Combines AI agents and human experts to handle back-office tasks including payroll, benefits, compliance, accounting, and tax. Acquired by Mercury in April 2026."
+        },
+        {
+          "comparison": "AI-powered integrated platform for HR, payroll, benefits, compliance, and recruiting. Part of the YC S23 batch (2023)."
+        },
+        {
+          "comparison": "AI-native payroll and benefits platform. Strong in audit features."
+        },
+        {
+          "comparison": "Specialized platform for statutory paid family leave and vacation management. Unlike Spine, it focuses specifically on leave management."
+        },
+        {
+          "comparison": "AI-native back-office operating system. Integrates incorporation, banking, payroll, accounting, HR, tax, and compliance into one."
+        }
+      ],
+      "key_differentiator": "Completely free basic service. Dedicated experts provide real-time support via Slack. Seamless integration with existing HRIS lowers switching barriers.",
+      "moat": "Brand within the YC ecosystem, early-stage network effects (community events and partnerships), and combination of AI-based insurance evaluation technology and experience.",
+      "competitive_position_summary": "Spine competes in the early startup market with a strong 'free' value proposition. As seen with Central's acquisition, this market is consolidating rapidly; the key question is whether Spine will grow independently or be acquired."
+    },
+    "trending_reason": {
+      "catalysts": [
+        "Participation in YC Fall 2026 batch Demo Day",
+        "Free service model draws attention from early startups",
+        "Community events (sauna & cold plunge day, happy hours) expand awareness within YC founder network",
+        "Content marketing ahead of 2027 health insurance renewal season, preparing for a median 14% increase"
+      ],
+      "summary": "As of December 2026, a newly emerged company from the YC F26 batch, with recent fundraising and customer acquisition activity. Its officially announced funding round is a $125,000 Seed round (2026-09-01), with YC participating as an investor.",
+      "growth_metrics": "Headcount up 14.3% month over month (16 employees); 929 LinkedIn followers (as of 2026-12-29). Specific user numbers and revenue are undisclosed."
+    },
+    "funding": {
+      "valuation_estimate": "Undisclosed",
+      "funding_history": [
+        {
+          "amount": "Undisclosed",
+          "note": "Investor is estimated to be YC, but amount is undisclosed."
+        },
+        {
+          "note": "This is generally consistent with YC's standard investment terms ($125,000)."
+        }
+      ]
+    },
+    "market_outlook": {
+      "market_trend": "The startup back-office outsourcing market is growing rapidly with the combination of AI and expert services. The PEO market is estimated at approx. $300B in 2025, with AI-based solutions replacing traditional PEOs.",
+      "growth_potential": "The free model can quickly capture early market share. Viral growth through the YC startup network is expected. Monetization likely through paid add-ons or insurance brokerage commissions later.",
+      "risks": [
+        "Sustainability of free model: uncertain if costs can be covered as user base grows.",
+        "Intensifying competition: similar AI-native HR platforms like Warp and Bolto are emerging rapidly. Market consolidation may accelerate, as seen with Central's acquisition by Mercury.",
+        "Regulatory risk: significant burden of complying with varying US state labor laws, tax laws, and insurance regulations.",
+        "Customer dependency: most early customers are YC startups, making expansion beyond this ecosystem potentially difficult."
+      ],
+      "risk_mitigation": "Responds flexibly to regulatory changes with a hybrid AI and human expert model. Plans to strengthen its position within the YC community to solidify the early market, then expand to general startups and SMBs."
+    },
+    "related_links": [
+      {
+        "title": "Official website"
+      },
+      {
+        "title": "LinkedIn profile"
+      }
+    ],
+    "editor_pick_comment": "YC keeps producing multiple back-office startups every Demo Day; what's notable about Spine is its bold 'completely free' choice to quickly secure distribution."
+  },
+  "sesa-2026": {
+    "tagline": "An AI platform that manages contract requirements for infrastructure projects in real time",
+    "category": [
+      "Construction",
+      "Infrastructure",
+      "AI requirements management"
+    ],
+    "headquarters": {
+      "city": "Undisclosed",
+      "country_ko": "United States"
+    },
+    "team_highlights": "4 employees, founder-centric organization (est.)",
+    "product": {
+      "summary": "Reads contracts and specifications for construction and infrastructure projects, automatically generates a requirements register, links each requirement to project evidence, and flags missing, changed, or unapproved items.",
+      "problem_statement": "Manually tracking thousands of contract requirements and managing evidence in large infrastructure projects is error-prone and time-consuming.",
+      "solution": "SESA uses AI to analyze contract documents, automatically extract requirements, match them with project-generated evidence (review reports, test results, etc.), and verify compliance in real time.",
+      "key_features": [
+        "Automatic parsing of contracts and specifications and requirements extraction",
+        "Automatic matching of requirements and evidence",
+        "Identification of missing, changed, or unapproved items",
+        "Demo available"
+      ],
+      "tech_stack_or_innovation": "Document analysis using natural language processing (NLP) and domain-specific AI models (est.)",
+      "target_customer": "Infrastructure project owners, engineering firms, construction companies, and supervision teams",
+      "business_model": "SaaS subscription (pricing undisclosed)"
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Specset reads drawings, specifications, and RFIs as a set to find conflicts, whereas SESA focuses on contract requirements."
+        },
+        {
+          "comparison": "AutoSitu offers a broad range of AI agents for site suitability, design review, code compliance, etc., but SESA is specialized in requirements tracking."
+        },
+        {
+          "comparison": "Armeta is an AI platform for construction permitting, with a stronger focus on regulatory approvals than SESA."
+        }
+      ],
+      "key_differentiator": "Specializes in automating the connection between contract requirements and evidence to provide real-time compliance status.",
+      "moat": "Domain-specific data and contract analysis algorithms, accuracy improvement based on early customer feedback.",
+      "competitive_position_summary": "Still early stage, but attempts to differentiate from competitors by focusing on the narrow area of requirements management."
+    },
+    "trending_reason": {
+      "summary": "Announced product development and customer outreach via a LinkedIn post in October 2026. Rumored to participate in YC Winter 2027 batch but not officially confirmed.",
+      "catalysts": [
+        "Growing demand for digital transformation of requirements management in large infrastructure projects",
+        "Maturation of AI document analysis technology"
+      ],
+      "growth_metrics": "34 LinkedIn followers, 4 employees (as of October 2026)"
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "total_raised_note": "Potential $125K seed investment if participating in YC Winter 2027 batch, but unconfirmed (est.)",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed"
+      }
+    },
+    "market_outlook": {
+      "tam_sam_som": "The global construction management software market is estimated at approx. $15B in 2025. Within that, the requirements management and compliance segment is estimated at $500M to $1B.",
+      "market_trend": "Increasing infrastructure investment and adoption of digital twins and BIM drive demand for automation of requirements management.",
+      "growth_potential": "Early stage, but rapid growth possible if it becomes an essential tool in large infrastructure projects.",
+      "risks": [
+        "Competition from large players (Autodesk, Bentley, etc.)",
+        "Lack of awareness in the early market",
+        "Difficulty in generalizing AI due to project-specific requirement diversity"
+      ],
+      "risk_mitigation": "Focus on the niche of requirements management to increase product completeness and secure reference projects."
+    },
+    "related_links": [
+      {
+        "title": "SESA official website"
+      }
+    ],
+    "editor_pick_comment": "The approach of using AI to track contract requirements in real time in large infrastructure projects is niche but powerful. If YC batch participation is confirmed, it will be noteworthy."
+  },
+  "plover-labs-2026": {
+    "tagline": "Infrastructure that trains AI agents on a company's historical decision records",
+    "category": [
+      "AI Agent",
+      "Developer Tools"
+    ],
+    "headquarters": {
+      "country_ko": "USA"
+    },
+    "product": {
+      "summary": "Plover Labs builds a system that trains on a company's accumulated 'judgment data'—code reviews, design decisions, incident response records, etc.—so AI agents can safely deploy code without human review.",
+      "problem_statement": "AI agents generate code quickly, but they don't know a company's standards, past failures, or trade-offs, so every change requires human review. This bottlenecks agent adoption, limiting agent speed to human review speed.",
+      "solution": "Plover Labs extracts 'why the company made certain decisions' from Git history, PR comments, design documents, incident reports, and provides that as a decision-making basis for agents. Agents can reference these decisions before deployment and submit code that meets existing standards without human intervention.",
+      "key_features": [
+        "Automatic extraction of decision records from company code repositories and collaboration tools",
+        "Decision layer that agents query before execution",
+        "Automatic policy verification before deployment",
+        "Integrates as a plugin into existing CI/CD pipelines"
+      ],
+      "tech_stack_or_innovation": "Company's proprietary 'judgment embedding' method that connects text-based decisions with code changes so agents understand context.",
+      "target_customer": "Enterprise companies that have adopted or plan to adopt AI agents in production, especially in finance, healthcare, and security where regulatory compliance and code quality are critical.",
+      "business_model": "Enterprise subscription (based on monthly users and code changes) + self-hosting option planned."
+    },
+    "competitive_landscape": {
+      "direct_competitors": [
+        {
+          "comparison": "Focuses on security and license verification of agent-generated code. Plover covers a broader scope with past context-based judgment."
+        },
+        {
+          "comparison": "Specialized in automatic vulnerability fixing. Plover includes design consistency and cost trade-offs beyond security."
+        },
+        {
+          "comparison": "Agent platform specialized in legacy system modernization. Plover targets all new code changes, not just modernization."
+        }
+      ],
+      "key_differentiator": "The 'judgment layer' referenced by agents is uniquely trained per company, aiming for reliability that can completely bypass human review.",
+      "moat": "The judgment model built by exclusively training on a company's internal records becomes an organization-specific knowledge base that competitors cannot easily replicate.",
+      "competitive_position_summary": "The only approach aimed at removing the final bottleneck of agent deployment—human review—still early stage but rapidly gaining market attention."
+    },
+    "trending_reason": {
+      "summary": "As of December 2026, AI agents generating code is common, but deploying without human review is still considered risky. Plover Labs solves this from a unique angle of 'judgment data training', attracting enterprise interest after YC Demo Day.",
+      "catalysts": [
+        "Participated in YC Fall 2026 batch Demo Day, revealing early traction",
+        "Growing enterprise need to deploy agent-generated code without verification",
+        "Regulators start demanding clear accountability for AI-generated code"
+      ]
+    },
+    "funding": {
+      "total_raised": "Undisclosed",
+      "total_raised_note": "Standard terms of YC Fall 2026 batch (approx. $500K) and whether there was a separate seed round are unconfirmed.",
+      "valuation_estimate": "Undisclosed",
+      "latest_round": {
+        "amount": "Undisclosed"
+      }
+    },
+    "market_outlook": {
+      "tam_sam_som": "The agent code verification market is estimated at approx. $5B in 2026 (Gartner), and will grow rapidly through 2028, when AI agent-written code is expected to account for 40% of all code.",
+      "market_trend": "Enterprise adoption of AI agents tripled in 2026 compared to 2025, but 'human verification' is cited as a bottleneck, drawing significant attention to solutions that automate it.",
+      "growth_potential": "If the future where all code changes in a company are made through agents and human review is completely eliminated becomes reality, Plover Labs could become essential infrastructure.",
+      "risks": [
+        "Incorrect judgment learning could lead to quality degradation or security incidents",
+        "Data access permissions and privacy issues may slow enterprise adoption",
+        "Large cloud providers (AWS, Azure) may natively embed similar features into their platforms"
+      ],
+      "risk_mitigation": "Addresses security concerns with self-hosting option and data encryption. Provides auditable logs of judgment model results to clarify accountability."
+    },
+    "related_links": [
+      {
+        "title": "Plover Labs Official Site"
+      }
+    ],
+    "editor_pick_comment": "When agents gain human-level 'context', not only does the review bottleneck disappear, but it's also worth watching as the first attempt to transfer an organization's tacit knowledge to agents."
+  }
+}
